@@ -1,6 +1,9 @@
 # Bivariate Microcanonical Saddlepoint, GF(2) Rare-Tail Sign-Reversal, Ideal-Codimension KL Divergence, and Weak-Key QROM Bounds in Concatenated Quasi-Cyclic KEMs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157865.svg)](https://doi.org/10.5281/zenodo.25157865)
+
 **Scientific Realm:** Post-Quantum Cryptography & Fault-Tolerant Quantum Cryptanalysis (`domains/pqc-quantum-cryptanalysis/`)  
+**Zenodo Technical Note:** Concept DOI [`10.5281/zenodo.25157865`](https://doi.org/10.5281/zenodo.25157865) | `v1.1.0` Record [`10.5281/zenodo.25157866`](https://zenodo.org/records/25157866)  
 **Standalone Technical Report:** [report.pdf](report.pdf) (`20` pages, `399` synced macros, `54` references)  
 **Ledger Claims:** `CLM-WS03-01` (`PROVEN_ANALYTIC`), `CLM-WS03-02` (`CAVEATED`), `CLM-WS03-RET-01` (`RETRACTED`)
 

@@ -36,6 +36,21 @@ All `6` graduated Campaign 1 domain studies and preserved Wave 1 negative-result
 ## Running the Smoke Verification Suite
 
 ```bash
-python3 -B reproducibility/run_smoke_tests.py
-python3 -B reproducibility/run_smoke_tests.py --domain qec-fault-tolerance
+python3 -B run_smoke_tests.py
+python3 -B run_smoke_tests.py --domain qec-fault-tolerance
 ```
+
+***
+
+## Published Archives & Minted Zenodo DOIs (`v1.1.0`)
+
+- **Public GitHub Mirror:** [`claytonconway/quantum-computing-exploration-reproducibility`](https://github.com/claytonconway/quantum-computing-exploration-reproducibility) (`v1.1.0`)
+
+| Track | Domain Capsule | Concept DOI | `v1.0.0` / `v1.1.0` Version Record |
+| :---: | :--- | :--- | :--- |
+| **I (`WS-02`)** | [`bb-skipgate-leakage-kickback`](domains/qec-fault-tolerance/bb-skipgate-leakage-kickback/) | [`10.5281/zenodo.25157896`](https://doi.org/10.5281/zenodo.25157896) | [`10.5281/zenodo.25157897`](https://zenodo.org/records/25157897) |
+| **II (`WS-04`)** | [`two-tier-shor-vs-qldpc-regev`](domains/pqc-quantum-cryptanalysis/two-tier-shor-vs-qldpc-regev/) | [`10.5281/zenodo.25157879`](https://doi.org/10.5281/zenodo.25157879) | [`10.5281/zenodo.25157880`](https://zenodo.org/records/25157880) |
+| **III (`WS-06`)** | [`pauli-unclonable-npa-shortened-certdel`](domains/quantum-cryptography-protocols/pauli-unclonable-npa-shortened-certdel/) | [`10.5281/zenodo.25157930`](https://doi.org/10.5281/zenodo.25157930) | [`10.5281/zenodo.25157931`](https://zenodo.org/records/25157931) |
+| **IV (`WS-01`)** | [`bposd-false-snap-nullspace-gate`](domains/qec-fault-tolerance/bposd-false-snap-nullspace-gate/) | [`10.5281/zenodo.25157910`](https://doi.org/10.5281/zenodo.25157910) | [`10.5281/zenodo.25157911`](https://zenodo.org/records/25157911) |
+| **V (`WS-03`)** | [`hqc-bivariate-saddlepoint-weak-keys`](domains/pqc-quantum-cryptanalysis/hqc-bivariate-saddlepoint-weak-keys/) | [`10.5281/zenodo.25157865`](https://doi.org/10.5281/zenodo.25157865) | [`10.5281/zenodo.25157866`](https://zenodo.org/records/25157866) |
+| **VI (`WS-05`)** | [`qkd-shunted-dual-meat-crossover`](domains/quantum-cryptography-protocols/qkd-shunted-dual-meat-crossover/) | [`10.5281/zenodo.25157956`](https://doi.org/10.5281/zenodo.25157956) | [`10.5281/zenodo.25157957`](https://zenodo.org/records/25157957) |

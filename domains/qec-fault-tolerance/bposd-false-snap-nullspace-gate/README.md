@@ -1,6 +1,9 @@
 # Girth-4 vs. Girth-6 BP False-Convergence Thresholds, Self-Stress Nullspace Gating, and Per-Cluster Space-Time DEM Condensation in Bivariate-Bicycle qLDPC Decoders
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157910.svg)](https://doi.org/10.5281/zenodo.25157910)
+
 **Scientific Realm:** Quantum Error Correction & Fault Tolerance (`domains/qec-fault-tolerance/`)  
+**Zenodo Technical Note:** Concept DOI [`10.5281/zenodo.25157910`](https://doi.org/10.5281/zenodo.25157910) | `v1.1.0` Record [`10.5281/zenodo.25157911`](https://zenodo.org/records/25157911)  
 **Standalone Technical Report:** [report.pdf](report.pdf) (`21` pages, `563` synced macros, `64` references)  
 **Ledger Claims:** `CLM-WS01-01` (`PROVEN_ANALYTIC`), `CLM-WS01-02` (`CAVEATED`), `CLM-WS01-RET-01` (`RETRACTED`)
 

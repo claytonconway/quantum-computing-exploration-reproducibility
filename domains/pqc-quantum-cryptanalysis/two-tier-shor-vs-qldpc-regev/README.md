@@ -1,6 +1,9 @@
 # Two-Tier Physical Footprint Inversion, Magic-State Factory Carve-Out, and the RSA-2048--32768 Space-Time Phase Diagram Between Single-Shot Shor and qLDPC Streaming Regev
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157879.svg)](https://doi.org/10.5281/zenodo.25157879)
+
 **Scientific Realm:** Post-Quantum Cryptography & Fault-Tolerant Quantum Cryptanalysis (`domains/pqc-quantum-cryptanalysis/`)  
+**Zenodo Technical Note:** Concept DOI [`10.5281/zenodo.25157879`](https://doi.org/10.5281/zenodo.25157879) | `v1.0.0` Record [`10.5281/zenodo.25157880`](https://zenodo.org/records/25157880)  
 **Standalone Technical Report:** [report.pdf](report.pdf) (`31` pages, `880` synced macros, `69` references)  
 **Ledger Claims:** `CLM-WS04-01` (`PROVEN_ANALYTIC`), `CLM-WS04-02` (`CAVEATED`), `CLM-WS04-RET-01` (`RETRACTED`)
 

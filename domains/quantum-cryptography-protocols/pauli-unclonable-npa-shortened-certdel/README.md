@@ -1,6 +1,9 @@
 # Exact Operator-Valued NPA Bounds and the 3-dB Unheralded Loss Cliff for Pauli Unclonable Encryption, with Typicality-Sliced Shortened-Hamming Thresholds for Noisy Certified Deletion
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157930.svg)](https://doi.org/10.5281/zenodo.25157930)
+
 **Scientific Realm:** Quantum Cryptographic Protocols (`domains/quantum-cryptography-protocols/`)  
+**Zenodo Technical Note:** Concept DOI [`10.5281/zenodo.25157930`](https://doi.org/10.5281/zenodo.25157930) | `v1.0.0` Record [`10.5281/zenodo.25157931`](https://zenodo.org/records/25157931)  
 **Standalone Technical Report:** [report.pdf](report.pdf) (`29` pages, `579` synced macros, `65` references)  
 **Ledger Claims:** `CLM-WS06-01` (`PROVEN_ANALYTIC`), `CLM-WS06-02` (`CAVEATED`), `CLM-WS06-RET-01` (`RETRACTED`)
 

@@ -1,6 +1,9 @@
 # Exposing-Cone Boundary-Shunted Fenchel-Lagrangian Dual Certification, Ambient-Dimension Invariance, and Correlated-Source MEAT Crossovers in Imperfect-Device QKD
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157956.svg)](https://doi.org/10.5281/zenodo.25157956)
+
 **Scientific Realm:** Quantum Cryptographic Protocols (`domains/quantum-cryptography-protocols/`)  
+**Zenodo Technical Note:** Concept DOI [`10.5281/zenodo.25157956`](https://doi.org/10.5281/zenodo.25157956) | `v1.1.0` Record [`10.5281/zenodo.25157957`](https://zenodo.org/records/25157957)  
 **Standalone Technical Report:** [report.pdf](report.pdf) (`21` pages, `375` synced macros, `75` references)  
 **Ledger Claims:** `CLM-WS05-01` (`PROVEN_ANALYTIC`), `CLM-WS05-02` (`CAVEATED`), `CLM-WS05-RET-01` (`RETRACTED`)
 

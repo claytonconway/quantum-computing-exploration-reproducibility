@@ -1,6 +1,9 @@
 # Odd-Overlap Anticommutation, Simultaneous Depth-7 Ancilla Kickback, and Block-Separated Hook Distance in Bivariate-Bicycle qLDPC Leakage Circuits
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157896.svg)](https://doi.org/10.5281/zenodo.25157896)
+
 **Scientific Realm:** Quantum Error Correction & Fault Tolerance (`domains/qec-fault-tolerance/`)  
+**Zenodo Technical Note:** Concept DOI [`10.5281/zenodo.25157896`](https://doi.org/10.5281/zenodo.25157896) | `v1.0.0` Record [`10.5281/zenodo.25157897`](https://zenodo.org/records/25157897)  
 **Standalone Technical Report:** [report.pdf](report.pdf) (`32` pages, `638` synced macros, `65` references)  
 **Ledger Claims:** `CLM-WS02-01` (`PROVEN_ANALYTIC`), `CLM-WS02-02` (`CAVEATED`), `CLM-WS02-RET-01` (`RETRACTED`)
 

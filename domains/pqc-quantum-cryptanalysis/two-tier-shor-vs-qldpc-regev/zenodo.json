@@ -36,5 +36,9 @@
         "resource_type": "software"
       }
     ]
-  }
+  },
+  "zenodo_record_id": 25157880,
+  "doi": "10.5281/zenodo.25157880",
+  "conceptdoi": "10.5281/zenodo.25157879",
+  "zenodo_url": "https://zenodo.org/record/25157880"
 }
