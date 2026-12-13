@@ -1,0 +1,39 @@
+{
+  "study_slug": "bb-skipgate-leakage-kickback",
+  "domain": "qec-fault-tolerance",
+  "pdf_filename": "bb-skipgate-leakage-kickback.pdf",
+  "metadata": {
+    "title": "Odd-Overlap Anticommutation, Simultaneous Depth-7 Ancilla Kickback, and Block-Separated Hook Distance in Bivariate-Bicycle qLDPC Leakage Circuits",
+    "upload_type": "publication",
+    "publication_type": "technicalnote",
+    "version": "1.0.0",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "description": "<p><strong>Plain-Language Summary.</strong> High-rate quantum low-density parity-check memories pack up to ten times more logical information into the same physical footprint as traditional two-dimensional surface grids, using overlapping six-qubit parity checks called Bivariate-Bicycle codes. On neutral-atom, trapped-ion, and dual-rail photonic processors, however, a physical atom or photon can drop out of the computational register altogether (leakage), causing every subsequent two-qubit parity gate touching that missing partner to fail to fire (skip-gate leakage). Exact algebraic analysis and circuit testing overturn three common shortcuts and establish concrete design rules. First, in any girth-six Bivariate-Bicycle code, every overlapping pair of bit-type and phase-type checks shares exactly two data qubits; when one data qubit drops out, 100 percent of its overlapping check pairs lose one handoff and become incompatible, while inside the standard compact 7-step simultaneous gate schedule an unpaired cross-wire between helper qubits randomly scrambles paired super-checks (36.23 percent noiseless flip rate on the kickback-coupled basis across four benchmark codes, with zero of all 936 valid 7-step schedules avoiding kickback and 9 gate layers proved optimal). Second, splitting each cycle into a non-overlapping 12-step schedule with binary left-nullspace super-check pairing eliminates ancilla kickback completely (0 of 4,096 noiseless flips) and beats 7-step schedules during continuous mid-flight leakage reloading up to an idle-to-gate noise ratio of 1.79, whereas destructive end-of-line readout windows absorb single-bit 7-step kickback flips via space-time decoding. Third, replacing trivial continuous parity linear programs with single-coset rational Farkas duals, adding correlated helper hook columns to belief-propagation decoders, and switching Split-12 to a cycle-avoiding block gate order ([A1,A2,A3,B3,B1,B2]) restores two-basis non-interleaved hook distance across [[72,12,6]], [[90,8,10]], [[108,8,10]], and [[144,12,12]].</p><p><strong>Technical Summary &amp; Reproducibility.</strong> Proves universal two-overlap and single-skip odd-overlap anticommutation (3,726/3,726 triples across [[72,12,6]], [[90,8,10]], [[108,8,10]], and [[144,12,12]]), exact Clifford ancilla-kickback operator K_depth7 = A_2 D_L B + B D_R A_2 (mod 2) verified with 0 matrix-entry discrepancy against Stim.Tableau across 414 single-qubit and 40 multi-qubit skips, exhaustive 936/936 depth-7 kickback no-go and depth-9 split optimality, and homogeneous GF(2) LP Farkas collapse (1.0) vs. single-coset rational hitting-set Farkas duality matched at 0.0 discrepancy between Z3 SMT (opt-1 UNSAT) and SciPy HiGHS MILP. Attached files include the 32-page standalone PDF technical report and MIT-licensed executable verification capsule (.zip). <em>AI-Assisted Workflow Disclosure:</em> SubQ Savant 1.4 (subq-savant-1.4) and Google Gemini (via Google Antigravity) assisted with full-text literature synthesis, code scaffolding, drafting, and dual-family auditing; all theorems, numbers, and citations are independently verified via deterministic SymPy/Stim/Z3/HiGHS/ldpc code and upstream arXiv/DOI records.</p>",
+    "creators": [
+      {
+        "name": "Conway, Clayton",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0002-1026-3106"
+      }
+    ],
+    "keywords": [
+      "quantum error correction",
+      "quantum LDPC codes",
+      "bivariate-bicycle codes",
+      "qubit leakage",
+      "erasure qubits",
+      "syndrome extraction schedules",
+      "hook errors",
+      "belief-propagation OSD",
+      "reproducible research"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/claytonconway/quantum-computing-exploration-reproducibility/tree/main/domains/qec-fault-tolerance/bb-skipgate-leakage-kickback",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      }
+    ]
+  }
+}

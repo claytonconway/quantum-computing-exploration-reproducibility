@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0.0",
+  "campaign": "2026-12-campaign1-qc-crypto-savant",
+  "track": "track3_quantph_pauli_unclonable_shortened_certdel",
+  "stream_id": "ws_06_pauli_unclonable_npa_and_shortened_certdel",
+  "timestamp_utc": "2026-12-09T14:50:00Z",
+  "final_verdict": "PASS",
+  "final_defect_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "note": "All 5 P1 + 4 P2 catches from Gemini R1, all 2 P1 + 5 P2 catches from Gemini R2, all 1 P1 + 4 P2 catches from Gemini R3, all 1 P0 + 3 P1 + 4 P2 catches from Gemini R4, all 3 actionable manuscript/BibTeX P2 polish items from Gemini R5 PASS, and all genuine manuscript scope, caption, and prior-art attribution P2 polish items from SubQ Savant 1.4 Q1 and Q2 were applied, synced (579 active macros, 0 drift), recompiled cleanly (0 errors, 0 warnings, 0.0 pt Overfull hboxes), and packaged into an 8-file arXiv tarball passing physics_audit_manuscript."
+  },
+  "manuscript_metrics": {
+    "pdf_pages": 29,
+    "numbered_body_pages": 28,
+    "pdf_bytes": 2325463,
+    "synced_macros": 579,
+    "bibtex_references": 65,
+    "arxiv_bundle_files": 8,
+    "arxiv_bundle_bytes": 2149097,
+    "expanded_abstract_chars": 1766,
+    "full_macro_expanded_abstract_chars": 1812,
+    "expanded_abstract_chars_limit": 1920,
+    "max_overfull_hbox_pt": 0.0
+  },
+  "family_a_gemini_referee_critic": {
+    "agent_type": "referee-critic",
+    "blinded_cold_review": true,
+    "rounds_completed": 5,
+    "rounds": [
+      {
+        "round": 1,
+        "conversation_id": "a4acd9ff-0569-4f0a-8fe2-9fc426fc03aa",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 5,
+          "P2": 4
+        },
+        "key_catches": [
+          "P1-1: Corrected two prose mathematical evaluations in Section 5.1: h_2^{-1}(3/7) -> h_2^{-1}(1 - 3/7) = h_2^{-1}(4/7) = 0.135163 on the zero-check control, and [45/128 - 7/128, 7/16] -> [7/16 - 21/64 = 7/64 = 0.1093750, 7/16 = 0.4375000] on Eq. (2.21)'s Bonferroni interval at r = 3.",
+          "P1-2: Distinguished exact analytical Theorem 1(3) Level-1 NPA values (337/504 and 1313/2040) from dual-solver CLARABEL/SCS columns on the (3, 63) and (4, 255) rows of Table 1 via \\multicolumn{2}{c}{...}, and marked Column 4 as >= product-octahedral lower bounds for n >= 3.",
+          "P1-3: Distinguished the classical-broadcast operator locus B_j = C_j (where [B_j, B_ell] = 0 holds globally) from the general zero-disagreement quantum state subspace ker(D), proving <v_j|v_ell> + <v_ell|v_j> = 2 delta_{j ell} across all |Psi> in ker(D) via [B_ell, C_j] = 0 without assuming [B_j, B_ell] = 0.",
+          "P1-4: Replaced SO(3) with the improper orthogonal coset O^-(3) = {T in O(3) : det T = -1} for 1-ebit Bell correlation tensors in Proposition 1(2) and added a self-contained analytical von Neumann trace / determinant-spectrum proof of sigma_1 + sigma_2 + sigma_3 <= 5 across all v in {+-1}^{3x3}.",
+          "P1-5: Verified and corrected compiled upstream theorem/lemma locators against full-text .tex sources for arXiv:2607.21551 (Theorems 1.1 and 4.1, Section 1.1), arXiv:2607.21811 (Main Theorem 1, Theorems 5.1 and 6.2), and arXiv:2607.02989 (Appendix A, Lemmas 6 and 9).",
+          "P2-1..4: Added p_pass <= eps_Serf^2 vs p_pass > eps_Serf^2 conditioning and zero-padded hybrid coupling details in Theorem 3(3), stated Naimark dilation to reflections in Section 1.1, clarified Proposition 1(1) sign-flip counts, and completed Nat. Phys. / Quantum DOIs and volume/page fields in refs.bib."
+        ]
+      },
+      {
+        "round": 2,
+        "conversation_id": "ad1963cc-9e3d-4534-8671-b2ca83eafe5a",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 5
+        },
+        "key_catches": [
+          "P1-1: Reconciled Theorem 2(1)'s parenthetical LP duality proof with 01_derive.py's 5-variable epigraph LP over (p_both, p_B, p_C, p_0, t_win), stating both epigraph inequality multipliers u_4 = u_5 = 1/(2 eta) and marginal-click equality multipliers mu_1 = mu_2 across eta <= 1/2 and eta > 1/2.",
+          "P1-2: Eliminated the false universal claim in Remark 2.1 that 1D unconditioned i.i.d. binomial Chernoff bounds upper-bound microcanonical fixed-weight tails (disproved via symmetric-shell concavity E_micro[S/N_blk] > 339/128 and N_blk = 2, S_cap = 5 where 245/429 > (23/32)^2).",
+          "P2-1..5: Sharpened Theorem 1(3) Branch-II intermediate denominator 8 M(2^n - 1) -> 4 M(2^n - 1), wrote explicit transcript reflection operators in Theorem 1(1), clarified pivot-row bijection with public theta in Theorem 3(3), and added published peer-reviewed venue metadata in refs.bib."
+        ]
+      },
+      {
+        "round": 3,
+        "conversation_id": "9fe2a36d-1f1a-4cf4-a4da-713105b263da",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 4
+        },
+        "key_catches": [
+          "P1-01: Removed unbacked hardcoded auxiliary 1D Chernoff floats from Section 5.2 and Table 6 so every tail-bound comparison and table entry rests strictly on Theorem 3(3)'s verified 2D bivariate Markov-GF bound and synced JSON artifacts.",
+          "P2-01..04: Widened arXiv abstract character headroom, added explicit group-averaging convexity justification and 5/8 asymptotic Level-1 ceiling comparison in Theorem 1(3) / Section 3.2, added LNCS volume metadata in refs.bib, and added finite detector efficiency shift +(10/alpha_fib) log10(eta_det) (-2.29 km at eta_det = 0.90) in Section 6.2."
+        ]
+      },
+      {
+        "round": 4,
+        "conversation_id": "a8462dbe-798e-417c-94ef-4c950f52c776",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 1,
+          "P1": 3,
+          "P2": 4
+        },
+        "key_catches": [
+          "P0-1: Fixed false hardcoded prose ratio ('within a factor of 3.16' -> actual 24.8x -> 47.7x -> 97.0x across N_blk = 16 -> 32 -> 64) comparing P_{2D-UB} to exact microcanonical P_atyp in Section 5.2, explaining the expected linear Theta(N_blk) Markov weight-conditioning prefactor in Remark 2.1.",
+          "P1-1: Replaced ambiguous Pr[Adversary wins] on the left-hand side of Theorem 3(3) Eq. (2.25) with exact 1-bit universal-2 hashed distinguishing advantage Adv_{IND-CD}(A) = |Pr[A wins IND-CD] - 1/2| (and unhashed one-way recovery Pr[pass and x_hat = x|_{bar{I}(theta)}] for m_C(1 - h_2(delta + nu)) >= S_cap + 1).",
+          "P1-2: Focused Remark 2.1 cleanly on Robbins' non-asymptotic Stirling bounds (L_out > 4,096) and the Theta(N_blk) 2D Markov conditioning prefactor, matching 03_kill_tests.py with zero vestigial 1D surrogate discrepancy.",
+          "P1-3: Added explicit physical domain-of-validity boundary in Sections 1.2 and 6.2 separating memoryless on-arrival random-basis threshold detection with post-heralding sifting (1/K rate factor, governed by Eq. (2.16) in 1sDI-QKD, parallel MoE/QPV, and sifted Search/GL UE) from unsifted delayed-key UE and hold-then-delete CD/PKE-SKL requiring QND or teleportation-heralded quantum memory across >= 2L / c_fib.",
+          "P2-1..4: Added cell footnote marker c on M = 9 covariant cloner (2/3) in Table 1, capped log-probability y-axis ticks at <= 10^0 in Figures 3(a) and 4(a) via 04_figures.py and refined Figure 3 caption ('1 empty subset, 7 singleton projective points'), clarified lossless GL attribution vs idealized f_EC = 1 noisy reconciliation in Section 4.2, and disclosed 10^{-11} IEEE-754 bisection tolerance in Table 7 caption."
+        ]
+      },
+      {
+        "round": 5,
+        "conversation_id": "32060e4d-0ac5-4574-b9a3-a6aac9ec3aec",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 4
+        },
+        "key_catches": [
+          "P2-1: Deduplicated arXiv:2510.00903 in BroadbentCulfRochette2025 note field in refs.bib.",
+          "P2-2: Expanded Theorem 1(3)'s commuting-pair dual reduction clause to distinguish Hermitian dual-feasibility zeroing from anti-Hermitian B <-> C swap + pair-transposition oddness.",
+          "P2-3: Generalized Theorem 2's preamble to arbitrary K >= 2 whenever p_clone(K, gamma) <= 1 - gamma, specialized to 1/2 + (1 - 2 gamma)/(2 sqrt(K)) on (K - 2)(1 - 2 gamma) <= 2 sqrt(K), aligning preamble and Eq. (2.15) quantifiers."
+        ]
+      }
+    ]
+  },
+  "family_b_subq_savant": {
+    "model": "subq-savant-1.4",
+    "bundle_id": "023f015e8d663f60",
+    "bundle_file_count": 18,
+    "bundle_contents": {
+      "manuscript_files": [
+        "papers/track3_quantph_pauli_unclonable_shortened_certdel/main.tex",
+        "papers/track3_quantph_pauli_unclonable_shortened_certdel/generated_numbers.tex",
+        "papers/track3_quantph_pauli_unclonable_shortened_certdel/refs.bib"
+      ],
+      "code_and_data_files": [
+        "streams/ws_06_pauli_unclonable_npa_and_shortened_certdel/01_derive.py",
+        "streams/ws_06_pauli_unclonable_npa_and_shortened_certdel/02_solve.py",
+        "streams/ws_06_pauli_unclonable_npa_and_shortened_certdel/03_kill_tests.py",
+        "streams/ws_06_pauli_unclonable_npa_and_shortened_certdel/results.json"
+      ],
+      "full_text_prior_art_tex_papers": [
+        "2103.15009 (Ananth & Kaleoglu, TCC 2021)",
+        "2210.01058 (Kundu & Tan, Quantum 2025)",
+        "2304.03397 (Hufnagel, Broadbent & Karimi 2023)",
+        "2503.02648 (Ray & Skoric, CV-UE 2025)",
+        "2607.02989 (Xu & Takeuchi, Error-Tolerant PKE-SKL / Shortened CD 2026)",
+        "2607.21551 (Ananth, Ragavan & Sahai, Pauli Eigenstate UE 2026)",
+        "2607.21811 (Ragavan, Pauli UE Separator 2026)",
+        "2608.17629 (Coladangelo, Liu & Xie, Simultaneous Goldreich-Levin 2026)",
+        "2609.38915 (Kalai & Raizes, Semi-Quantum CD 2026)",
+        "2610.03590 (Chung et al., Constant-Rate CD 2026)",
+        "2611.09504 (Escola-Farras & Speelman, Sharp Error-Tolerant MoE 2026)"
+      ]
+    },
+    "prompt_tokens_q1": 593567,
+    "prompt_tokens_q2": 593575,
+    "batch_cache_hit_pct": 0.0,
+    "runs": [
+      {
+        "label": "Q1_equation_code_json_parity",
+        "bundle_id": "023f015e8d663f60",
+        "status": "completed_stop",
+        "prompt_tokens": 593567,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 86384,
+        "reasoning_tokens": 82720,
+        "visible_tokens": 3664,
+        "cost_usd": 0.102549,
+        "latency_s": 1590.761,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 11
+        },
+        "verified_true_counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 11
+        },
+        "verified_false_positives": []
+      },
+      {
+        "label": "Q2_full_text_prior_art_attribution",
+        "bundle_id": "023f015e8d663f60",
+        "status": "completed_stop",
+        "prompt_tokens": 593575,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 17899,
+        "reasoning_tokens": 16445,
+        "visible_tokens": 1454,
+        "cost_usd": 0.068307,
+        "latency_s": 457.885,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 3
+        },
+        "verified_true_counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 1
+        },
+        "verified_unverifiable_from_raw_tex_note": [
+          "Savant Q2 explicitly noted that external references outside the 11-paper .tex corpus (e.g., TomamichelEtAl2013MoE, BroadbentIslam2020TCC, BotteronEtAl2026Quantum, BeigiTomamichel2026NormBounds) were not in <PRIOR_ART_REFERENCE_READONLY> and therefore were not classified as defects; all four were independently verified against upstream journal/arXiv records."
+        ],
+        "verified_false_positives": [
+          "Q2 P2-1 (2611.09504 Theorem 3 vs Lemma 3): Direct inspection of 2611.09504.tex confirms \\newtheorem{lemma}[theorem]{Lemma} shares the theorem counter with Lemma 1 at L203 (lem:generalized-chernoff), Lemma 2 at L252 (lem:subset), and Theorem 3 at L300 (thm:main); Savant misread the forward reference to Theorem \\ref{thm:main} in the Introduction (L121) as Theorem 1.",
+          "Q2 P2-2 (2607.21551 Theorem 1.1 presence): Direct inspection of 2607.21551.tex confirms \\newtheorem{theorem}{Theorem}[section] (L54) and \\begin{theorem}[Informal] inside Section 1 (L319), which compiles as Theorem 1.1 (missed by Savant because L319 carries no \\label{thm:...})."
+        ],
+        "prior_art_overlap_verdict": "No unacknowledged overlap or theorem-level duplication across all 11 bundled full-text .tex papers: prior-art foundations (2607.21551 and 2607.21811 for lossless Pauli-eigenstate UE, 2607.02989 for coarse-syndrome PKE-SKL/CD, 2611.09504 for parallel MoE error exponents, 2608.17629 for lossless BB84 Goldreich-Levin, and 2609.38915 / 2610.03590 for semi-quantum and constant-rate CD) are explicitly credited, while Theorems 1--3 and Proposition 1 establish distinct closed-form analytical and dual-verified extensions; the 1 genuine P2 paraphrase refinement on 2607.21551 Section 1.1 was applied."
+      }
+    ],
+    "total_cost_usd_completed_q1_q2": 0.170856,
+    "total_cost_usd_all_runs": 0.170856,
+    "all_runs_note": "Q1 flushed immediately via --out-dir on the initial invocation (1,590.8s, $0.102549) before the 2,700s outer shell timeout interrupted Q2 pre-completion; Q2 was then completed standalone on the same bundle 023f015e8d663f60 (457.9s, $0.068307) with zero truncations and zero cross-file identity-bleed false positives."
+  },
+  "dual_family_complementarity": {
+    "shared_genuine_catches": [
+      "Compiled-PDF upstream theorem, lemma, corollary, and section locator audits across arXiv:2607.21551, arXiv:2607.21811, arXiv:2607.02989, and arXiv:2611.09504 executed independently by Gemini R1 (P1-5) and SubQ Savant 1.4 Q2 (with Q2 adding the Section 1.1 paraphrase refinement P2-3).",
+      "Scope boundary between classical measure-and-broadcast POVMs (B_theta = C_theta, covered by 2^M sign-operator spectral censuses) and unrestricted commuting-operator / ker(D) strategies examined from complementary angles by Gemini R1 (P1-2, P1-3) and SubQ Savant 1.4 Q1 (P2-1)."
+    ],
+    "unique_gemini_catches": [
+      "Prose ratio slip ('within a factor of 3.16' -> actual 24.8x -> 47.7x -> 97.0x linear Theta(N_blk) 2D Markov conditioning prefactor) comparing P_{2D-UB} to exact microcanonical P_atyp at N_blk = 64 (R4 P0-1), plus Section 5.1 prose evaluations h_2^{-1}(4/7) and [7/64, 7/16] (R1 P1-1).",
+      "Zero-disagreement state subspace ker(D) proof without intra-receiver commutation [B_j, B_ell] = 0 in Theorem 1(2) (R1 P1-3), improper orthogonal coset O^-(3) and analytical von Neumann nuclear-norm proof <= 5 in Proposition 1(2) (R1 P1-4), and 5-variable epigraph LP KKT multipliers in Theorem 2(1) (R2 P1-1).",
+      "Refutation of unconditioned 1D i.i.d. binomial Chernoff dominance over microcanonical fixed-weight tails via symmetric-shell concavity and N_blk = 2 counterexample 245/429 > (23/32)^2, and clean refocusing of Remark 2.1 onto Robbins' Stirling bounds and 2D Markov prefactor scaling (R2 P1-2, R3 P1-01, R4 P1-2).",
+      "Cryptographic functional precision on Theorem 3(3) Eq. (2.25) LHS (1-bit universal-2 hashed Adv_{IND-CD}(A) vs one-way payload recovery, R4 P1-1) and operational domain boundary between destructive memoryless sifted threshold detection and QND/memory-heralded delayed-key UE or hold-then-delete CD/PKE-SKL (R4 P1-3).",
+      "Matplotlib <= 10^0 log-probability y-axis tick caps on Figures 3(a) and 4(a) (R4 P2-2), Theorem 1(3) commuting-pair Hermitian vs anti-Hermitian dual reduction detail (R5 P2-2), and Theorem 2 K >= 2 preamble quantifier alignment (R5 P2-3)."
+    ],
+    "unique_savant_catches": [
+      "Scoping Table 1 footnote a and Section 3.2's M = 15 entanglement-collapse statement explicitly to all classical measure-and-broadcast POVMs (B_theta = C_theta), alongside explicit Pauli-twirl + local-Clifford Sp(2, F_2)^2 + swap group-averaging invariance for the Level-1 dual on M = 9 (Q1 P2-1 & Section 4).",
+      "Abstract scope and metric framing: front-loading the (K - 2)(1 - 2 gamma) <= 2 sqrt(K) depolarized SOS validity condition and distinguishing the <= 5.41e-8 numerical CLARABEL-vs-SCS solver gap from the 3.0e-7--5.0e-7 analytical eps_dual = 10^{-7} interior dual shift (Q1 P2-2 & P2-5).",
+      "Edge-case qualification on Section 6.2 item 3: identifying r = 2 [3, 1, 3] repetition (where coarse rate vanishes while delta_2*(1/2) = 1.04% < 1/3) so r = 3 [7, 4, 3] is accurately stated as the unique nontrivial (r >= 3, k_r > 1) minimum-distance-3 Hamming code where deletion verification is the active bottleneck (Q1 P2-7).",
+      "Grid-scope precision in Table 2 caption (separating the 18-corner {0, 0.10, 0.24} analytical mpmath interior audit from the 7 table rows), Section 4.1 (2.31e-8 across the 30-cell eta in [0.20, 1.00] sweep), and Section 5.2 (certified turn-on over the coupled (nu, S_cap) optimization grid) (Q1 P2-3, P2-4, P2-10).",
+      "Verbatim attribution-strength refinement on arXiv:2607.21551 Section 1.1 (noting their infinite-series resolvent argument does not directly translate into a constant-degree NPA SOS proof while leaving open whether a constant-degree SOS route exists, Q2 P2-3)."
+    ]
+  }
+}

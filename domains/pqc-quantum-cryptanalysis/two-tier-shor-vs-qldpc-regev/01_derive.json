@@ -1,0 +1,100 @@
+{
+  "stream_id": "ws_04_two_tier_shor_vs_qldpc_regev",
+  "stage": "01_derive",
+  "python_env": "Python 3.12.13",
+  "elapsed_seconds": 0.525,
+  "theorem1_two_tier_footprint_inversion": {
+    "hot_fraction_identity_sympy_residual": 0,
+    "delta_q_phys_formula": "alpha_cold*(dQ_cold + dQ_hot*rho_tier)",
+    "rational_equivalence_tuples_checked": 600,
+    "rational_equivalence_mismatches": 0,
+    "strong_physical_spacetime_mirage_witnesses": 271,
+    "yoked_d25_tier_ratio_exact": "676/215",
+    "yoked_d25_tier_ratio_float": 3.144186046511628,
+    "rsa2048_d25_instantiations": {
+      "gidney25_s8_6fact_phys_qubits": 897864,
+      "rolling_anf_k22_s4_exact_split_d25_6fact_phys_qubits": 2043576,
+      "rolling_anf_k22_s4_noroute_d25_1fact_phys_qubits": 1889448,
+      "rolling_anf_k22_fixed1280_cold_d25_6fact_phys_qubits": 2279608,
+      "sharma_lau26_s8_1450q_d25_6fact_phys_qubits": 950592,
+      "sharma_lau26_s3_2998q_d25_1fact_phys_qubits": 2568674,
+      "logical_spacetime_ratio_anf_over_gidney": 0.2596594617884106,
+      "weighted_physical_spacetime_ratio_anf_over_gidney_d25": 0.3485733494103295
+    }
+  },
+  "theorem2_bdp_factory_and_dwell_decoherence": {
+    "nbdp_distance_derivative_residual": 0,
+    "nbdp_closed_form": "T_run*c_ccz/c_ser",
+    "throttled_first_derivative": "-Q_data*T_run*c_ccz*d/N_fact**2",
+    "serial_first_derivative": "Q_fact*c_ser*d",
+    "clarke_left_slope_at_nbdp": "-Q_data*c_ser**2*d/(T_run*c_ccz)",
+    "clarke_right_slope_at_nbdp": "Q_fact*c_ser*d",
+    "shadow_price_closed_form": "Q_data*Q_fact*T_run*c_ccz*d/(-Q_data + Q_max)**2",
+    "shadow_price_mpmath55_fd_rel_error": 8.53606619905262e-36,
+    "rolling_anf_rsa2048_nbdp_factories": 38,
+    "dwell_decoherence_coupling_witness": {
+      "d23_nbdp38_batch_survival": 0.9006821474949894,
+      "d23_starved_nf1_batch_survival": 0.035763859678924786,
+      "d25_starved_nf1_batch_survival": 0.6962507784089642,
+      "forced_odd_distance_penalty_from_starvation": 2
+    }
+  },
+  "theorem3_corrupted_shot_cliff_and_maxdepth": {
+    "symbolic_beta_binomial_max_residual": 0,
+    "betainc_vs_fraction_tuples_checked": 16,
+    "betainc_vs_fraction_max_abs_diff": 1.1215367054372464e-55,
+    "corrupted_shot_analytical_step_bound": {
+      "eta_0": 0.05,
+      "unconditional_lambda_ge_10_min_d1run": 13,
+      "unconditional_lambda_ge_7_min_d1run": 21,
+      "unconditional_lambda_ge_5_min_d1run": 29,
+      "quadrant_corner_evaluations": {
+        "lambda_10_d1run_13": {
+          "p_lb_k2": 0.3427379020543684,
+          "p_crit_ub_k2": 0.34105180533751966,
+          "p_lb_k3": 0.9617693884098957
+        },
+        "lambda_7_d1run_21": {
+          "p_lb_k2": 0.2747638852931281,
+          "p_crit_ub_k2": 0.25613931523022426,
+          "p_lb_k3": 0.8625150192397665
+        },
+        "lambda_5_d1run_29": {
+          "p_lb_k2": 0.21137862704108712,
+          "p_crit_ub_k2": 0.2086206896551724,
+          "p_lb_k3": 0.6645751008907356
+        }
+      },
+      "adversarial_threshold_hugging_points_tested": 1548,
+      "sufficient_condition_violations": 0,
+      "sharpness_counterexample_outside_bound": {
+        "lambda": 5.0,
+        "v0": 11951000.0,
+        "v_run_d23": 274873000.0,
+        "d_1run": 23,
+        "d_two_steps_down": 19,
+        "p_run_d23": 0.011195655006996458,
+        "p_run_d19": 0.20746503641777547,
+        "p_crit_rv_d23_d19": 0.21958687938203297,
+        "spacetime_factor_d23": 13551.434368069727,
+        "spacetime_factor_d19": 12989.900261723456,
+        "achieved_profitable_delta_d": 4
+      }
+    },
+    "maxdepth_parallel_grover_laws": {
+      "continuous_squaring_ratio_formula": "g**2",
+      "physical_cycle_capped_code_distance_exponent": 4,
+      "physical_cycle_capped_nfact_exponent_data_dominated": -2,
+      "physical_cycle_capped_nfact_exponent_factory_dominated": -1,
+      "cor_squares_ceiling_inequality_violations_of_200": 0,
+      "lean_kernel_aes128_reproduction": {
+        "S_iterations": 14488038916154245685,
+        "tau_t_depth": 15040,
+        "m_star_2_40": 39274912586806358558454,
+        "m_star_2_64": 139532520,
+        "m_star_2_96": 1,
+        "exact_match_2611_41529_table2": true
+      }
+    }
+  }
+}

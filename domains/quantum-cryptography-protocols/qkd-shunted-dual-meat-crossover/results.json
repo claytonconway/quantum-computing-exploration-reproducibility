@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0",
+  "stream_id": "ws_05_qkd_exposing_cone_shunted_dual_and_meat",
+  "title": "Exposing-Cone Boundary-Shunted Fenchel-Lagrangian Dual Certification, Ambient-Dimension Invariance, and Correlated-Source MEAT Crossovers in Imperfect-Device QKD",
+  "status": "verified",
+  "updated_at": "2026-12-13",
+  "conventions": {
+    "information_units_and_logarithms": "All quantum relative entropies D(rho || sigma) = Tr(rho*(log2(rho) - log2(sigma))), privacy-amplification leaks, error-correction leaks, and secret key rates are expressed in base-2 bits per round (log2), with ln(2) explicitly tracked in Frechet matrix derivatives and second-order Renyi expansions.",
+    "unclamped_psd_and_homogeneity": "All density matrices, CPTP outputs, and dual operators Z_bar = grad f(rho_tilde) + Gamma^dagger(y) are audited raw in double precision and 50-digit mpmath without silent eigenvalue clamping; Euler 1-homogeneity Tr(rho * grad f(rho)) - f(rho) = 0 holds identically.",
+    "pmbb84_source_replacement_and_bypass": "4-state source-replacement BB84 (dim A = 4, dim B = 2, dim rho_AB = 8) with coherent Trojan/modulator bypass distinguishability xi in [0, 5e-3] attenuating off-diagonal overlaps by (1 - xi); active face V_A and nullspace complement N_A defined from rho_A(0).",
+    "leaky_mismatched_bb84_and_dmcv_qpsk": "Asymmetric BB84 (p_z = 0.70, dim A = 4, Bob squashed {|0>,|1>,|vac>} dim B = 3, dim = 12) with detector mismatch (eta_0 = 1.0, eta_1 = 0.70) and receiver outcome leakage delta_rx_leak = 1 - gamma modeled via I_A (x) E_gamma^B acting on Bob's detected qubit subspace (arXiv:2608.09674 App. B eq:map_leakage); 4-state QPSK DM-CV-QKD reverse reconciliation on truncated Fock spaces N_c in {8, 10, 12} (d' = 4*(N_c + 1) in {36, 44, 52}, d_G = 16*(N_c + 1) in {144, 176, 208}, arXiv:2409.02630).",
+    "correlated_meat_finite_key": "L = l_c + 1 interleaved MEAT Renyi chain rule (arXiv:2611.10817 Theorem theorem:meatwithsourcecorrelations & Eq. eq:keylengthformula) with base-2 second-order EAT/MEAT coefficient c_2 = (ln 2 / 2) * V^2 and V = log2(2*d_K^2 + 1) + sqrt(2 + Var[f]) evaluated at the idealized Var[f] -> 0 floor (c_2 = (ln 2 / 2)*(log2(9) + sqrt(2))^2 bits, eps_PA = eps_EV = 1e-12, arXiv:2409.02630 Thm. 1), compared against unscaled L = 1 MEAT accounting (distinct from arXiv:2606.29943 EUR+Azuma phase-error accounting)."
+  },
+  "parameters": {
+    "pmbb84_p_z": 0.5,
+    "pmbb84_qber": 0.05,
+    "bypass_xi_grid": [
+      0.0,
+      1e-05,
+      0.0001,
+      0.001,
+      0.005
+    ],
+    "cutoff_fr_tau": 0.002,
+    "cor_lowerboundpert_eta_grid": [
+      0.001,
+      1e-06,
+      1e-09,
+      1e-12
+    ],
+    "ambient_dimension_d_prime_grid": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "winick_eps_grid": [
+      1e-06,
+      1e-08
+    ],
+    "leaky_bb84_p_z": 0.7,
+    "leaky_bb84_qber": 0.03,
+    "leaky_bb84_eta_det": [
+      1.0,
+      0.7
+    ],
+    "leaky_bb84_gamma_grid": [
+      0.0,
+      0.0001,
+      0.001
+    ],
+    "dmcv_qpsk_alpha": 0.45,
+    "dmcv_qpsk_eta_ch_grid": [
+      0.4,
+      0.25
+    ],
+    "dmcv_qpsk_excess_noise": 0.02,
+    "dmcv_qpsk_fock_N_c_grid": [
+      8,
+      10,
+      12
+    ],
+    "meat_N_total_grid": [
+      100000,
+      300000,
+      1000000,
+      3000000,
+      10000000,
+      100000000,
+      1000000000,
+      10000000000
+    ],
+    "meat_eps_pa": 1e-12,
+    "meat_eps_ev": 1e-12,
+    "fiber_attenuation_db_per_km": 0.2
+  },
+  "quantities": {
+    "pmbb84_ideal_unsifted_relent_exact_bits": {
+      "value": 0.35680152144202193,
+      "uncertainty_or_tol": 1e-15,
+      "units": "bits_per_round",
+      "precision_digits": 15
+    },
+    "pmbb84_ideal_shunted_dual_lb_bits": {
+      "value": 0.35680101920447926,
+      "uncertainty_or_tol": 1e-07,
+      "units": "bits_per_round",
+      "precision_digits": 7
+    },
+    "pmbb84_ideal_asymptotic_keyrate_exact_bits": {
+      "value": 0.21360304288404386,
+      "uncertainty_or_tol": 1e-15,
+      "units": "bits_per_round",
+      "precision_digits": 15
+    },
+    "pmbb84_coherent_vn_analytic_sqrt_xi_coeff_bits": {
+      "value": 0.01839406570038504,
+      "uncertainty_or_tol": 1e-15,
+      "units": "bits_per_sqrt_xi",
+      "precision_digits": 15
+    },
+    "pmbb84_cutoff_fr_overshoot_xi1e4_bits": {
+      "value": 0.009291812705424507,
+      "uncertainty_or_tol": 1e-07,
+      "units": "bits_per_round",
+      "precision_digits": 6
+    },
+    "pmbb84_cutoff_fr_overshoot_xi5e3_bits": {
+      "value": 0.0676330432568043,
+      "uncertainty_or_tol": 1e-07,
+      "units": "bits_per_round",
+      "precision_digits": 6
+    },
+    "pmbb84_zero_ext_cor_lowerboundpert_min_eig_eta1e12": {
+      "value": -1.9752302165001312,
+      "uncertainty_or_tol": 1e-12,
+      "units": "eigenvalue",
+      "precision_digits": 12
+    },
+    "pmbb84_shunted_dual_xi1e4_lb_bits": {
+      "value": 0.3474693281164704,
+      "uncertainty_or_tol": 1e-06,
+      "units": "bits_per_round",
+      "precision_digits": 7
+    },
+    "pmbb84_shunted_dual_gap_xi1e4_d128_bits": {
+      "value": 4.1047556129270024e-05,
+      "uncertainty_or_tol": 1e-07,
+      "units": "bits_per_round",
+      "precision_digits": 6
+    },
+    "pmbb84_winick_eps1e6_gap_xi1e4_d128_bits": {
+      "value": 0.010171567164442397,
+      "uncertainty_or_tol": 1e-07,
+      "units": "bits_per_round",
+      "precision_digits": 7
+    },
+    "pmbb84_d128_contrast_ratio_vs_winick_eps1e6": {
+      "value": 247.79957989238966,
+      "uncertainty_or_tol": 0.1,
+      "units": "dimensionless",
+      "precision_digits": 5
+    },
+    "leaky_bb84_gamma1e3_net_keyrate_shunted_bits": {
+      "value": 0.19995004927316873,
+      "uncertainty_or_tol": 1e-06,
+      "units": "bits_per_round",
+      "precision_digits": 6
+    },
+    "leaky_bb84_gamma1e3_ks2404_clarabel_bits": {
+      "value": 0.26891986299745935,
+      "uncertainty_or_tol": 1e-06,
+      "units": "bits_per_round",
+      "precision_digits": 7
+    },
+    "dmcv_qpsk_nc12_eta040_net_keyrate_shunted_bits": {
+      "value": 0.032684864124856716,
+      "uncertainty_or_tol": 1e-06,
+      "units": "bits_per_round",
+      "precision_digits": 6
+    },
+    "dmcv_qpsk_nc12_eta040_net_keyrate_winick_eps1e6_bits": {
+      "value": 0.016170153015558242,
+      "uncertainty_or_tol": 1e-06,
+      "units": "bits_per_round",
+      "precision_digits": 6
+    },
+    "dmcv_qpsk_nc12_eta025_net_keyrate_shunted_bits": {
+      "value": 0.015761681778389658,
+      "uncertainty_or_tol": 1e-06,
+      "units": "bits_per_round",
+      "precision_digits": 6
+    },
+    "dmcv_qpsk_nc12_eta025_net_keyrate_winick_eps1e6_bits": {
+      "value": -0.0007544997268758014,
+      "uncertainty_or_tol": 1e-06,
+      "units": "bits_per_round",
+      "precision_digits": 5
+    },
+    "meat_c2_renyi_qubit_bits": {
+      "value": 7.283010538149118,
+      "uncertainty_or_tol": 1e-14,
+      "units": "bits_per_round",
+      "precision_digits": 14
+    },
+    "meat_L_star_real_N1e6": {
+      "value": 35.421783941943715,
+      "uncertainty_or_tol": 1e-10,
+      "units": "blocks",
+      "precision_digits": 12
+    },
+    "meat_l_c_star_N1e6_pulses": {
+      "value": 35,
+      "uncertainty_or_tol": 0.0,
+      "units": "pulses",
+      "precision_digits": 16
+    },
+    "meat_l_c_star_N1e7_50km_pulses": {
+      "value": 3,
+      "uncertainty_or_tol": 0.0,
+      "units": "pulses",
+      "precision_digits": 16
+    }
+  },
+  "verification": {
+    "conservation_residuals": {
+      "sympy_theorem1_rhoA_char_poly_residual": 0,
+      "sympy_theorem1_euler_2x2_residual": 0,
+      "sympy_theorem2_schur_complement_residual": 0,
+      "sympy_theorem2_embedding_relent_residual": 0,
+      "sympy_theorem2_extra_mode_gradient_residual": 0,
+      "sympy_theorem3_stationarity_residual": 0,
+      "sympy_theorem3_L_star_and_N_min_root_residual": 0,
+      "pmbb84_ideal_trace_residual": 1.1102230246251565e-16,
+      "pmbb84_ideal_hermiticity_fro_residual": 8.114353330595029e-17,
+      "pmbb84_max_equality_constraint_residual": 3.0179470034141787e-12,
+      "leaky_bb84_max_equality_constraint_residual": 9.794276500940668e-12,
+      "dmcv_qpsk_max_equality_constraint_residual": 1.0275105558066322e-09,
+      "max_euler_1homogeneity_residual_all_protocols": 1.9984014443252818e-15,
+      "min_shunted_dual_Z_bar_eig_mp50_raw": 9.499463290595131e-08,
+      "pmbb84_ideal_fr_min_eig_rho_raw": -1.639842078662116e-17,
+      "pmbb84_xi1e4_clarabel_gr_min_eig_rho_raw": -1.763015767752408e-09,
+      "pmbb84_xi1e4_strict_feasible_min_eig_rho_raw": 3.977794022200753e-08,
+      "kt2_8_to_20_isometric_embedding_diff_bits": 4.923504883791452e-07
+    },
+    "solver_cross_checks": {
+      "clarabel_vs_scs_max_diff_all_protocols": 8.439477428012765e-07,
+      "pmbb84_clarabel_vs_scs_max_diff": 8.439477428012765e-07,
+      "leaky_bb84_clarabel_vs_scs_max_diff": 7.734378367763028e-07,
+      "dmcv_qpsk_clarabel_vs_scs_max_diff": 5.909203415477293e-08,
+      "pmbb84_ideal_shunted_vs_analytic_diff": 5.022375426655401e-07
+    },
+    "matched_controls": [
+      {
+        "id": "MC1_shunted_dual_vs_winick_global_depolarization_d128",
+        "description": "pmBB84 with sub-cutoff coherent Trojan/modulator bypass (xi = 1e-4, p_z = 0.50, Q = 0.05) across ambient bypass dimension d' = 128: Exposing-Cone Shunted Fenchel-Lagrangian Dual vs. Winick-Lutkenhaus-Coles / arXiv:2603.21843 Global Depolarization (eps = 1e-6).",
+        "matched_observables": "Identical source-replacement rho_A(xi=1e-4), identical Bob QBER Q = 0.05 and mismatched-basis counts, and identical ambient dimension d' = 128.",
+        "candidate_value": 4.1047556129270024e-05,
+        "control_value": 0.010171567164442397,
+        "units": "bits_per_round",
+        "notes": "Exposing-Cone Shunted Dual gap stays completely flat at 4.104756e-05 bits from d'=8 to d'=128 (4.92e-07 residual on explicit 8->20 embedding), whereas Winick eps=1e-6 degrades linearly as Theta(eps*d'*log2(1/eps)) to 0.010172 bits (247.8x tighter)."
+      },
+      {
+        "id": "MC2_dmcv_qpsk_nc12_30km_shunted_vs_winick",
+        "description": "4-state QPSK DM-CV-QKD reverse reconciliation at 30 km (eta_ch = 0.25, alpha = 0.45, excess = 0.02, Fock cutoff N_c = 12, d' = 52, d_G = 208): Exposing-Cone Shunted Dual vs. Winick global depolarization (eps = 1e-6).",
+        "matched_observables": "Identical 4-state coherent overlap Gram matrix rho_A, identical quadrature moments (X, P, n), identical quadrant heterodyne POVM and EC leak H(Z|X) = 1.955864 bits.",
+        "candidate_value": 0.015761681778389658,
+        "control_value": -0.0007544997268758014,
+        "units": "bits_per_round",
+        "notes": "Winick eps=1e-6 continuity deduction 2*zeta_eps = 0.016509 bits wipes out 104.79% of the 30-km QPSK key rate, leaving -0.000754 bits/round, while Exposing-Cone Shunted Dual certifies 0.015762 bits/round."
+      },
+      {
+        "id": "MC3_cutoff_fr_vs_shunted_dual_subcutoff_bypass",
+        "description": "Spectral-cutoff Facial Reduction (tau_FR = 2e-3 > min_eig(rho_A) = xi/4) vs. Exposing-Cone Shunted Dual under sub-cutoff bypass xi = 5e-3.",
+        "matched_observables": "Identical pmBB84 setup (p_z = 0.50, Q = 0.05) with coherent bypass distinguishability xi = 5e-3.",
+        "candidate_value": 0.28914169826218233,
+        "control_value": 0.356801420842228,
+        "units": "bits_per_round",
+        "notes": "Cutoff FR certifies an unsound 0.356801 bits/round, overshooting true feasible attack UB (0.289168) by +0.067633 bits (+23.39%), whereas Shunted Dual certifies a strict lower bound 0.289142 <= UB."
+      },
+      {
+        "id": "MC4_meat_L_scaled_vs_unscaled_pa_N1e6",
+        "description": "Correlated-source finite-key QKD at N = 10^6 pulses and modulator correlation span l_c = 40 (L = 41 interleaved blocks, eps_PA = eps_EV = 1e-12): arXiv:2611.10817 L-scaled MEAT vs. unscaled L = 1 PA accounting.",
+        "matched_observables": "Identical single-round shunted key rate r_inf = 0.204271 bits/round (xi = 1e-4) and identical security budgets eps_PA = eps_EV = 1e-12.",
+        "candidate_value": 0.0,
+        "control_value": 0.1701123505949996,
+        "units": "bits_per_round",
+        "notes": "Under arXiv:2611.10817 L-scaled Renyi PA, finite-key rate drops strictly to 0.0 at critical span l_c* = 35 pulses (0.0 at l_c = 40), whereas unscaled L=1 MEAT accounting falsely predicts 0.170112 bits/round."
+      }
+    ],
+    "kill_tests": [
+      {
+        "id": "KT1",
+        "hypothesis_attacked": "Sub-cutoff Trojan/bypass O(sqrt(xi)) false-clear overshoot in spectral-cutoff FR (arXiv:2104.03847 cor:lowerbound) and dual PSD failure in zero-extended cor:lowerboundpert vs. Exposing-Cone Shunted Dual.",
+        "passed": true,
+        "metric": 0.0676330432568043,
+        "notes": "Cutoff FR overshoots true UB across all xi in [1e-5, 5e-3] by +0.002931 to +0.067633 bits (+23.39% at xi=5e-3); zero-extended cor:lowerboundpert yields min_eig(Z_phi) in [-1.9752, -1.9618] < 0; full 8x8 Shunted Dual at xi=0 restores min_eig(Z_bar) = +1.00e-07 and all xi sweeps maintain min_eig >= +1.16e-07 with <= -6.36e-06 overshoot."
+      },
+      {
+        "id": "KT2",
+        "hypothesis_attacked": "Ambient-dimension d' invariance of Exposing-Cone Shunted Dual across d' = 8..128 and explicit 8->20 isometric nullspace embedding at the QKD optimum vs. Winick global depolarization continuity penalty.",
+        "passed": true,
+        "metric": 247.79957989238966,
+        "notes": "Shunted Dual gap stays flat at 4.104756e-05 bits across real d'=8..128 embedded SDPs (4.92e-07 diff on explicit 8->20 embedding at lb8=0.347399 bits, extra-mode gradient 0.00e+00), beating Winick eps=1e-6 by 247.8x at d'=128."
+      },
+      {
+        "id": "KT3",
+        "hypothesis_attacked": "Multi-protocol un-clamped dual-solver closure across pmBB84 (d=8), Leaky/Mismatched BB84 (d=12, KS 2404.17016 + Shunted Dual), and 4-state QPSK DM-CV-QKD (N_c=8,10,12; d'=36..52, d_G=144..208).",
+        "passed": true,
+        "metric": 8.439477428012765e-07,
+        "notes": "Max CLARABEL vs SCS discrepancy across all 3 protocols = 8.44e-07 <= 1e-6; both solvers maintain raw 50d mpmath min_eig(Z_bar) > 0; at 30 km (N_c=12), Winick eps=1e-6 (including non-homogeneity remainder) erases 104.79% of key rate vs Shunted Dual."
+      },
+      {
+        "id": "KT4",
+        "hypothesis_attacked": "Closed-form L-stream correlated-source MEAT critical memory span l_c*(N) across N in [1e5, 1e10] and fiber distances {0, 25, 50} km vs. unscaled L=1 MEAT accounting.",
+        "passed": true,
+        "metric": 35,
+        "notes": "Theorem 3 exact l_c*(N) matches 50d mpmath optimization identically across all N (l_c* = 35 pulses at N = 1e6; l_c* = 354, 35, 3 pulses at N = 1e7 across 0, 25, 50 km fiber), killing short-block key rates where unscaled L=1 MEAT predicts 0.1701 bits/round."
+      }
+    ],
+    "domain_of_validity": {
+      "regime": "Asymptotic and finite-key prepare-and-measure QKD (pmBB84, leaky/mismatched BB84, and truncated-Fock QPSK DM-CV-QKD) under single-photon + vacuum truncation (d_B = 3 under efficiency mismatch, since general qubit squashing fails for eta_0 != eta_1 per arXiv:2608.09674 App. B) or finite-Fock-cutoff truncation and finite-memory correlated sources (L = l_c + 1).",
+      "caveats": [
+        "Bypass / Trojan Leakage Regime: Coherent O(sqrt(xi)) key-rate erosion requires explicit source-replacement off-diagonal cross-terms in rho_{AB} to remain unclipped by spectral-cutoff FR; when tau_FR < lambda_min(rho_A) by > 10x and full-rank rho is retained, cutoff overshoot vanishes, whereas any sub-cutoff leak xi > 0 with lambda_min(rho_A) < tau_FR triggers +O(sqrt(xi)) false-clear overshoot.",
+        "Exposing-Cone Schur Requirement: Proposition 2 (Schur-complement shunting) requires the active-core dual block Z_bar_VV to be strictly positive definite (Z_bar_VV >> lam_margin * I_V); when Z_bar_VV lacks interior margin on the active face, no nullspace exposing-cone ray alone can lift the full operator strictly into the PSD cone.",
+        "DM-CV-QKD Fock Cutoff & Dimension Reduction: Protocol 3 QPSK evaluations truncate Bob's optical mode at N_c in {8, 10, 12} (truncation tail < 1e-14 at alpha = 0.45, eta_ch <= 0.40); infinite-dimensional deployment requires adding a trace-distance weight correction W (arXiv:2409.02630 Thm. 2 / Upadhyaya et al. 2021) on top of the finite-dimensional Shunted Dual bound.",
+        "Non-Commuting Relative Entropy SDPs: Under detector efficiency mismatch (Protocol 2, [G(rho), Z(G(rho))] != 0), naive operator-perspective Gauss-Radau approximates Belavkin-Staszewski relative entropy D_BS >= D; non-commuting lower bounds must use Kossmann-Schwonnek (arXiv:2404.17016 Prop. 1) or the Fenchel-Lagrangian Shunted Dual directly on Umegaki D.",
+        "Second-Order Renyi MEAT Crossover: Theorem 3 uses the base-2 EAT/MEAT second-order expansion H_alpha >= r_inf - c_2*(alpha - 1) with c_2 = (ln 2 / 2) * V^2 and V = log2(2*d_K^2 + 1) + sqrt(2 + Var[f]) at the idealized Var[f] -> 0 limit (providing an optimistic upper bound on l_c*(N); nonzero test variance Var[f] > 0 increases c_2 and tightens l_c*(N) further); correlations decaying exponentially rather than hard-cut at l_c require an additional source-truncation trace-distance penalty (arXiv:2611.10817 Sec. 4)."
+      ]
+    }
+  }
+}

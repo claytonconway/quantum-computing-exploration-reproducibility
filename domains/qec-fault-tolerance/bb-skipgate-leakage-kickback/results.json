@@ -1,0 +1,710 @@
+{
+  "schema_version": "1.0",
+  "stream_id": "ws_02_bb_skipgate_leakage_hook_architecture",
+  "title": "Odd-Overlap Anticommutation, Simultaneous Depth-7 Ancilla Kickback, and Block-Separated Hook Distance in Bivariate-Bicycle qLDPC Leakage Circuits",
+  "status": "verified",
+  "updated_at": "2026-12-08",
+  "conventions": {
+    "algebra": "GF(2) symplectic stabilizer formalism and group-ring polynomials over F_2[x, y]/(x^ell - 1, y^m - 1) and ZZ[x, y]/(x^ell - 1, y^m - 1)",
+    "css_matrices": "H_X = [A | B], H_Z = [B^T | A^T] with weight-3 distinct-monomial blocks A = A_1 + A_2 + A_3, B = B_1 + B_2 + B_3 on n = 2 * ell * m data qubits partitioned into L (indices 0..ell*m-1) and R (indices ell*m..2*ell*m-1)",
+    "skip_gate_model": "Deterministic hardware cancelled-CNOT leakage (CNOT -> I whenever control or target lies in leaked set E_skip = E_L union E_R, diagonal projectors D_L, D_R)",
+    "supercheck_contraction": "Exact GF(2) left-nullspace contraction R_{Z,sc} = ker_GF2(H_Z[:, E_skip]^T), R_{X,sc} = ker_GF2(H_X[:, E_skip]^T)",
+    "information_and_error_units": "Logical error rate (LER) per memory trial (block failure if any of k logical observables flips); fault distances in integer Hamming / elementary-fault weight; Farkas duals in exact fractions.Fraction rational arithmetic without floating-point clamping"
+  },
+  "parameters": {
+    "bb_codes": [
+      {
+        "name": "[[72,12,6]]",
+        "ell": 6,
+        "m": 6,
+        "a_terms": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "b_terms": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "d": 6
+      },
+      {
+        "name": "[[90,8,10]]",
+        "ell": 15,
+        "m": 3,
+        "a_terms": [
+          [
+            9,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "b_terms": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        "d": 10
+      },
+      {
+        "name": "[[108,8,10]]",
+        "ell": 9,
+        "m": 6,
+        "a_terms": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "b_terms": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "d": 10
+      },
+      {
+        "name": "[[144,12,12]]",
+        "ell": 12,
+        "m": 6,
+        "a_terms": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "b_terms": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "d": 12
+      }
+    ],
+    "surface_baseline_distances": [
+      3,
+      5
+    ],
+    "noisy_2round_circuit_benchmark": {
+      "active_rounds": 2,
+      "p_gate_2q_and_reset_meas_error": 0.002,
+      "baseline_alpha_idle": 0.1,
+      "baseline_p_skip": 0.03,
+      "data_idle_steps_per_round_depth7": 2,
+      "data_idle_steps_per_round_split12": 8,
+      "spacetime_detector_slices": 3
+    },
+    "kt2_crossover_sweep": {
+      "protocol": "Circuit-level non-destructive in-flight LRU memory cycle (8 vs 2 data idle steps/round, p_gate reset/meas/2Q noise, hook-aware DEM, support-confined post-LRU stitch)",
+      "alpha_idle_grid": [
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "p_skip_grid": [
+        0.0,
+        0.005,
+        0.012,
+        0.02,
+        0.03
+      ],
+      "p_gate": 0.003,
+      "shots_per_basis_per_cell": 130
+    },
+    "decoder_parameters": {
+      "decoder": "Hook-aware circuit-DEM ldpc BpOsdDecoder + GF(2) Gaussian erasure ML stitch",
+      "bp_method": "minimum_sum",
+      "ms_scaling_factor": 0.625,
+      "max_iter": 24,
+      "osd_method": "osd_cs",
+      "osd_order": 2
+    }
+  },
+  "quantities": {
+    "bb72_unique_nondisjoint_xz_pairs": {
+      "value": 324,
+      "uncertainty_or_tol": 0.0,
+      "units": "pairs",
+      "precision_digits": 16
+    },
+    "bb72_single_skip_odd_anticommuting_triples": {
+      "value": 648,
+      "uncertainty_or_tol": 0.0,
+      "units": "triples",
+      "precision_digits": 16
+    },
+    "bb90_unique_nondisjoint_xz_pairs": {
+      "value": 405,
+      "uncertainty_or_tol": 0.0,
+      "units": "pairs",
+      "precision_digits": 16
+    },
+    "bb90_single_skip_odd_anticommuting_triples": {
+      "value": 810,
+      "uncertainty_or_tol": 0.0,
+      "units": "triples",
+      "precision_digits": 16
+    },
+    "bb108_unique_nondisjoint_xz_pairs": {
+      "value": 486,
+      "uncertainty_or_tol": 0.0,
+      "units": "pairs",
+      "precision_digits": 16
+    },
+    "bb108_single_skip_odd_anticommuting_triples": {
+      "value": 972,
+      "uncertainty_or_tol": 0.0,
+      "units": "triples",
+      "precision_digits": 16
+    },
+    "bb144_unique_nondisjoint_xz_pairs": {
+      "value": 648,
+      "uncertainty_or_tol": 0.0,
+      "units": "pairs",
+      "precision_digits": 16
+    },
+    "bb144_single_skip_odd_anticommuting_triples": {
+      "value": 1296,
+      "uncertainty_or_tol": 0.0,
+      "units": "triples",
+      "precision_digits": 16
+    },
+    "all_4_bb_codes_odd_overlap_anticommutation_fraction": {
+      "value": 1.0,
+      "uncertainty_or_tol": 0.0,
+      "units": "dimensionless",
+      "precision_digits": 16
+    },
+    "total_single_skip_incident_triples_4_codes": {
+      "value": 3726,
+      "uncertainty_or_tol": 0.0,
+      "units": "triples",
+      "precision_digits": 16
+    },
+    "bravyi_valid_intact_depth7_schedules_count": {
+      "value": 936,
+      "uncertainty_or_tol": 0.0,
+      "units": "schedules",
+      "precision_digits": 16
+    },
+    "depth7_kickback_immune_schedules_count": {
+      "value": 0,
+      "uncertainty_or_tol": 0.0,
+      "units": "schedules",
+      "precision_digits": 16
+    },
+    "minimum_kickback_free_single_ancilla_cnot_depth": {
+      "value": 9,
+      "uncertainty_or_tol": 0.0,
+      "units": "cnot_layers",
+      "precision_digits": 16
+    },
+    "stim_tableaus_verified_against_kickback_formula": {
+      "value": 494,
+      "uncertainty_or_tol": 0.0,
+      "units": "circuits",
+      "precision_digits": 16
+    },
+    "bb72_noiseless_depth7_Lskip_x_supercheck_flips_of_256": {
+      "value": 69,
+      "uncertainty_or_tol": 0.0,
+      "units": "flips",
+      "precision_digits": 16
+    },
+    "bb72_noiseless_depth7_Rskip_z_supercheck_flips_of_256": {
+      "value": 132,
+      "uncertainty_or_tol": 0.0,
+      "units": "flips",
+      "precision_digits": 16
+    },
+    "bb144_noiseless_depth7_Lskip_x_supercheck_flips_of_256": {
+      "value": 58,
+      "uncertainty_or_tol": 0.0,
+      "units": "flips",
+      "precision_digits": 16
+    },
+    "all_4_codes_split12_noiseless_supercheck_flips_of_4096": {
+      "value": 0,
+      "uncertainty_or_tol": 0.0,
+      "units": "flips",
+      "precision_digits": 16
+    },
+    "bb72_inflight_lru_xmem_depth7_supercheck_ler": {
+      "value": 0.044,
+      "uncertainty_or_tol": 0.013,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb72_inflight_lru_xmem_split12_supercheck_ler": {
+      "value": 0.004,
+      "uncertainty_or_tol": 0.004,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb72_2round_noisy_xmem_depth7_naive_ler": {
+      "value": 0.308,
+      "uncertainty_or_tol": 0.0292,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb72_2round_noisy_xmem_depth7_sc_ler": {
+      "value": 0.008,
+      "uncertainty_or_tol": 0.0056,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb72_2round_noisy_xmem_split12_sc_ler": {
+      "value": 0.012,
+      "uncertainty_or_tol": 0.0069,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb108_2round_noisy_xmem_depth7_naive_ler": {
+      "value": 0.18125,
+      "uncertainty_or_tol": 0.0305,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb108_2round_noisy_xmem_depth7_sc_ler": {
+      "value": 0.0,
+      "uncertainty_or_tol": 0.0063,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb108_2round_noisy_xmem_split12_sc_ler": {
+      "value": 0.0,
+      "uncertainty_or_tol": 0.0063,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb108_2round_noisy_zmem_depth7_sc_ler": {
+      "value": 0.00625,
+      "uncertainty_or_tol": 0.0063,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb108_2round_noisy_zmem_split12_sc_ler": {
+      "value": 0.0,
+      "uncertainty_or_tol": 0.0063,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb144_2round_noisy_zmem_depth7_naive_ler": {
+      "value": 0.2375,
+      "uncertainty_or_tol": 0.0337,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb144_2round_noisy_zmem_depth7_sc_ler": {
+      "value": 0.0,
+      "uncertainty_or_tol": 0.0063,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "bb144_2round_noisy_zmem_split12_sc_ler": {
+      "value": 0.0,
+      "uncertainty_or_tol": 0.0063,
+      "units": "logical_error_rate",
+      "precision_digits": 4
+    },
+    "surface_d3_verified_distance": {
+      "value": 3,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "surface_d5_verified_distance": {
+      "value": 5,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb72_code_and_flagged_erasure_distance": {
+      "value": 6,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb72_split12_hook_distance_table2_x_order": {
+      "value": 5,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb72_split12_hook_distance_table2_z_order": {
+      "value": 5,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb72_split12_hook_distance_cycle_avoiding_block": {
+      "value": 6,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb90_code_and_flagged_erasure_distance": {
+      "value": 10,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb90_split12_hook_distance_table2_x_order": {
+      "value": 7,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb90_split12_hook_distance_table2_z_order": {
+      "value": 6,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb90_split12_hook_distance_naive_block_short_cycle": {
+      "value": 6,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb90_split12_hook_distance_cycle_avoiding_block": {
+      "value": 8,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb108_code_and_flagged_erasure_distance": {
+      "value": 10,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb108_split12_hook_distance_table2_x_order": {
+      "value": 7,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb108_split12_hook_distance_table2_z_order": {
+      "value": 6,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb108_split12_hook_distance_cycle_avoiding_block": {
+      "value": 8,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb144_code_and_flagged_erasure_distance": {
+      "value": 12,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb144_split12_hook_distance_table2_x_order": {
+      "value": 9,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb144_split12_hook_distance_table2_z_order": {
+      "value": 8,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb144_split12_hook_distance_naive_block": {
+      "value": 10,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb144_split12_hook_distance_cycle_avoiding_block_lb": {
+      "value": 10,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "kt1_bb72_m5_random_erasure_recoverability": {
+      "value": 1.0,
+      "uncertainty_or_tol": 0.0,
+      "units": "fraction",
+      "precision_digits": 16
+    },
+    "kt1_bb144_m8_random_erasure_recoverability": {
+      "value": 1.0,
+      "uncertainty_or_tol": 0.0,
+      "units": "fraction",
+      "precision_digits": 16
+    },
+    "kt1_x_stabilizer_m6_syzygy_rank": {
+      "value": 5,
+      "uncertainty_or_tol": 0.0,
+      "units": "rank",
+      "precision_digits": 16
+    },
+    "kt2_idle_crossover_alpha_at_pskip_0p030": {
+      "value": 1.7857,
+      "uncertainty_or_tol": 0.25,
+      "units": "idle_to_gate_ratio",
+      "precision_digits": 4
+    },
+    "kt4_homogeneous_gf2_parity_lp_min_all_codes": {
+      "value": 1.0,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "kt4_bb72_farkas_dual_value_at_50_cuts": {
+      "value": 3.60601058,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 8
+    },
+    "kt4_bb72_farkas_dual_value_at_200_cuts": {
+      "value": 4.5661976,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 8
+    },
+    "kt4_bb72_farkas_final_dual_value_sector0": {
+      "value": 5.00933488,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 8
+    },
+    "kt4_bb72_global_farkas_certified_integer_distance": {
+      "value": 6,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "kt4_bb72_punctured_m1_farkas_certified_distance": {
+      "value": 5,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "kt4_bb72_punctured_m2_farkas_certified_distance": {
+      "value": 4,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "kt4_bb72_punctured_m3_farkas_certified_distance": {
+      "value": 3,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb72_single_s3_hook_data_only_bposd_failures_of_36": {
+      "value": 36,
+      "uncertainty_or_tol": 0.0,
+      "units": "count",
+      "precision_digits": 16
+    },
+    "bb72_single_s3_hook_data_only_milp_ml_failures_of_36": {
+      "value": 0,
+      "uncertainty_or_tol": 0.0,
+      "units": "count",
+      "precision_digits": 16
+    },
+    "bb72_single_s3_hook_expanded_dem_bposd_failures_of_36": {
+      "value": 0,
+      "uncertainty_or_tol": 0.0,
+      "units": "count",
+      "precision_digits": 16
+    },
+    "bb72_simultaneous_depth7_2round_spacetime_hook_distance": {
+      "value": 6,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb72_split12_table2_order_2round_spacetime_hook_distance": {
+      "value": 5,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    },
+    "bb72_split12_cycle_avoiding_block_2round_spacetime_hook_distance": {
+      "value": 6,
+      "uncertainty_or_tol": 0.0,
+      "units": "fault_weight",
+      "precision_digits": 16
+    }
+  },
+  "verification": {
+    "conservation_residuals": {
+      "css_commutativity_hx_hz_mod2_all_4_codes": 0.0,
+      "symplectic_logical_biorthogonality_lx_lz_mod2_all_4_codes": 0.0,
+      "tanner_4cycle_count_hx_hz_all_4_codes": 0.0,
+      "single_skip_supercheck_commutativity_violations_414_skips": 0.0,
+      "symbolic_depth7_kickback_identity_residual": 0.0,
+      "split12_multi_skip_supercheck_kickback_residual": 0.0,
+      "noiseless_split12_supercheck_flip_rate_4096_readings": 0.0,
+      "exact_rational_farkas_dual_feasibility_violation": 0.0,
+      "single_coset_farkas_cut_rank_purity_residual": 0.0
+    },
+    "solver_cross_checks": {
+      "stim_tableau_vs_algebraic_kickback_494_circuits_max_diff": 0.0,
+      "surface_code_z3_vs_highs_milp_vs_mitm_distance_max_diff": 0.0,
+      "surface_code_pymatching_vs_gf2_erasure_ml_300_trials_diff": 0.0,
+      "bb_hook_distances_check_mitm_vs_flat_mitm_vs_milp_vs_z3_max_diff": 0.0,
+      "kt1_punctured_bb72_mitm_vs_highs_milp_distance_max_diff": 0.0,
+      "bposd_vs_highs_milp_ml_post_stitch_logical_discrepancies_60_shots": 0.0,
+      "bb72_farkas_rational_dual_certified_lb_vs_exact_distance_gap": 0.0
+    },
+    "matched_controls": [
+      {
+        "id": "MC1_noiseless_L_vs_R_skip_kickback_duality",
+        "description": "Noiseless 2-round Stim TableauSimulator single-qubit skip across [[72,12,6]], [[90,8,10]], [[108,8,10]], and [[144,12,12]]: Non-Interleaved Split-12 + GF(2) Super-Check vs. Bravyi Simultaneous Depth-7 + GF(2) Super-Check",
+        "matched_observables": "Identical BB code matrices, identical skipped data qubit (q_0 = 0 in L or q_0 = n/2 in R), identical 2 consecutive skipped syndrome cycles after clean Round 0, and identical pairwise GF(2) super-check detectors",
+        "candidate_value": 0.0,
+        "control_value": 0.362305,
+        "units": "supercheck_flip_fraction",
+        "notes": "Split-12 achieves 0 / 4,096 super-check flips across all 4 BB codes and both L/R blocks, whereas Simultaneous Depth-7 suffers 742 / 2,048 (36.23%) flips on the kickback-coupled basis (742 / 4,096 = 18.12% across all X+Z super-check readings: X-superchecks for L-skips; Z-superchecks for R-skips)."
+      },
+      {
+        "id": "MC2_inflight_active_round_skipgate_lru_xmemory",
+        "description": "In-flight [[72,12,6]] X-memory physical skip-gate round (p_pauli = 0.015, p_skip = 0.022, 250 Stim TableauSimulator shots) with support-confined non-destructive post-LRU erasure stitch: Split-12 + Super-Check vs. Simultaneous Depth-7 + Super-Check (and Optimistic Pauli-replacement leakage control)",
+        "matched_observables": "Identical skipped qubit realizations, identical data Z-error realizations, identical BpOsdDecoder parameters (min-sum 0.625, osd_cs order 2), and identical post-LRU GF(2) erasure stitch on E_skip",
+        "candidate_value": 0.004,
+        "control_value": 0.044,
+        "units": "logical_error_rate",
+        "notes": "Split-12 + Super-Check achieves LER = 0.004 (1/250) vs. Depth-7 + Super-Check LER = 0.044 (11/250, 11.0x reduction), while commuting Pauli-replacement leakage (0/250) severely underestimates Depth-7 physical skip-gate failure."
+      },
+      {
+        "id": "MC3_2round_spacetime_supercheck_vs_naive_destructive_memory",
+        "description": "Full 2-round noisy Stim TableauSimulator destructive-readout memory across [[72,12,6]], [[90,8,10]], [[108,8,10]], and [[144,12,12]] (p_gate = 0.0020 reset/meas/2Q noise, alpha_idle = 0.10, p_skip = 0.030, Split-12 mid-cycle meas/reset paying 8 vs. 2 data idle steps/round) decoded over hook-aware 3-slice space-time DEM (d_1, d_2, d_3): Super-Check Contraction vs. Uncontracted Naive Skip-Gate",
+        "matched_observables": "Identical leaked qubit sets per shot, identical ancilla reset/measurement and 15-Pauli two-qubit gate noise p_gate = 0.0020, identical per-step surviving-data idle rate p_idle = 0.0002, and identical hook-aware 3-slice space-time BpOsdDecoder",
+        "candidate_value": 0.008,
+        "control_value": 0.308,
+        "units": "logical_error_rate",
+        "notes": "GF(2) super-check contraction + hook-aware 3-slice space-time DEM collapses end-of-line destructive memory LER by 20.8x to >40x across all 4 BB codes (>33x across every code for Depth-7 + Super-Check: [[72,12,6]] X-mem 0.308 -> 0.008 [38.5x] in Depth-7 SC and 0.012 [25.7x] in Split-12 SC, Z-mem 0.332 -> 0.000 [0 vs 83] in Depth-7 SC and 0.016 [20.8x] in Split-12 SC; [[144,12,12]] X/Z-mem 0.275/0.238 -> 0.000/0.000 in both Depth-7 SC and Split-12 SC), showing that kickback-free destructive readout s_3 = H_sc m_data absorbs single-qubit rank-1 (Hamming weight 1 or 2 per skipped qubit in RREF super-check coordinates) Depth-7 kickback as measurement slack."
+      },
+      {
+        "id": "MC4_cycle_avoiding_block_vs_table2_order_in_split12_hooks",
+        "description": "Exact non-interleaved (Split-12 / single-slice) mid-round ancilla X- and Z-hook fault distance on H [E_hook(pi) | I_n] (cuts s in {2, 3, 4}) across all 4 BB codes: Split-12 Cycle-Avoiding Block-Separated [A1,A2,A3,B3,B1,B2] vs. Split-12 Reusing Bravyi Table 2's Interleaved X/Z Gate Orderings",
+        "matched_observables": "Identical CSS check matrices H_X, H_Z, identical symplectic logicals L_X, L_Z, identical non-interleaved Split-12 half-round structure (zero cross-basis concurrent self-flagging), and identical mid-round ancilla cut set s in {2, 3, 4}",
+        "candidate_value": 8,
+        "control_value": 6,
+        "units": "fault_weight",
+        "notes": "Whereas intact Simultaneous Depth-7 uses concurrent Round-6 R->Z(A2) / Round-2 X->L(A2) cross-basis self-flagging across two detector slices to achieve d_circ = 6 on intact [[72,12,6]] (Bravyi et al. 2024, verified d_spacetime = 6 in Stage 2E), eliminating skip-gate kickback via Non-Interleaved Split-12 removes cross-basis self-flagging and drops Table 2's interleaved order inside Split-12 to min(d_{X,hook}, d_{Z,hook}) = (5, 6, 6, 8); switching Split-12 to cycle-avoiding block ordering [A1,A2,A3,B3,B1,B2] restores full non-interleaved hook distance across all 4 codes: [[72,12,6]] 5 -> 6 (= d), [[90,8,10]] 6 -> 8 (X: 7 -> 8, Z: 6 -> 8), [[108,8,10]] 6 -> 8 (X: 7 -> 8, Z: 6 -> 8), and [[144,12,12]] 8 -> >= 10 (X: 9 -> >= 10, Z: 8 -> >= 10)."
+      }
+    ],
+    "kill_tests": [
+      {
+        "id": "KT1",
+        "hypothesis_attacked": "KT1: Multi-leakage percolation & GF(2) super-check rank-loss scaling across m = 1..8 simultaneous leaked data qubits on [[72,12,6]], [[90,8,10]], [[108,8,10]], and [[144,12,12]] BB codes (testing exact erasure fault-distance erosion d_eff(E_skip) and super-check gauge contraction breakdown when leaked sets hit logical/stabilizer supports).",
+        "passed": true,
+        "metric": 1.0,
+        "notes": "100% (120/120 per m) unique erasure recoverability verified across all m <= d - 1 (m = 1..5 on [[72,12,6]]; all m = 1..8 on [[90,8,10]], [[108,8,10]], [[144,12,12]]). Adversarial logical-support slicing certifies exact linear distance erosion d_eff = 6 - m (MITM == HiGHS MILP, 0 diff) and sharp collapse at m = d = 6, while stabilizer-support clustering at m = 6 exhibits an exact rank-5 syzygy saving 1 super-check."
+      },
+      {
+        "id": "KT2",
+        "hypothesis_attacked": "KT2: Multi-round noisy Stim circuit-level comparison (Split-12 depth idle/decoherence penalty vs Simultaneous Depth-7 ancilla-kickback corruption across X-memory and Z-memory, sweeping physical gate/idle error and skip-gate leakage fraction p_skip with BP-OSD decoding).",
+        "passed": true,
+        "metric": 1.7857,
+        "notes": "35-cell circuit-level non-destructive in-flight LRU phase map (alpha_idle in [0.10, 3.00] x p_skip in [0.000, 0.030], p_gate = 0.0030 reset/meas/2Q noise, Split-12 mid-cycle reset paying 8 vs. 2 data idle steps/round, 260 X+Z shots/cell) establishes an honest two-regime boundary: without destructive surviving-data readout, Split-12 + Super-Check outperforms Depth-7 + Super-Check across low-idle active-leakage hardware up to an interpolated Monte Carlo crossover alpha_idle* = 1.7857 +/- 0.25 at p_skip = 0.030, whereas high idle decoherence (or end-of-line destructive 3-slice space-time readout) favors Simultaneous Depth-7."
+      },
+      {
+        "id": "KT3",
+        "hypothesis_attacked": "KT3: Non-interleaved (Split-12 / single-slice) unflagged ancilla hook-orientation census across [[72,12,6]], [[90,8,10]], [[108,8,10]], and [[144,12,12]] schedules (exact GF(2)-linear Check-DFS vs Bloom-free Static-Row DFS vs Flat-MITM vs HiGHS MILP fault-distance verification comparing Table 2's interleaved ordering [A2,B2,B1,B3,A1,A3] inside Split-12 against block-separated [A1,A2,A3,B1,B2,B3], cycle-avoiding [A1,A2,A3,B3,B1,B2], and cyclic permutations).",
+        "passed": true,
+        "metric": 0.0,
+        "notes": "60 non-interleaved code-schedule fault matrices H [E_hook(pi) | I_n] certified via GF(2)-linear 26-bit Bloom-pruned check-DFS, cross-checked with 0 discrepancies against 4 full 360-column [[144,12,12]] Bloom-free static-row exact DFS matrices, 15 full [[72,12,6]] 72-bit Flat Bidirectional MITM matrices, and 4 full [[72,12,6]] HiGHS MILP matrices (plus 15 full Bloom-free matrices, 6 2-round Simultaneous vs. Split-12 space-time matrices, and 3 d >= 10 witness-submatrix MILP/Z3 SMT checks in 02_solve.py). Proves that once Split-12 removes simultaneous two-slice cross-basis self-flagging (which gave d_circ = 6 on intact simultaneous [[72,12,6]]), reusing Table 2's interleaved gate orderings inside Split-12 degrades to d_{X,hook} = (5, 7, 7, 9) and d_{Z,hook} = (5, 6, 6, 8), whereas cycle-avoiding block [A1,A2,A3,B3,B1,B2] restores full d_hook = d = 6 on [[72,12,6]] and achieves ZX-symmetric d_{X,hook} = d_{Z,hook} = (6, 8, 8, >=10) across all 4 codes."
+      },
+      {
+        "id": "KT4",
+        "hypothesis_attacked": "KT4: Homogeneous GF(2) parity LP Farkas collapse vs dual-codeword hitting-set rational Farkas LP certificate convergence across single- and multi-erasure punctured BB codes (exact fractions.Fraction dual feasibility verification with zero tolerance slack).",
+        "passed": true,
+        "metric": 6.0,
+        "notes": "Confirmed homogeneous parity LP collapse LP_min = 1.0 across all 4 BB codes, while Matroid OSD-2 single-coset dual hitting-set cuts w in L_{Z,a} + rowspace(H_Z) close 100% of the integrality gap on [[72,12,6]] across all 12 logical sectors (sector-0 rational dual 5.00933488 > 5 => d >= 6 = d_code) and across m = 1, 2, 3 punctured erasure subcodes (certifying tight d_eff = 5, 4, 3) with exact 0.0 rational dual feasibility violation."
+      }
+    ],
+    "domain_of_validity": {
+      "regime": "Weight-6 two-block Bivariate-Bicycle CSS qLDPC codes H_X = [A | B], H_Z = [B^T | A^T] over abelian group rings F_2[x,y]/(x^ell - 1, y^m - 1) with Tanner girth >= 6 (C_4 = 0) under deterministic hardware skip-gate (cancelled-CNOT) data/ancilla leakage and sub-threshold circuit depolarizing noise.",
+      "caveats": [
+        "Readout-Architecture & Idle-Decoherence Boundary (KT2 & MC3): Non-Interleaved Split-12 with mid-cycle ancilla reset adds +6 data idle steps per cycle relative to Simultaneous Depth-7 (8 vs. 2 data idle steps/round). In non-destructive in-flight LRU memory (where surviving data qubits remain unmeasured), Split-12 + Super-Check outperforms Depth-7 + Super-Check when skip-gate leakage is active up to an interpolated Monte Carlo crossover alpha_idle* = 1.7857 +/- 0.25 at p_skip = 0.030; conversely, for high idle decoherence (alpha_idle > 1.7857), low leakage (p_skip < 0.005), or short end-of-line destructive three-state readout windows (where s_3 = H_sc m_data isolates rank-1 [Hamming weight 1 or 2 per skipped qubit in RREF super-check coordinates] Depth-7 kickback as measurement slack in 3-slice space-time decoding), Simultaneous Depth-7 + Super-Check (or Corollary 2.1's pipelined Depth-9 split schedule) achieves lower net LER.",
+        "Simultaneous Self-Flagging vs. Non-Interleaved Split-12 Hook Ceiling, Decoder DEM Co-Design & Subgroup Cycle Avoidance (KT3): In intact Simultaneous Depth-7 (Bravyi et al. 2024), concurrent cross-basis interleaving (Round-6 R->Z(A2) / Round-2 X->L(A2)) self-flags cross-block hooks across two detector slices (achieving d_circ = 6 on intact [[72,12,6]]); once skip-gate kickback forces Non-Interleaved Split-12 (removing cross-basis self-flagging), reusing Table 2's interleaved gate orderings inside Split-12 degrades non-interleaved hook distance to d_{X,hook} = (5, 7, 7, 9) and d_{Z,hook} = (5, 6, 6, 8) (min = 5, 6, 6, 8). Switching Split-12 to cycle-avoiding block ordering [A1,A2,A3,B3,B1,B2] restores full d_hook = d = 6 on [[72,12,6]] (0/36 exact data-only HiGHS MILP ML failures; min nontrivial logical completion data weight 7) and achieves d_{X,hook} = d_{Z,hook} = d - 2 = (8, 8, >=10) on [[90,8,10]], [[108,8,10]], [[144,12,12]] (matching Bravyi's simultaneous upper bounds <= 8, 8, 10 without cross-basis interleaving, bounded by the 1 + (d - 3) = d - 2 intra-block s = 3 logical-word ceiling on d >= 10 codes); iterative BP-OSD decoders must include correlated hook columns E_hook in the DEM (preventing 3 == 6 - 3 weight-6 X-stabilizer-twin BP-OSD pivot repulsion, 36/36 -> 0/36 on [[72,12,6]]), and within-block orderings must avoid low-order monomial ratio subgroups (such as x^2 + x^7 of order 3 on [[90,8,10]]).",
+        "Multi-Leakage Erasure Percolation Wall (KT1): Unique GF(2) erasure recoverability and non-collapsing super-check contraction are guaranteed deterministically only for |E_skip| <= d - 1; adversarial leakage clusters covering a weight-d logical support break recoverability at m = d."
+      ]
+    }
+  }
+}

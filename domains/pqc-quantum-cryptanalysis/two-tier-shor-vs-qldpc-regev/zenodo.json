@@ -1,0 +1,40 @@
+{
+  "study_slug": "two-tier-shor-vs-qldpc-regev",
+  "domain": "pqc-quantum-cryptanalysis",
+  "pdf_filename": "two-tier-shor-vs-qldpc-regev.pdf",
+  "metadata": {
+    "title": "Two-Tier Physical Footprint Inversion, Magic-State Factory Carve-Out, and the RSA-2048--32768 Space-Time Phase Diagram Between Single-Shot Shor and qLDPC Streaming Regev",
+    "upload_type": "publication",
+    "publication_type": "technicalnote",
+    "version": "1.0.0",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "description": "<p><strong>Plain-Language Summary.</strong> Future error-corrected quantum computers threaten RSA public-key encryption while forcing AES and SHA-256 to withstand parallel quantum brute-force guessing. Although multi-dimensional streamed factoring (roughly fifty shorter quantum runs) and wide-scratchpad residue-number-system compilers (under one billion logical gates) sharply reduce unweighted logical counts, real fault-tolerant quantum processors pack quiet cold archival shelves more than three times as densely as active hot workbenches surrounded by routing hallways, while magic-state fuel factories compete directly for chip area. Solving 243 discrete hardware-allocation problems across consecutive integer factory counts (1 through 128) with two independent exact mathematical solvers (Z3 SMT and HiGHS MILP, zero disagreements) overturns three logical-level assumptions and establishes three physical design laws. First, Two-Tier Physical Footprint Inversion proves that shrinking unweighted logical space-times-gates by 73.6 to 74.0 percent from Craig Gidney's cold-shelf RSA-2048 layout (849,192 minimum physical qubits, feasible under a one-million-qubit cap) to wide-workbench batched circuits doubles physical footprint to 1.73 to 1.93 million qubits (infeasible), and causes a cold-heavy 2,199-logical-qubit circuit (1,471,104 physical qubits) to beat a hotter 2,050-logical-qubit circuit (1,500,672 physical qubits). Second, carving out dedicated chip area up to the distance-invariant pipeline saturation knee (38 compact cultivation factories) speeds batched RSA-2048 by 38.6-fold over 1-factory starvation and lets single-campaign Shor defeat idealized Unit-Karatsuba Streaming Regev by 180-fold to 1,328-fold in physical qubit-hours across RSA-2048 to RSA-32768 (9,321-fold to 239,264-fold vs. quadratic in-place Streaming Regev). Third, incomplete-beta hazard scaling bounds corrupted-shot filtering to at most one profitable odd code-distance step before failure jumps to 79.9 percent, while MAXDEPTH = 2^64 parallel search requires 2^50.24 surface-code qubits (10^22.69 qubit-years) for AES-128 and 2^207.73 qubits for cycle-capped SHA-256.</p><p><strong>Technical Summary &amp; Reproducibility.</strong> Proves the exact rational interval for Two-Tier Physical Footprint Inversion, the distance-invariant Kleinrock BDP factory knee (partial_d N_BDP^cont == 0) with Clarke subdifferential shadow pricing and dwell-time decoherence coupling, and the regularized-incomplete-beta corrupted-shot step ceiling (Delta d_profitable &lt;= 2) alongside Cycle-Cap MAXDEPTH Theta(d^4 / n_fact^2) physical scaling (SymPy zero residuals; 55-digit mpmath vs. Fraction parity 0.0; 243/243 Z3 SMT opt-1 UNSAT == SciPy HiGHS MILP parity across RSA-1024..32768 on yoked surface codes and Bivariate-Bicycle qLDPC). Attached files include the 31-page standalone PDF technical report and MIT-licensed executable verification capsule (.zip). <em>AI-Assisted Workflow Disclosure:</em> SubQ Savant 1.4 (subq-savant-1.4) and Google Gemini (via Google Antigravity) assisted with full-text literature synthesis, code scaffolding, drafting, and dual-family auditing; all theorems, numbers, and citations are independently verified via deterministic SymPy/Z3/HiGHS/mpmath code and upstream arXiv/DOI records.</p>",
+    "creators": [
+      {
+        "name": "Conway, Clayton",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0002-1026-3106"
+      }
+    ],
+    "keywords": [
+      "fault-tolerant quantum computing",
+      "quantum cryptanalysis",
+      "Shor algorithm",
+      "Regev factoring algorithm",
+      "residue number system",
+      "yoked surface codes",
+      "quantum LDPC codes",
+      "magic-state cultivation",
+      "MAXDEPTH Grover search",
+      "reproducible research"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/claytonconway/quantum-computing-exploration-reproducibility/tree/main/domains/pqc-quantum-cryptanalysis/two-tier-shor-vs-qldpc-regev",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      }
+    ]
+  }
+}

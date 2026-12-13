@@ -1,0 +1,701 @@
+{
+  "schema_version": "1.0",
+  "stream_id": "ws_06_pauli_unclonable_npa_and_shortened_certdel",
+  "title": "Exact Operator-Valued NPA Bounds and the 3-dB Unheralded Loss Cliff for Pauli Unclonable Encryption, with Typicality-Sliced Shortened-Hamming Thresholds for Noisy Certified Deletion",
+  "status": "verified",
+  "updated_at": "2026-12-08",
+  "conventions": {
+    "unclonable_encryption_and_moe_algebra": "Phase-free n-qubit Hermitian Pauli reflections Q_theta in {I, X, Y, Z}^{otimes n} \\ {I^{otimes n}} (Q_theta^dag = Q_theta, Q_theta^2 = I_{2^n}, Tr(Q_theta) = 0); single-bit encryption state rho_{theta, a}(gamma) = 2^{-n}(I_{2^n} + (1 - 2*gamma)*(-1)^a Q_theta) under depolarizing QBER gamma in [0, 1/2]; Choi-Jamiolkowski winning operator Xi = (1/4)I + (1/(4M)) sum_theta [(1 - 2*gamma)(Q_theta^T B_theta + Q_theta^T C_theta) + B_theta C_theta] evaluated over arbitrary infinite-dimensional commuting-operator strategies (B_j^2 = C_l^2 = I, [B_j, C_l] = 0).",
+    "operator_npa_and_real_symmetric_lifting": "Operator-valued Navascues-Pironio-Acin Level-1 ({I, B_j, C_l}) and Level-(1 + BC) ({I, B_j, C_l, B_j C_l}) moment matrices with blocks in L(H_A) lifted via exact real-symmetric isomorphism Phi_R(H) = [[Re H, -Im H], [Im H, Re H]], paired with analytical strictly-interior Fenchel-Lagrangian dual certificates Z_{K, eps}* >> 0 (eps = 10^{-7}); all primal and dual minimum eigenvalues logged raw without silent clamping.",
+    "photonic_loss_and_threshold_detectors": "Single-photon fiber transmittance eta = 10^{-alpha_fib * L / 10} (standard telecom attenuation alpha_fib = 0.20 dB/km, Loss_dB = -10 log10 eta); unheralded post-selected 4-mode routing (p_both, p_B, p_C, p_0 >= 0 with marginal click consistency p_both + p_B = p_both + p_C = eta) vs. pre-challenge arrival heralding with two squashed threshold single-photon detectors per receiver (independent per-detector dark-click probability p_dark, random bit assignment on double clicks).",
+    "shortened_hamming_certified_deletion": "Binary Hamming code Ham(r, 2) = [2^r - 1, 2^r - 1 - r, 3] with parity-check columns PG(r - 1, F_2) = F_2^r \\ {0}; basis string theta in {0, 1}^{L_out} (L_out = (2^r - 1)*N_blk) with Hadamard test indices I(theta) = {i : theta_i = 1} (weight n_H = floor(eps * L_out)) and computational indices I_bar(theta) = {i : theta_i = 0} (size m_C = L_out - n_H); shortened syndrome bit-length s(theta) = rank_{GF(2)}(H_concat[:, I_bar(theta)]); binary Shannon entropy h_2(x) = -x log2(x) - (1 - x) log2(1 - x) in bits (base-2 logarithms throughout)."
+  },
+  "parameters": {
+    "anticommuting_reflection_counts_K": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pauli_qubit_counts_n": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "photonic_transmittance_eta_grid": [
+      1.0,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.55,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1
+    ],
+    "depolarizing_qber_gamma_grid": [
+      0.0,
+      0.02,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25
+    ],
+    "detector_dark_count_p_dark_grid": [
+      1e-07,
+      1e-06,
+      1e-05,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "telecom_fiber_attenuation_db_per_km": 0.2,
+    "hamming_redundancy_parameters_r": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "microcanonical_cauchy_block_counts": [
+      16,
+      32,
+      64
+    ],
+    "finite_blocklength_coupled_N_blk_grid": [
+      4096,
+      8192,
+      16384,
+      32768,
+      65536,
+      131072,
+      262144,
+      524288
+    ],
+    "finite_blocklength_cond_nu0_N_blk_grid": [
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "certified_deletion_security_targets_log2": [
+      -40,
+      -80,
+      -128
+    ]
+  },
+  "quantities": {
+    "n1_bb84_k2_exact_universal_win_prob": {
+      "value": 0.8535533905932737,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n1_bb84_k2_operator_npa_clarabel_ub": {
+      "value": 0.8535533891336404,
+      "uncertainty_or_tol": 1e-08,
+      "units": "probability",
+      "precision_digits": 9
+    },
+    "n1_bb84_k2_operator_npa_scs_ub": {
+      "value": 0.8535533906051399,
+      "uncertainty_or_tol": 1e-09,
+      "units": "probability",
+      "precision_digits": 10
+    },
+    "n1_all_pauli_k3_exact_universal_win_prob": {
+      "value": 0.7886751345948129,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n1_all_pauli_k3_operator_npa_clarabel_ub": {
+      "value": 0.7886751304991488,
+      "uncertainty_or_tol": 1e-08,
+      "units": "probability",
+      "precision_digits": 9
+    },
+    "n1_all_pauli_k3_operator_npa_scs_ub": {
+      "value": 0.7886751345948237,
+      "uncertainty_or_tol": 1e-09,
+      "units": "probability",
+      "precision_digits": 10
+    },
+    "n1_all_pauli_k3_explicit_octahedral_isometry_lb": {
+      "value": 0.7886751345948128,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n1_all_pauli_k3_published_schur_resolvent_ub": {
+      "value": 0.908248290463863,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n1_all_pauli_k3_schur_resolvent_relaxation_slack": {
+      "value": 0.11957315586905026,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 14
+    },
+    "n1_all_pauli_k3_schur_bias_slack_factor_sqrt2": {
+      "value": 1.4142135623730951,
+      "uncertainty_or_tol": 1e-15,
+      "units": "dimensionless",
+      "precision_digits": 15
+    },
+    "n1_all_pauli_k3_werner_symmetric_coherent_cloner_win": {
+      "value": 0.6666666666666666,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n1_trivial_broadcast_control_win_prob": {
+      "value": 0.5,
+      "uncertainty_or_tol": 0.0,
+      "units": "probability",
+      "precision_digits": 16
+    },
+    "n2_anticommuting_k4_exact_universal_win_prob": {
+      "value": 0.75,
+      "uncertainty_or_tol": 0.0,
+      "units": "probability",
+      "precision_digits": 16
+    },
+    "n2_anticommuting_k5_exact_universal_win_prob": {
+      "value": 0.7236067977499789,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n3_anticommuting_k6_exact_universal_win_prob": {
+      "value": 0.7041241452319316,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n3_anticommuting_k7_exact_universal_win_prob": {
+      "value": 0.6889822365046137,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_tensor_pauli_m9_entangled_bell_basis_win_prob": {
+      "value": 0.7777777777777778,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_tensor_pauli_m9_unentangled_product_ceiling": {
+      "value": 0.6666666666666667,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_tensor_pauli_m9_entanglement_gain_1_over_9": {
+      "value": 0.11111111111111127,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_tensor_pauli_m9_bell_eigenstate_entanglement": {
+      "value": 1.0,
+      "uncertainty_or_tol": 1e-12,
+      "units": "ebits",
+      "precision_digits": 12
+    },
+    "n2_tensor_pauli_m9_level1_npa_ub": {
+      "value": 0.7886751345948113,
+      "uncertainty_or_tol": 1e-09,
+      "units": "probability",
+      "precision_digits": 10
+    },
+    "n2_tensor_pauli_m9_subset_schur_resolvent_ub": {
+      "value": 0.8333333333333334,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_tensor_pauli_m9_opt_covariant_cloner_win": {
+      "value": 0.6666666666646575,
+      "uncertainty_or_tol": 1e-08,
+      "units": "probability",
+      "precision_digits": 10
+    },
+    "n2_tensor_pauli_m9_universal_d4_werner_cloner_win": {
+      "value": 0.6000000000000001,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_parallel_2round_all_pauli_independent_bits_win": {
+      "value": 0.622008467928146,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_full_pauli_m15_product_octahedral_isometry_lb": {
+      "value": 0.7154700538379253,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_full_pauli_m15_level1_operator_npa_ub": {
+      "value": 0.7236067977499789,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_full_pauli_m15_published_schur_resolvent_ub": {
+      "value": 0.7581988897471611,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n2_full_pauli_m15_werner_d4_symmetric_cloner_win": {
+      "value": 0.5999999999999999,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n3_full_pauli_m63_level1_operator_npa_ub": {
+      "value": 0.6686507936507936,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "n3_full_pauli_m63_published_schur_resolvent_ub": {
+      "value": 0.6781741612749496,
+      "uncertainty_or_tol": 1e-15,
+      "units": "probability",
+      "precision_digits": 15
+    },
+    "unheralded_loss_cliff_critical_transmittance_eta": {
+      "value": 0.5,
+      "uncertainty_or_tol": 0.0,
+      "units": "transmittance",
+      "precision_digits": 16
+    },
+    "unheralded_loss_cliff_db": {
+      "value": 3.010299956639812,
+      "uncertainty_or_tol": 1e-12,
+      "units": "dB",
+      "precision_digits": 13
+    },
+    "unheralded_loss_cliff_telecom_fiber_km_0p2db": {
+      "value": 15.05149978319906,
+      "uncertainty_or_tol": 1e-11,
+      "units": "km",
+      "precision_digits": 12
+    },
+    "unheralded_k3_win_at_eta_0p80": {
+      "value": 0.8415063518582636,
+      "uncertainty_or_tol": 1e-09,
+      "units": "probability",
+      "precision_digits": 10
+    },
+    "unheralded_k3_win_at_eta_0p60": {
+      "value": 0.9295583781510809,
+      "uncertainty_or_tol": 1e-09,
+      "units": "probability",
+      "precision_digits": 10
+    },
+    "unheralded_k3_win_at_eta_0p50_3db": {
+      "value": 0.9999999896991413,
+      "uncertainty_or_tol": 1e-09,
+      "units": "probability",
+      "precision_digits": 10
+    },
+    "heralded_all_pauli_k3_parallel_moe_qber_threshold": {
+      "value": 0.21132486540518708,
+      "uncertainty_or_tol": 1e-15,
+      "units": "qber_fraction",
+      "precision_digits": 15
+    },
+    "heralded_bb84_k2_parallel_moe_qber_threshold": {
+      "value": 0.14644660940672627,
+      "uncertainty_or_tol": 1e-15,
+      "units": "qber_fraction",
+      "precision_digits": 15
+    },
+    "heralded_k3_max_fiber_km_g0_0p01_pdark_1e7_agree": {
+      "value": 327.122904266829,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k3_tfkw_unconditional_parallel_qber_lb": {
+      "value": 0.19526214587563498,
+      "uncertainty_or_tol": 1e-15,
+      "units": "qber_fraction",
+      "precision_digits": 15
+    },
+    "heralded_k3_max_fiber_km_g0_0p01_pdark_1e7_tfkw_par": {
+      "value": 324.1415169575851,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k2_max_fiber_km_g0_0p01_pdark_1e7_agree": {
+      "value": 314.27389184528096,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k3_max_fiber_km_g0_0p01_pdark_1e7_nonident_moe": {
+      "value": 304.1921714775401,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k3_max_fiber_km_g0_0p01_pdark_1e7_sym_search_ue_tfkw": {
+      "value": 285.9787199708784,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k2_max_fiber_km_g0_0p01_pdark_1e7_sym_search_ue": {
+      "value": 273.25263672175873,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k3_1sdi_asym_ue_tfkw_qber_threshold": {
+      "value": 0.028256166156620445,
+      "uncertainty_or_tol": 1e-15,
+      "units": "qber_fraction",
+      "precision_digits": 15
+    },
+    "heralded_k3_1sdi_asym_ue_iid_qber_threshold": {
+      "value": 0.03132824253034397,
+      "uncertainty_or_tol": 1e-15,
+      "units": "qber_fraction",
+      "precision_digits": 15
+    },
+    "heralded_k2_1sdi_asym_ue_qber_threshold": {
+      "value": 0.01959018168481874,
+      "uncertainty_or_tol": 1e-15,
+      "units": "qber_fraction",
+      "precision_digits": 15
+    },
+    "heralded_k3_max_fiber_km_g0_0p01_pdark_1e7_1sdi_asym_ue_tfkw": {
+      "value": 264.3337226204425,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k3_max_fiber_km_g0_0p01_pdark_1e7_1sdi_asym_ue_iid": {
+      "value": 267.8528612084875,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k2_max_fiber_km_g0_0p01_pdark_1e7_1sdi_asym_ue": {
+      "value": 249.95935592056574,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k3_max_fiber_km_g0_0p01_pdark_1e5_agree": {
+      "value": 227.12310502475182,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "heralded_k3_max_fiber_km_g0_0p01_pdark_1e3_agree": {
+      "value": 127.14315067388735,
+      "uncertainty_or_tol": 1e-09,
+      "units": "km",
+      "precision_digits": 10
+    },
+    "hamming_r3_743_mean_syndrome_rank_bits": {
+      "value": 2.6484375,
+      "uncertainty_or_tol": 0.0,
+      "units": "bits_per_block",
+      "precision_digits": 16
+    },
+    "hamming_r3_743_syndrome_rank_deficit_bits": {
+      "value": 0.3515625,
+      "uncertainty_or_tol": 0.0,
+      "units": "bits_per_block",
+      "precision_digits": 16
+    },
+    "hamming_r3_743_rank_deficient_fraction": {
+      "value": 0.28125,
+      "uncertainty_or_tol": 0.0,
+      "units": "fraction",
+      "precision_digits": 16
+    },
+    "hamming_r3_743_zero_dim_shortened_fraction": {
+      "value": 0.4453125,
+      "uncertainty_or_tol": 0.0,
+      "units": "fraction",
+      "precision_digits": 16
+    },
+    "hamming_r3_743_delta_star_coarse_2607_02989": {
+      "value": 0.020252718525114184,
+      "uncertainty_or_tol": 1e-16,
+      "units": "error_rate_fraction",
+      "precision_digits": 15
+    },
+    "hamming_r3_743_delta_star_typical_shortened": {
+      "value": 0.040220786199272156,
+      "uncertainty_or_tol": 1e-16,
+      "units": "error_rate_fraction",
+      "precision_digits": 15
+    },
+    "hamming_r3_743_delta_star_gain_ratio": {
+      "value": 1.9859450547044717,
+      "uncertainty_or_tol": 1e-14,
+      "units": "dimensionless",
+      "precision_digits": 14
+    },
+    "hamming_r3_743_eps_4_over_7_rescued_delta_star": {
+      "value": 0.02862402439552149,
+      "uncertainty_or_tol": 1e-15,
+      "units": "error_rate_fraction",
+      "precision_digits": 15
+    },
+    "hamming_r4_15_11_3_mean_syndrome_rank_bits": {
+      "value": 3.947845458984375,
+      "uncertainty_or_tol": 0.0,
+      "units": "bits_per_block",
+      "precision_digits": 16
+    },
+    "hamming_r4_15_11_3_delta_star_coarse": {
+      "value": 0.09926666805575465,
+      "uncertainty_or_tol": 1e-16,
+      "units": "error_rate_fraction",
+      "precision_digits": 15
+    },
+    "hamming_r4_15_11_3_delta_star_typical_shortened": {
+      "value": 0.10146442781590108,
+      "uncertainty_or_tol": 1e-16,
+      "units": "error_rate_fraction",
+      "precision_digits": 15
+    },
+    "hamming_r5_31_26_3_mean_syndrome_rank_bits": {
+      "value": 4.9995349436067045,
+      "uncertainty_or_tol": 1e-15,
+      "units": "bits_per_block",
+      "precision_digits": 15
+    },
+    "hamming_r5_31_26_3_delta_star_coarse": {
+      "value": 0.17878841129775996,
+      "uncertainty_or_tol": 1e-16,
+      "units": "error_rate_fraction",
+      "precision_digits": 15
+    },
+    "hamming_r5_31_26_3_delta_star_typical_shortened": {
+      "value": 0.17880205282636727,
+      "uncertainty_or_tol": 1e-16,
+      "units": "error_rate_fraction",
+      "precision_digits": 15
+    },
+    "hamming_r3_n16_microcanonical_mean_rank": {
+      "value": 2.66183541854467,
+      "uncertainty_or_tol": 1e-15,
+      "units": "bits_per_block",
+      "precision_digits": 15
+    },
+    "hamming_r3_n64_microcanonical_mean_rank": {
+      "value": 2.6517465546299737,
+      "uncertainty_or_tol": 1e-15,
+      "units": "bits_per_block",
+      "precision_digits": 15
+    },
+    "hamming_r3_n64_worst_case_max_rank_bits": {
+      "value": 192,
+      "uncertainty_or_tol": 0.0,
+      "units": "bits",
+      "precision_digits": 16
+    },
+    "coupled_n65536_eps2m40_typical_delta_star": {
+      "value": 0.02353718341483592,
+      "uncertainty_or_tol": 1e-08,
+      "units": "error_rate_fraction",
+      "precision_digits": 8
+    },
+    "coupled_n65536_eps2m40_coarse_delta_star": {
+      "value": 0.004433781923414457,
+      "uncertainty_or_tol": 1e-08,
+      "units": "error_rate_fraction",
+      "precision_digits": 8
+    },
+    "coupled_n131072_eps2m80_typical_delta_star": {
+      "value": 0.023699395960232468,
+      "uncertainty_or_tol": 1e-08,
+      "units": "error_rate_fraction",
+      "precision_digits": 8
+    },
+    "coupled_n131072_eps2m80_coarse_delta_star": {
+      "value": 0.004534500480984867,
+      "uncertainty_or_tol": 1e-08,
+      "units": "error_rate_fraction",
+      "precision_digits": 8
+    },
+    "coupled_n262144_eps2m128_typical_delta_star": {
+      "value": 0.025505783051274142,
+      "uncertainty_or_tol": 1e-08,
+      "units": "error_rate_fraction",
+      "precision_digits": 8
+    },
+    "cond_nu0_n4096_eps2m80_typical_delta_star": {
+      "value": 0.03372851535456162,
+      "uncertainty_or_tol": 1e-08,
+      "units": "error_rate_fraction",
+      "precision_digits": 8
+    },
+    "cond_nu0_n4096_eps2m80_coarse_delta_star": {
+      "value": 0.018296535305250716,
+      "uncertainty_or_tol": 1e-08,
+      "units": "error_rate_fraction",
+      "precision_digits": 8
+    },
+    "coupled_eps2m80_typical_turnon_blocks": {
+      "value": 22376,
+      "uncertainty_or_tol": 0.0,
+      "units": "blocks",
+      "precision_digits": 16
+    },
+    "coupled_eps2m80_coarse_turnon_blocks": {
+      "value": 79138,
+      "uncertainty_or_tol": 0.0,
+      "units": "blocks",
+      "precision_digits": 16
+    },
+    "coupled_eps2m40_end_to_end_qubit_reduction_factor": {
+      "value": 3.513499298737728,
+      "uncertainty_or_tol": 0.0001,
+      "units": "dimensionless",
+      "precision_digits": 5
+    },
+    "coupled_eps2m80_end_to_end_qubit_reduction_factor": {
+      "value": 3.536735788344655,
+      "uncertainty_or_tol": 0.0001,
+      "units": "dimensionless",
+      "precision_digits": 5
+    },
+    "coupled_eps2m128_end_to_end_qubit_reduction_factor": {
+      "value": 3.5460378208014407,
+      "uncertainty_or_tol": 0.0001,
+      "units": "dimensionless",
+      "precision_digits": 5
+    }
+  },
+  "verification": {
+    "conservation_residuals": {
+      "sympy_theorem1_noncommuting_8x8_sos_K2_residual": 0.0,
+      "sympy_theorem1_noncommuting_8x8_sos_K3_residual": 0.0,
+      "sympy_theorem1_k_anti_square_spectrum_residual": 0.0,
+      "sympy_theorem2_routing_lp_primal_dual_kkt_residual": 0.0,
+      "sympy_theorem2_heralded_eta_min_closed_form_residual": 0.0,
+      "theorem3_q_binomial_mobius_orthogonality_violations": 0.0,
+      "theorem3_exhaustive_gf2_rank_mismatches_69361_matrices": 0.0,
+      "n1_k3_npa_rhoA_trace_residual": 0.0,
+      "n1_k3_octahedral_isometry_VdagV_fro_residual": 5.0280104609000815e-17,
+      "n2_m15_octahedral_isometry_VdagV_fro_residual": 4.3389610097385773e-16,
+      "shortened_hamming_n64_exact_prob_mass_residual": 0.0,
+      "cauchy_mpmath60_n64_prob_mass_residual": 1.0244363737429822e-65,
+      "mpmath60_h2_inversion_max_residual": 1.7804189523299623e-66
+    },
+    "solver_cross_checks": {
+      "clarabel_vs_scs_operator_npa_and_loss_max_diff": 5.4111524372402187e-08,
+      "depolarized_operator_npa_vs_theorem1_closed_form_max_diff": 9.777003540101248e-09,
+      "unheralded_loss_lp_vs_theorem2_closed_form_max_diff": 2.3069306132050826e-08,
+      "n1_k3_explicit_cloner_lb_vs_npa_ub_gap": 4.095663919123638e-09,
+      "n2_k5_explicit_cloner_lb_vs_npa_ub_gap": 1.1648664921537488e-08,
+      "n3_k7_explicit_cloner_lb_vs_npa_ub_gap": 2.2095576479586043e-08,
+      "mpmath60_2d_cauchy_contour_vs_exact_fraction_max_diff": 1.8887973195453604e-66,
+      "r5_hamming_markov_dp_vs_mobius_qbinom_max_diff": 0.0
+    },
+    "matched_controls": [
+      {
+        "id": "MC1_n1_all_pauli_k3_equiangular_broadcast_vs_symmetric_coherent_cloner_and_schur_ub",
+        "description": "Single-qubit n=1 All-Pauli {X, Y, Z} unclonable encryption (K=3): Equi-angular octahedral 1-bit classical projection-and-broadcast (D=0) vs. Werner/Buzek-Hillery 1->2 symmetric coherent quantum cloner (B_k = C_k = Q_k, D > 0) and Trivial Identity Broadcast (B_k = C_k = I)",
+        "matched_observables": "Identical single-qubit All-Pauli {X, Y, Z} ciphertext ensemble rho_{theta, a} = (I_2 + (-1)^a Q_theta)/2, identical uniform key prior over K=3 bases, and identical lossless noiseless channel (eta = 1, gamma = 0)",
+        "candidate_value": 0.7886751345948128,
+        "control_value": 0.6666666666666666,
+        "units": "probability",
+        "notes": "Classical 1-bit octahedral projection-and-broadcast saturates the universal infinite-dimensional commuting-operator NPA ceiling (3 + sqrt(3))/6 = 0.7886751346 (zero inter-receiver disagreement D=0), strictly beating 1->2 symmetric coherent quantum cloning (2/3 = 0.6666666667) and trivial broadcast (0.5000000000), while proving a 0.1195731559 (exact sqrt(2) bias-amplitude) slack below the July 2026 Schur-resolvent upper bound 1/2 + 1/2 sqrt(2/3) = 0.9082482905 (arXiv:2607.21551 / arXiv:2607.21811)."
+      },
+      {
+        "id": "MC2_n2_entangled_bell_basis_vs_unentangled_product_basis_on_m9_and_m15",
+        "description": "Two-qubit n=2 Pauli unclonable encryption: 1.0-ebit maximally entangled Bell-rotated 4-outcome projective broadcast vs. 0.0-ebit unentangled product-octahedral 4-outcome broadcast across M=9 Tensor-Pauli parity {X,Y,Z}^{otimes 2} and M=15 Full 2-Qubit Pauli / 5-MUB group",
+        "matched_observables": "Identical 2-qubit Hilbert space d=4, identical 2-classical-bit (4-outcome orthonormal projective) cloner-to-receiver broadcast bandwidth, and identical zero-disagreement commuting receiver architecture (D=0)",
+        "candidate_value": 0.7777777777777778,
+        "control_value": 0.6666666666666667,
+        "units": "probability",
+        "notes": "On M=9 Tensor-Pauli parity {X,Y,Z}^{otimes 2}, a 1.0-ebit maximally entangled Bell-rotated measurement basis jumps simultaneous win probability from the unentangled product ceiling 2/3 = 0.6666666667 to 7/9 = 0.7777777778 (+1/9 = +11.11%), whereas on the full M=15 two-qubit Pauli group (5 MUBs), adding single-qubit I*P terms breaks Bell parity advantage so the 0.0-ebit product-octahedral basis achieves the exact optimal classical POVM-broadcast value (9 + sqrt(3))/15 = 0.7154700538 across all 32,768 sign assignments."
+      },
+      {
+        "id": "MC3_pre_challenge_heralded_vs_unheralded_telecom_fiber_transmission",
+        "description": "Photonic All-Pauli (K=3) unclonable transmission over standard 0.20 dB/km telecom fiber: Pre-challenge authenticated arrival heralding (SNSPD dark-count rate p_dark = 10^{-7}, intrinsic QBER gamma_0 = 0.01) vs. Unheralded post-selected arrival (eta <= 0.50)",
+        "matched_observables": "Identical K=3 All-Pauli single-photon polarization/time-bin encoding and identical 0.20 dB/km optical fiber attenuation profile",
+        "candidate_value": 327.122904266829,
+        "control_value": 15.05149978319906,
+        "units": "km",
+        "notes": "Without pre-challenge arrival heralding, passive/active 50-50 loss-matched routing collapses per-click joint security identically (p_win* = 1.0) at 3.0103 dB (15.0515 km); enforcing pre-challenge arrival heralding eliminates loss-splitting and extends syndrome-free parallel MoE security 21.73x to 327.12 km i.i.d. / 324.14 km unconditional TFKW (304.19 km under non-identical unequal-error MoE gamma_*/2, 285.98--289.52 km under symmetric two-pirate syndrome-subtracted Search/GL-UE D(0 || gamma_*) > h_2(gamma), and 264.33--267.85 km under 1sDI-QKD key extraction / conservative asymmetric syndrome-assisted UE D(gamma || gamma_*) > h_2(gamma), arXiv:2611.09504 Eq. 12 & Sec. 5)."
+      },
+      {
+        "id": "MC4_typicality_sliced_shortened_hamming_vs_coarse_full_syndrome_and_trivial_ecc",
+        "description": "Error-tolerant certified deletion & PKE secure key leasing on concatenated [7,4,3] Hamming blocks at Hadamard check fraction eps = 0.50 (and boundary eps = 4/7): Typicality-sliced PG(2, F_2) shortened-syndrome analysis vs. Xu-Takeuchi (arXiv:2607.02989) coarse full-syndrome bound (plus Full-Rate [7,7,1] delta*=0.50 and Zero-Hadamard eps->0+ delta*=0.135163 controls)",
+        "matched_observables": "Identical BB84 key/ciphertext quantum states, identical concatenated [7,4,3] classical Hamming code (zero quantum-circuit overhead), and identical uniform fixed-weight basis distribution Theta",
+        "candidate_value": 0.040220786199272156,
+        "control_value": 0.020252718525114184,
+        "units": "error_rate_fraction",
+        "notes": "Accounting for exact PG(2, F_2) shortened-code syndrome rank drop (339/128 = 2.6484375 vs. 3.0 bits/block, from 36/128 = 28.125% rank-deficient single-block basis patterns; 57/128 = 44.53% have zero shortened logical codeword dimension m = s) raises asymptotic certified-deletion noise tolerance 1.9859x from h_2^(-1)(1/7) = 0.020253 to h_2^(-1)(109/448) = 0.040221 at eps = 0.50, rescues positive noise tolerance delta* = 0.028624 at the coarse-infeasible boundary eps = 4/7 (where coarse delta* = 0.0), and reduces exact 3-term coupled non-asymptotic turn-on blocklength by 3.537x at eps_del = 2^-80."
+      }
+    ],
+    "kill_tests": [
+      {
+        "id": "KT1",
+        "hypothesis_attacked": "KT1: Higher-qubit n = 2 (15 non-identity two-qubit Pauli observables / 5 MUBs vs 3^2 tensor-Pauli encodings) & multi-MUB K in {2,3,4,5} primal-dual NPA tightness ladder (testing whether classical equi-angular projection-broadcast remains optimal at n = 2 or whether genuinely entangled two-qubit cloning beats classical projection-broadcast and narrows the Schur-resolvent gap).",
+        "passed": true,
+        "metric": 0.11111111111111127,
+        "notes": "Verifies zero-gap primal-dual closure p_win*(K, gamma) = 1/2 + (1 - 2*gamma)/(2 sqrt(K)) across ALL K in {2, 3, 4, 5, 6, 7} pairwise anticommuting Pauli ensembles (recovering Botteron et al. arXiv:2410.23064 at gamma = 0 with max primal-dual gap <= 2.21e-08 and extending across gamma in [0, 1/2]) and uncovers a sharp n = 2 structural dichotomy: (1) on M = 9 Tensor-Pauli parity {X,Y,Z}^{otimes 2}, a 1.000-ebit maximally entangled Bell-rotated 4-outcome measurement-and-broadcast (D = 0) jumps p_win from the 2/3 universal unentangled product & optimal covariant B=C=Q coherent-cloner ceiling (vs. 3/5 universal d=4 Werner and 1/2 product d=2 Werner) to 7/9 = 0.7777777778 (+1/9 gain, below Level-1 NPA 0.7886751346 and subset Schur-resolvent 5/6 = 0.8333333333); whereas (2) on the full M = 15 two-qubit Pauli / 5-MUB group (arXiv:2607.21551/2607.21811), exhaustive census over all 32,768 sign vectors + 16 non-commuting Stiefel quantum-cloner restarts proves 0.0-ebit product-octahedral projection-broadcast achieves (9 + sqrt(3))/15 = 0.7154700538 (0 excess from non-commuting D > 0 restarts; symmetric d=4 quantum cloning gives 3/5 = 0.600000), bracketed within 0.008137 below Level-1 Operator-Valued NPA (5 + sqrt(5))/10 = 0.7236067977 and 0.034592--0.042729 below Schur-resolvent 0.7581988897."
+      },
+      {
+        "id": "KT2",
+        "hypothesis_attacked": "KT2: Lossy & noisy photonic channel stress test (sweeping channel transmittance eta in [0.10, 1.00], detector dark counts p_dark, and finite depolarization QBER gamma on both unheralded post-selected protocols and pre-challenge heralded protocols) to map the exact 3.01-dB unheralded loss cliff vs heralded dark-count security floor.",
+        "passed": true,
+        "metric": 21.733575323302563,
+        "notes": "Certifies across eta in [0.10, 1.00] (CLARABEL == SCS == Theorem 2 closed form to <= 5.41e-08) that unheralded post-selected transmission hits p_win* = 1 - gamma (1.000000 at gamma = 0) identically for ALL eta <= 0.50 (>= 3.0103 dB, 15.0515 km at 0.20 dB/km) across arbitrary K. Conversely, under pre-challenge authenticated arrival heralding with squashed threshold detectors (gamma_0 = 0.01, p_dark = 10^-7), syndrome-free parallel MoE verification reaches 327.12 km i.i.d. (324.14 km unconditional TFKW, vs. 314.27 km BB84; 304.19 km under non-identical unequal-error MoE gamma_*/2; 285.98--289.52 km vs. 273.25 km BB84 under symmetric two-pirate syndrome-subtracted Search/GL-UE D(0 || gamma_*) > h_2(gamma)), while 1sDI-QKD key extraction / conservative asymmetric syndrome-assisted UE (arXiv:2611.09504 Eq. 12 & Sec. 5, D(gamma || gamma_*) > h_2(gamma), gamma_crit = 2.83% TFKW / 3.13% i.i.d. vs. 1.96% BB84) reaches 264.33--267.85 km (vs. 249.96 km BB84)."
+      },
+      {
+        "id": "KT3",
+        "hypothesis_attacked": "KT3: Adversarial worst-case fixed-weight basis attack & finite-blocklength atypical-tail security penalty across general [2^r - 1, 2^r - 1 - r, 3] shortened Hamming codes (r = 3 [7,4,3], r = 4 [15,11,3], r = 5 [31,26,3], and finite block counts), cross-checking exact rational fractions.Fraction bivariate generating functions against 60-digit mpmath 2D Cauchy root-of-unity contour integration and proving the exact 3-term coupled non-asymptotic smooth-min-entropy vs atypical-tail security trade-off.",
+        "passed": true,
+        "metric": 5.226462332425445,
+        "notes": "Constructs explicit fixed-weight basis witnesses saturating full worst-case rank r * N_blk across r = 3, 4, 5 (48/48 and 192/192 on [7,4,3], 64/64 and 256/256 on [15,11,3], 80/80 and 320/320 on [31,26,3]), proving typical-set slicing is mandatory; verifies 1.89e-66 max diff between exact Fraction bivariate GFs and 60d mpmath 2D Cauchy contour integrals across N_blk = 16, 32, 64 ([7,4,3]) and N_blk = 16 ([15,11,3]), with 0 violations on Dubhashi-Ranjan NA MGF/Chernoff dominance and exact 2D Bivariate Markov-GF tail bounds; and solves the exact 3-term non-asymptotic coupled Serfling + Leftover-Hash + 2D Markov-GF bound (arXiv:2607.02989 Theorem 1, zero magic constants), cutting minimum turn-on block counts by 3.513x--3.546x (11408 vs. 40082 at 2^-40; 22376 vs. 79138 at 2^-80; 35536 vs. 126012 at 2^-128) and raising certified delta* 5.226x at N_blk = 131,072, eps_del = 2^-80 (0.02370 vs. 0.00453; auxiliary nu=0 conditional gain 1.843x at N_blk = 4,096)."
+      },
+      {
+        "id": "KT4",
+        "hypothesis_attacked": "KT4: Dual-solver interior-point (CLARABEL) vs operator-splitting (SCS) vs analytical 60-digit mpmath Fenchel/Lagrangian dual PSD certificate verification across all NPA moment matrices and loss-splitting SDPs (verifying strictly positive un-clamped raw dual eigenvalues without silent clamping).",
+        "passed": true,
+        "metric": 3.3333375235939494e-08,
+        "notes": "Audits 76 primal/dual SDP & LP certificates across K in {2..7}, gamma in {0.00, 0.10, 0.24}, and loss-kink boundary points eta in {0.10, 0.4999, 0.50, 0.5001, 1.00} with zero silent eigenvalue clampings: 60-digit mpmath strictly-interior analytical Fenchel-Lagrangian dual matrices Z_{K, eps}* (eps = 10^-7) achieve strictly positive raw minimum eigenvalue >= +3.333e-08 across all 18 (K, gamma) corners, while CLARABEL and SCS agree to <= 5.41e-08 across all numerical SDPs and LPs with raw numerical minimum eigenvalues >= -2.37e-11."
+      }
+    ],
+    "domain_of_validity": {
+      "regime": "Information-theoretic one-time Pauli/MUB eigenstate unclonable encryption and parallel Monogamy-of-Entanglement games over arbitrary infinite-dimensional commuting-operator receivers and lossy/depolarizing threshold-detector photonic channels, paired with error-tolerant BB84 certified deletion and IND-CPA public-key secure key leasing (PKE-SKL) concatenated with binary [2^r - 1, 2^r - 1 - r, 3] Hamming codes.",
+      "caveats": [
+        "Level-1 vs. Higher-Degree NPA Crossover Across Qubit Count n: Level-1 Operator-Valued NPA closes with zero primal-dual gap p_win*(K) = 1/2 + 1/(2 sqrt(K)) across all K in {2..7} pairwise anticommuting reflection ensembles (including n = 1 BB84 K = 2 and All-Pauli K = 3) and strictly sharpens the Ananth-Ragavan-Sahai / Ragavan Schur-resolvent bound 1/2 + 1/2 sqrt(2^n/(4^n - 1)) across n in {1, 2, 3} on the full (4^n - 1)-Pauli group (leaving only a 0.008137 bracket [(9+sqrt(3))/15, (5+sqrt(5))/10] at n = 2). For n >= 4 on the full (4^n - 1)-Pauli group, Level-1 NPA saturates at O(1) bias above 1/2 because exponential decay 1/2 + O(2^{-n/2}) requires higher-degree disagreement moments (I - 2D)^ell (degree-ell words (B C)^ell captured by the Schur-resolvent power series).",
+        "Single-Photon Sources, K = 3 Parallel-Repetition Base & MoE Verification vs. Syndrome-Subtracted 1sDI / UE Reach: Theorem 2's pre-challenge heralded reach L_max applies to true single-photon or entangled-pair heralded sources (weak coherent pulses without photon-number-splitting mitigation remain subject to multi-photon n_ph >= 2 attacks). Moreover, per arXiv:2611.09504 Thms. 3 & 5, Cor. 4, Eq. 12, and Sec. 5, gamma_crit = 14.6447% (K = 2, 314.27 km) and 21.1325% i.i.d. / 19.5262% unconditional TFKW (K = 3, 327.12 km / 324.14 km; 10.5662% / 304.19 km for non-identical MoE gamma_*/2) govern syndrome-free parallel MoE verification primitives (position verification, spacetime-constrained OT, relativistic bit commitment); subtracting classical ECC syndrome leakage h_2(gamma) yields D(0 || gamma_*) > h_2(gamma) for symmetric two-pirate exact-recovery Search/GL-UE (3.7018% / 273.25 km K = 2; 5.6504% TFKW / 285.98 km and 6.3838% i.i.d. / 289.52 km K = 3), and D(gamma || gamma_*) > h_2(gamma) for 1sDI-QKD key extraction / conservative asymmetric syndrome-assisted UE (arXiv:2611.09504 Eq. 12 & Sec. 5: gamma_crit = 1.9590% / 249.96 km K = 2, and 2.8256% TFKW / 3.1328% i.i.d. -> 264.33 km / 267.85 km K = 3).",
+        "Decryption Correctness vs. Deletion-Verification Bottleneck Inversion for Large r >= 5 Hamming Blocks: While Theorem 3 proves that shortened-syndrome rank savings scale double-exponentially as (2^r - 1)*2^{-2^{r-1}} (giving a 1.9859x threshold doubling on r = 3 [7,4,3] from 2.03% to 4.02%, 1.0221x on r = 4 [15,11,3] to 10.15%, and 1.00008x on r = 5 [31,26,3] to 17.88%), each minimum-distance-3 Hamming block corrects only 1 bit error per (2^r - 1)-bit block (~14.3% on r = 3, ~6.7% on r = 4, ~3.2% on r = 5). Consequently, for r >= 4, forward decryption error correction (requiring outer concatenation or t >= 2 BCH/LDPC blocks) becomes the active hardware noise bottleneck below delta_r*, making r = 3 [7,4,3] the unique minimum-distance-3 operating point where deletion verification is the binding constraint.",
+        "Typicality-Sliced Conditioning vs. Deterministic Worst-Case Syndrome Leakage: Because max_{theta in Theta} rank_{GF(2)}(H_concat[:, I_bar(theta)]) = r * N_blk whenever m_C >= r * N_blk (KT3), deterministic zero-tail worst-case analysis cannot improve upon r bits/block; the 1.9859x threshold gain requires bounding the exponentially small atypical basis tail P(theta notin Theta_typ) inside the total smooth-min-entropy / distinguishing security budget eps_del (or resampling atypical theta at key generation)."
+      ]
+    }
+  }
+}

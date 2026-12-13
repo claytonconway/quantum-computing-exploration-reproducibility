@@ -1,0 +1,62 @@
+{
+  "stream_id": "ws_05_qkd_exposing_cone_shunted_dual_and_meat",
+  "elapsed_seconds": 0.3698,
+  "KT1": {
+    "id": "KT1",
+    "passed": true,
+    "cutoff_fr_overshoot_range_bits": [
+      0.002931057700593487,
+      0.0676330432568043
+    ],
+    "cutoff_fr_rel_overshoot_at_xi5e3_pct": 23.388810291617975,
+    "zero_ext_min_eig_range_mp50": [
+      -1.9752302165001312,
+      -1.9617540545678862
+    ],
+    "ideal_full8_shunted_min_eig_mp50": 1.0038764691482519e-07,
+    "ideal_full8_shunted_clarabel_bits": 0.35680101920447926,
+    "shunted_dual_min_eig_min_mp50": 1.1559416862115203e-07,
+    "shunted_dual_max_overshoot_bits": -6.3646267741690465e-06,
+    "coherent_shunt_vs_blockdiag_gain_at_xi5e3_bits": 0.001574148659477581
+  },
+  "KT2": {
+    "id": "KT2",
+    "passed": true,
+    "shunted_gap_xi1e4_bits": 4.1047556129270024e-05,
+    "winick_d128_eps1e6_gap_bits": 0.010171567164442397,
+    "winick_d128_eps1e8_gap_bits": 0.00017541410758120657,
+    "contrast_ratio_vs_winick_eps1e6": 247.79957989238966,
+    "explicit_8_to_20_embedding": {
+      "d_base": 8,
+      "d_embedded": 20,
+      "eta_idle": 0.0,
+      "gradient_eval_eta_idle": 1e-10,
+      "lb8_bits": 0.3473992180911458,
+      "lb20_rescaled_bits": 0.34739872574065744,
+      "invariance_diff_bits": 4.923504883791452e-07,
+      "min_eig_Z8_mp50_raw": 5.554443606141245e-07,
+      "min_eig_Z20_mp50_raw": 6.912016264703372e-07,
+      "extra_block_gradient_max_abs": 0.0
+    }
+  },
+  "KT3": {
+    "id": "KT3",
+    "passed": true,
+    "max_clarabel_vs_scs_diff_all_protocols": 8.439477428012765e-07,
+    "p2_leaky_ks_and_shunt_sound": true,
+    "p3_dmcv_qpsk_sound": true,
+    "dmcv_30km_nc12_net_shunted_bits": 0.015761681778389658,
+    "dmcv_30km_nc12_net_winick_eps1e6_bits": -0.0007544997268758014,
+    "dmcv_30km_winick_degradation_pct": 104.78692399379787
+  },
+  "KT4": {
+    "id": "KT4",
+    "passed": true,
+    "lc_star_N1e6_pulses": 35,
+    "meat_rate_N1e6_lc40_bits": 0.0,
+    "unscaled_rate_N1e6_lc40_bits": 0.1701123505949996,
+    "lc_star_N1e7_0km": 354,
+    "lc_star_N1e7_25km": 35,
+    "lc_star_N1e7_50km": 3
+  }
+}

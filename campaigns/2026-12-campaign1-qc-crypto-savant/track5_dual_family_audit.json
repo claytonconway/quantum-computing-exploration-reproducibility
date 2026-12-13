@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0.0",
+  "campaign": "2026-12-campaign1-qc-crypto-savant",
+  "track": "track5_cscr_hqc_bivariate_saddlepoint_weak_keys",
+  "stream_id": "ws_03_hqc_bivariate_saddlepoint_and_weak_keys",
+  "timestamp_utc": "2026-12-13T01:45:00Z",
+  "final_verdict": "PASS",
+  "final_defect_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "note": "All 10 pre-Savant Gemini R1-R9 P0/P1 catches (plus R10 PASS), all genuine SubQ Savant 1.4 Q1 and Q2 manuscript scope, theorem edge-case, threshold-dependence, QROM KeyGen-averaged delta_wc, and full-text prior-art attribution items, Gemini R11 P1 DOI + P2 figure/precision catches, and Gemini R12 PASS P2 polish items were remediated cleanly, synced (399 active macros, 0 drift), recompiled (20 PDF pages, 0 errors, 0 warnings, 0.0 pt Overfull hboxes), visually inspected, and packaged into an 8-file arXiv tarball passing physics_audit_manuscript."
+  },
+  "manuscript_metrics": {
+    "pdf_pages": 20,
+    "numbered_body_pages": 19,
+    "pdf_bytes": 1439613,
+    "synced_macros": 399,
+    "bibtex_references": 54,
+    "arxiv_bundle_files": 8,
+    "arxiv_bundle_bytes": 1030845,
+    "expanded_abstract_chars": 1868,
+    "expanded_abstract_chars_limit": 1920,
+    "max_overfull_hbox_pt": 0.0
+  },
+  "family_a_gemini_referee_critic": {
+    "agent_type": "referee-critic",
+    "blinded_cold_review": true,
+    "rounds_completed": 12,
+    "rounds": [
+      {
+        "round": 1,
+        "conversation_id": "560a59e2-3361-47b1-8537-2ca55e3ef9fe",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 5
+        },
+        "key_catches": [
+          "Scoped Proposition 1(1) L-term AP density to 2 <= L <= w with ordered (a, delta) reversal-involution proof for L=2 and L >= 3.",
+          "Separated average-key QROM FFP-NK proxy from conditioned FFP-NG collapse and qualified Thm 2(2)-(3) n_1 >= 2 and 2 <= m_fail <= n_1 - 1.",
+          "Added signed 55-digit Table 3 rounding disclosure, fresh dummy u' in Thm 3(2), MatthewsMcMillon2024 cite, and GallierQuaintance2024 key alignment."
+        ]
+      },
+      {
+        "round": 2,
+        "conversation_id": "d5a46a34-cac7-4234-963b-806eaae33531",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 5
+        },
+        "key_catches": [
+          "Replaced raw upstream LaTeX label names with verified compiled locators in arXiv:2501.02626 (Section 3, Lemma 3.4, Theorem 3.1) and arXiv:2203.10182 (Sections 6-8).",
+          "Fixed +1.94 to +4.08 slack range, W G_max(M) + 1 contour grid, seed 20261208 provenance, and 04_figures.py Fig. 1 ylim and Fig. 3 Thm. 3.1 label."
+        ]
+      },
+      {
+        "round": 3,
+        "conversation_id": "01f98909-44a0-42ac-afd8-a2f106980ddd",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 4
+        },
+        "key_catches": [
+          "Clarified single-product (x * r_2, W=w_r, d=w) 2D saddlepoint scope, (x,y)-pair KeyGen 2 P_rej overhead, and t_0 = floor(w/m_fail) tap placement.",
+          "Specified contiguous block layout in Thm 2(3), 4.44-bit Stirling factor, E_{(sk,pk)} expectation, and removed unused remark environment."
+        ]
+      },
+      {
+        "round": 4,
+        "conversation_id": "99107626-9229-4ac9-a85a-f9ca17e987f7",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 4
+        },
+        "key_catches": [
+          "Restored exact ln(1 / (sqrt(C) q sigma_{delta_ik})) Chebyshev factor under sqrt(C) q sigma_{delta_ik} < 1 from 2203.10182.",
+          "Synced RandMinPBlk/RandMaxPBlk (399 macros), fixed d <= m_fail n_2 condition, wrapped text-mode counts, and clarified un-capped Table 4 gaps."
+        ]
+      },
+      {
+        "round": 5,
+        "conversation_id": "8aa259d7-a479-400d-88eb-6b4cb0edb02a",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 2
+        },
+        "key_catches": [
+          "Caught cross-artifact mismatch on hardcoded 0.074046 vs true 32-record arithmetic mean 0.074221 in Table 2 caption; eliminated hardcoded float cleanly via exact algebraic wording.",
+          "Fixed missing w factor in Table 4 Filter Tier 2 label and standardized Deshpande2023HQCHW ePrint format."
+        ]
+      },
+      {
+        "round": 6,
+        "conversation_id": "1c93ef5a-fcc0-4e5c-918d-0f3706a2a0b2",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 3,
+          "P1": 5,
+          "P2": 1
+        },
+        "key_catches": [
+          "Caught and corrected 8 upstream author/title/venue mismatches in refs.bib (Nolte2024CoolCruel arXiv:2403.10328, Wang2023BIKEWeakKeys ePrint 2023/659, Santini2019CBC, NIST2025IR8545 17 authors, Antognazza2025HQC, DongFengWang2025OptHQC, Deshpande2023HQCHW, DAnvers2020Fails).",
+          "Clarified binomial independent-coordinate approximation attribution for p_odd in Section 5.1."
+        ]
+      },
+      {
+        "round": 7,
+        "conversation_id": "d99993b4-acf2-4132-99e7-101ee59e1e15",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 2
+        },
+        "key_catches": [
+          "Removed spurious Bourges, Ivan co-author and restored verified 14-author HQC team in AguilarMelchor2023HQCRound4; fixed Aissaoui, Ridwane in Aissaoui2024SECRYPT.",
+          "Updated abstract phrasing to ensemble ratio and aligned HovelmannsHulsingMajenz2022 / Deshpande ePrint metadata."
+        ]
+      },
+      {
+        "round": 8,
+        "conversation_id": "7381ea29-2a18-4f05-9f45-ded932bc8e8e",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 2
+        },
+        "key_catches": [
+          "Loaded centernot and replaced broken \\not\\equiv glyph under newtxmath with \\centernot{\\equiv} in Proposition 1(1) proof (visually verified on PDF).",
+          "Aligned citekey years (DonFehrMajenzSchaffner2022, Deshpande2022HQCHW) and added PQCrypto 2020 DOI."
+        ]
+      },
+      {
+        "round": 9,
+        "conversation_id": "b033db5f-fe43-4382-b2d6-9b3629d49986",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 2
+        },
+        "key_catches": [
+          "Fixed three upstream DOI errors in refs.bib (DAnvers2020Fails, BeerySnyders1986FHT, Antognazza2025HQC) and populated LNCS volume/pages/DOI metadata."
+        ]
+      },
+      {
+        "round": 10,
+        "conversation_id": "a8249a78-122d-46c8-93c3-f642bfe2acfa",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 2
+        },
+        "key_catches": [
+          "First Gemini PASS; verified Eq. (1.4) subleading delta_ik factor directly against arXiv:2203.10182 Theorem thm:PKEDerand:FFPNoKey and added generic fixed key e notation note in Section 2."
+        ]
+      },
+      {
+        "round": 11,
+        "conversation_id": "63fef61d-c0cd-446f-b8e7-c73cd250b3ed",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 2
+        },
+        "key_catches": [
+          "Post-Savant cold re-audit: fixed AguilarMelchor2018HQC DOI (10.1109/TIT.2018.2804444), aligned 2^{-69.3} precision, and fixed Fig. 3(b) legend labels in 04_figures.py."
+        ]
+      },
+      {
+        "round": 12,
+        "conversation_id": "750ad458-67b8-4662-9f3a-78ce031bce48",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 2
+        },
+        "key_catches": [
+          "Final Gemini PASS (0 P0, 0 P1); applied Fig. 1(b) y-axis label n_mu(M) via 04_figures.py and idealized 100% period-locked key wording in Section 6.1."
+        ]
+      }
+    ]
+  },
+  "family_b_subq_savant": {
+    "model": "subq-savant-1.4",
+    "bundle_id": "63090aea291214a2",
+    "bundle_file_count": 17,
+    "bundle_contents": {
+      "manuscript_files": [
+        "papers/track5_cscr_hqc_bivariate_saddlepoint_weak_keys/main.tex",
+        "papers/track5_cscr_hqc_bivariate_saddlepoint_weak_keys/generated_numbers.tex",
+        "papers/track5_cscr_hqc_bivariate_saddlepoint_weak_keys/refs.bib"
+      ],
+      "code_and_data_files": [
+        "streams/ws_03_hqc_bivariate_saddlepoint_and_weak_keys/01_derive.py",
+        "streams/ws_03_hqc_bivariate_saddlepoint_and_weak_keys/02_solve.py",
+        "streams/ws_03_hqc_bivariate_saddlepoint_and_weak_keys/03_kill_tests.py",
+        "streams/ws_03_hqc_bivariate_saddlepoint_and_weak_keys/results.json"
+      ],
+      "full_text_prior_art_tex_papers": [
+        "2103.03085 (Don, Fehr, Majenz & Schaffner, EUROCRYPT 2022)",
+        "2203.10182 (Hovelmanns, Hulsing & Majenz, ASIACRYPT 2022)",
+        "2401.16919 (Annechini, Barenghi & Pelosi 2024)",
+        "2403.10328 (Nolte, Malhou, Wenger, Stevens, Li, Charton & Lauter 2024)",
+        "2410.11111 (Matthews & McMillon 2024)",
+        "2501.02626 (Bombar, Resch & Wiedijk 2025)",
+        "2603.20156 (Cai & Zhang, ISCAS 2026)",
+        "2604.18247 (Baldelli, Baldi, De Zuane & Santini 2026)",
+        "2609.09983 (Duriez & Tommasini 2026)",
+        "2611.33666 (Jackson & Miller 2026)"
+      ]
+    },
+    "prompt_tokens_q1": 526469,
+    "prompt_tokens_q2": 526562,
+    "batch_cache_hit_pct": 0.0,
+    "runs": [
+      {
+        "label": "Q1_equation_code_json_parity",
+        "bundle_id": "63090aea291214a2",
+        "status": "completed_stop",
+        "prompt_tokens": 526469,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 61459,
+        "reasoning_tokens": 56316,
+        "visible_tokens": 5143,
+        "cost_usd": 0.083376,
+        "latency_s": 843.52,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 23
+        },
+        "remediated_note": "Addressed all actionable manuscript items (threshold-dependent s_thr disclosure, softened HQC majorization causal claim, mean-marginal binomial wording, <=128 coset check caption, 14.7M vs 27M vector accounting, Theorem 2(2) m_fail=1 & iff scoping, 4.44-bit Stirling looseness wording, and AP6 equal consecutive-threshold note). Frozen stream files 01..03.py and results.json left untouched per Write Scope."
+      },
+      {
+        "label": "Q2_full_text_prior_art_attribution",
+        "bundle_id": "63090aea291214a2",
+        "status": "completed_stop",
+        "prompt_tokens": 526562,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 74201,
+        "reasoning_tokens": 69881,
+        "visible_tokens": 4320,
+        "cost_usd": 0.089757,
+        "latency_s": 1020.954,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 14
+        },
+        "remediated_note": "Scoped 2^{-526.16} negligibility cleanly to the maximal-capacity locked-AP subfamily (t_0 = floor(w/m_fail)), corrected KeyGen-averaged delta_wc definition against arXiv:2203.10182, moved arXiv:2611.33666 from DFR-dependency to FALCON QROM tightness, updated arXiv:2501.02626 non-invertible H(P) <= n-1 & Lemma 3.2 citation, stated arXiv:2401.16919 parity-check independence hypotheses, credited (m, epsilon)-gathering overlap in Wang2023BIKEWeakKeys / MatthewsMcMillon2024, removed misleading AP3 n_pad example, and added GMD vs hard-decision m_fail caveat.",
+        "prior_art_overlap_verdict": "No unacknowledged overlap or theorem-level duplication across all 10 bundled full-text .tex papers: every theorem/section/constant attribution matches upstream .tex sources after applying the Q2 refinements."
+      }
+    ],
+    "total_cost_usd_completed_q1_q2": 0.173133,
+    "total_cost_usd_all_runs": 0.173133
+  },
+  "dual_family_complementarity": {
+    "shared_genuine_catches": [
+      "Full equation-to-code parity across Theorem 1-3, Proposition 1, rational DP vs 55-digit Cauchy contour, exhaustive uint64 GF(2) censuses, exact 2^n ideal-codimension KL tables, and NIST HQC-128/192/256 bounds.",
+      "Clarification of positive >0-bit locked-AP Chernoff upper bounds arising from the omitted ~4.44-bit Stirling polynomial prefactor and soft/mean-marginal vs exact marginal baseline wording."
+    ],
+    "unique_gemini_catches": [
+      "Upstream CrossRef/IEEE/Springer/NIST/arXiv verification of 13+ BibTeX author, title, venue, and DOI defects across Rounds 6, 7, 9, and 11.",
+      "Broken \\not\\equiv glyph under newtxmath caught visually in compiled PDF proof of Proposition 1(1) (Round 8 P1).",
+      "Cross-artifact JSON check catching 0.074046 vs 0.074221 arithmetic mean mismatch in Table 2 caption (Round 5 P1-1) and Fig. 3(b)/1(b) visual label polish (Rounds 11-12)."
+    ],
+    "unique_savant_catches": [
+      "Simultaneous 526K-token full-text verification across 10 prior-art .tex sources catching KeyGen-averaged delta_wc in 2203.10182, FALCON QROM context of 2611.33666, non-invertible H(P) <= n-1 remark in 2501.02626, Assumption 1 sparse-regime hypothesis in 2401.16919, and (m, epsilon)-gathering overlap in 2410.11111.",
+      "Scoping the 2^{-526.16} measure bound specifically to maximal-capacity t_0 = floor(w/m_fail) subfamilies rather than t_0 = 1 alignments (~2^{-69.3}), plus disclosing threshold-dependent s_thr sensitivity near dispersed ceilings and softening unverified HQC majorization assertions."
+    ]
+  }
+}

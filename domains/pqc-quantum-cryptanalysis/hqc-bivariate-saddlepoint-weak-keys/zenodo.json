@@ -1,0 +1,39 @@
+{
+  "study_slug": "hqc-bivariate-saddlepoint-weak-keys",
+  "domain": "pqc-quantum-cryptanalysis",
+  "pdf_filename": "hqc-bivariate-saddlepoint-weak-keys.pdf",
+  "metadata": {
+    "title": "Bivariate Microcanonical Saddlepoint, GF(2) Rare-Tail Sign-Reversal, Ideal-Codimension KL Divergence, and Weak-Key QROM Bounds in Concatenated Quasi-Cyclic KEMs",
+    "upload_type": "publication",
+    "publication_type": "technicalnote",
+    "version": "1.1.0",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "description": "<p><strong>Plain-Language Summary.</strong> Concatenated code-based post-quantum key encapsulation mechanisms such as Hamming Quasi-Cyclic (HQC) encryption decode messages in two layers while rotating a single sparse secret key across every inner block. Exact symbolic proofs, 55-digit Cauchy contour integrals, and exhaustive binary enumerations over 14.7 million vectors overturn simple one-sided intuitions. First, exact block-hit conservation and modulo-2 cancellation keep 84.4 percent (27 of 32) of uniform random fixed-weight keys strictly below i.i.d.-block binomial decoding failure bounds (0.7755x mean ratio), preserving average-key QROM Fujisaki-Okamoto FFP-NK tightness at negligible weak-key densities below 2^-526 (HQC-128). Second, block-stride arithmetic-progression weak keys replicate coherently across blocks without XOR cancellation, inflating GF(2) rare-tail DFR 22.86-fold above random keys (4.36-fold above own i.i.d., 65.29-fold 3-block joint) and shifting 2D bivariate saddlepoint tails by +141.00, +373.92, and +269.60 bits across HQC-128, HQC-192, and HQC-256 while inverting below i.i.d. above the binomial median crossover. Third, non-invertible cyclic multipliers of ideal codimension d_gcd induce exact +d_gcd hidden Kullback-Leibler excess at zero single-bit marginal error, while a lightweight O(n(w + n_1)) two-tier KeyGen filter rejects locked weak keys at false-rejection rates down to 3.35e-11.</p><p><strong>Technical Summary &amp; Reproducibility.</strong> Proves microcanonical cyclic block-hit conservation, exact bivariate generating function with Karamata Schur-convex 2D Legendre-Fenchel saddlepoint dominance (5.86e-56 match between exact Fraction extraction and 55-digit mpmath 2D Cauchy contours), GF(2) parity-loss &amp; binomial-median crossover laws across >14.7M exhaustive vectors, and exact K^perp Fourier-Hadamard ideal-codimension KL divergence generalizing arXiv:2501.02626 Theorem 3.1 (0/220 lock mismatches; KT1..KT4 4/4 passed). Attached files include the 20-page standalone PDF technical report and MIT-licensed executable verification capsule (.zip). <em>AI-Assisted Workflow Disclosure:</em> SubQ Savant 1.4 (subq-savant-1.4) and Google Gemini / Claude models (via Google Antigravity) assisted with full-text literature synthesis, code scaffolding, drafting, and dual-family auditing; all theorems, numbers, and citations are independently verified via deterministic SymPy/Fraction/mpmath code and upstream arXiv/ePrint/DOI/NIST records.</p>",
+    "creators": [
+      {
+        "name": "Conway, Clayton",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0002-1026-3106"
+      }
+    ],
+    "keywords": [
+      "post-quantum cryptography",
+      "HQC",
+      "code-based cryptography",
+      "decoding failure rate",
+      "quasi-cyclic codes",
+      "QROM tightness",
+      "saddlepoint approximation",
+      "weak keys",
+      "reproducible research"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/claytonconway/quantum-computing-exploration-reproducibility/tree/main/domains/pqc-quantum-cryptanalysis/hqc-bivariate-saddlepoint-weak-keys",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      }
+    ]
+  }
+}

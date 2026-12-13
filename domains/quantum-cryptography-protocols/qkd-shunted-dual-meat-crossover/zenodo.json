@@ -1,0 +1,39 @@
+{
+  "study_slug": "qkd-shunted-dual-meat-crossover",
+  "domain": "quantum-cryptography-protocols",
+  "pdf_filename": "qkd-shunted-dual-meat-crossover.pdf",
+  "metadata": {
+    "title": "Exposing-Cone Boundary-Shunted Fenchel-Lagrangian Dual Certification, Ambient-Dimension Invariance, and Correlated-Source MEAT Crossovers in Imperfect-Device QKD",
+    "upload_type": "publication",
+    "publication_type": "technicalnote",
+    "version": "1.1.0",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "description": "<p><strong>Plain-Language Summary.</strong> Quantum key distribution turns faint optical signals into provably secret cryptographic keys via convex relative-entropy optimization, yet real hardware suffers small source/detector imperfections and pulse-to-pulse transmitter memory correlations. Un-clamped 50-digit arithmetic and dual-solver verification overturn two numerical shortcuts and provide dimension-invariant replacements. First, truncating below a numerical eigenvalue cutoff misses coherent O(sqrt(xi)) attacks and over-certifies key rates by up to +23.39 percent (+0.06763 bits/round), while zero-extended dual lifting (arXiv:2104.03847) violates positive semidefiniteness (min_eig = -1.9752 to -1.9618, or -38.86 on rank-deficient maps) and uniform global depolarization erases 100 percent of a 30 km continuous-variable QPSK rate at Fock cutoff N_c = 12. Second, Exposing-Cone Boundary Shunting keeps the active core unsmoothed and shifts dual multipliers inside the nullspace exposing cone, restoring strict raw PSD feasibility (min_eig &gt;= +9.50e-8) across d' = 8 to 128 dimensions (247.8x tighter than Winick eps = 1e-6 at d' = 128), matching Kossmann-Schwonnek SDPs on detector-mismatched leaky BB84, and certifying 0.015762 net bits/round on 30 km QPSK DM-CV-QKD. Third, L = l_c + 1 correlated-source Markov Entropy Accumulation (arXiv:2611.10817) yields exact closed-form critical memory spans l_c*(N): at N = 10^6 pulses, l_c &gt;= 35 pulses kills key rate to zero, contracting across {0, 25, 50} km at N = 10^7 to {354, 35, 3} pulses.</p><p><strong>Technical Summary &amp; Reproducibility.</strong> Proves Puiseux O(sqrt(xi)) relative-entropy collapse and zero-extended dual PSD failure, Schur-complement exposing-cone shunting conditional on active-core margin Z_bar_VV &gt;&gt; lam_m I_V with isometric embedding invariance (20x20 50-digit extra-mode gradient 0.0 &lt; 1e-45; Theta(eps*d'*log2(1/eps)) Winick contrast), and closed-form L-stream MEAT spans l_c*(N) and N_min(L), verified without silent clamping across CLARABEL, SCS (&lt;= 8.44e-7 max diff), 9-node right-pinned Gauss-Radau, Kossmann-Schwonnek, and 50-digit mpmath (KT1..KT4 4/4 passed). Attached files include the 21-page standalone PDF technical report and MIT-licensed executable verification capsule (.zip). <em>AI-Assisted Workflow Disclosure:</em> SubQ Savant 1.4 (subq-savant-1.4) and Google Gemini / Claude models (via Google Antigravity) assisted with full-text literature synthesis, code scaffolding, drafting, and dual-family auditing; all theorems, numbers, and citations are independently verified via deterministic SymPy/CLARABEL/SCS/mpmath code and upstream arXiv/DOI records.</p>",
+    "creators": [
+      {
+        "name": "Conway, Clayton",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0002-1026-3106"
+      }
+    ],
+    "keywords": [
+      "quantum key distribution",
+      "semidefinite programming",
+      "facial reduction",
+      "Fenchel-Lagrangian duality",
+      "continuous-variable QKD",
+      "detector efficiency mismatch",
+      "entropy accumulation",
+      "source correlations",
+      "reproducible research"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/claytonconway/quantum-computing-exploration-reproducibility/tree/main/domains/quantum-cryptography-protocols/qkd-shunted-dual-meat-crossover",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      }
+    ]
+  }
+}

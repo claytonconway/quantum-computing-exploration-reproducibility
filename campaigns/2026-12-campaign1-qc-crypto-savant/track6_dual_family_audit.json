@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0.0",
+  "campaign": "2026-12-campaign1-qc-crypto-savant",
+  "track": "track6_quantph_qkd_shunted_dual_meat_crossover",
+  "stream_id": "ws_05_qkd_exposing_cone_shunted_dual_and_meat",
+  "timestamp_utc": "2026-12-13T07:18:00Z",
+  "final_verdict": "PASS",
+  "final_defect_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 5,
+    "note": "All pre-Savant Gemini R1-R7 P0/P1 catches (plus R8 PASS), all genuine SubQ Savant 1.4 Q1 and Q2 catches (with Q2 P1-1 2*zeta factor-of-2 claim refuted directly against 2603.21843.tex line 303), and post-Savant Gemini R9-R11 P1 catches were remediated cleanly, earning Gemini R12 PASS (0 P0, 0 P1, 5 minor P2 notes documented in REFEREE_LOG.md), synced (375 active macros, 0 drift), recompiled (21 PDF pages, 20 numbered pages, 0 errors, 0 warnings, 0.0 pt Overfull hbox), visually inspected, and packaged into an 8-file arXiv tarball passing physics_audit_manuscript."
+  },
+  "manuscript_metrics": {
+    "pdf_pages": 21,
+    "numbered_body_pages": 20,
+    "pdf_bytes": 1686703,
+    "synced_macros": 375,
+    "bibtex_references": 75,
+    "arxiv_bundle_files": 8,
+    "arxiv_bundle_bytes": 1465768,
+    "raw_abstract_chars": 1897,
+    "expanded_abstract_chars": 1689,
+    "expanded_abstract_chars_limit": 1920,
+    "max_overfull_hbox_pt": 0.0
+  },
+  "family_a_gemini_referee_critic": {
+    "agent_type": "referee-critic",
+    "blinded_cold_review": true,
+    "rounds_completed": 12,
+    "rounds": [
+      {
+        "round": 1,
+        "conversation_id": "b574f55f-1474-438d-a32d-4999ae35b7e1",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 1,
+          "P1": 4,
+          "P2": 4
+        },
+        "key_catches": [
+          "Replaced Theorem 1(2) Bell-basis 2x2 positivity proof cleanly over xi in (0, 1) and clarified smooth-f vs PSD-cone boundary geometry.",
+          "Verified DOIs, refined Plain-Language Summary ppm phrasing, disclosed fixed-c2 MEAT loss scaling, and fixed Fig. 3(a) legend."
+        ]
+      },
+      {
+        "round": 2,
+        "conversation_id": "d6fb97a2-8d80-47d2-8ecd-7808f877dd1f",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 4
+        },
+        "key_catches": [
+          "Added Bell-twirl + Shannon-subadditivity global-optimality proof for rho_0 on F(0) and unified [theorem] numbering.",
+          "Clarified Protocol 2 d_G = 4 vs external d_G = 32 Winick reference and tightened Theorem 3 mu_max condition."
+        ]
+      },
+      {
+        "round": 3,
+        "conversation_id": "b388b509-00e9-4cf8-a109-a2477d80bf42",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 4
+        },
+        "key_catches": [
+          "Fixed (Z_A X_A) V_A = +i V_A sigma_y sign and defined Y_A := -i Z_A X_A = diag(sigma_y, -sigma_y).",
+          "Corrected A_ZZ/A_XX traceless block wording, renamed RelDev macros, and added Navarro 2026 DOI."
+        ]
+      },
+      {
+        "round": 4,
+        "conversation_id": "3c7e9475-aa7c-4033-8036-3121abde8447",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 4,
+          "P2": 6
+        },
+        "key_catches": [
+          "Corrected MEAT keyword/title to Marginal-constrained Entropy Accumulation, derived exact c_{1/2} = (sqrt(3)/400)*log2(19), and stripped all floats from theorem/proof blocks.",
+          "Fixed Hu et al. Sec. 4.5 attribution, FSP un-vectorized vs Kronecker lift wording, and full Protocol 3 DM-CV-QKD model specifications."
+        ]
+      },
+      {
+        "round": 5,
+        "conversation_id": "5038f64a-d805-489f-900f-d8ac75455edc",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 4,
+          "P2": 3
+        },
+        "key_catches": [
+          "Added GeorgeLinLutkenhaus2021, distinguished Winick 2*zeta_eps(d') from sharp Audenaert O(eps*log2(d')) continuity, and added 2*zeta_{1e-8} column to Table 4.",
+          "Separated N={0} un-clamped Fenchel Dual from Pi_N shunted dual across prose/tables/04_figures.py, added click-conditioned O(eta) vs fixed-c2 O(eta^2) curves to Fig. 4(b), and proved mu*(N,L*) < 1/(2V) = mu_max."
+        ]
+      },
+      {
+        "round": 6,
+        "conversation_id": "46eb4e14-4c38-4333-bcbb-be457defce6e",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 4
+        },
+        "key_catches": [
+          "Fixed K_X Delta_ZZ K_X^dag = sigma_x (x) sigma_z vs Hadamard-conjugated sigma_z (x) sigma_z in Proof of Theorem 1(2).",
+          "Strengthened Proposition 2(1) to Tr(Pi_N rho) = 0 for all rho in F and strict-interior Schur equivalence; clarified full-space vs zero-padded constraint check in Sec. 4.1."
+        ]
+      },
+      {
+        "round": 7,
+        "conversation_id": "8e251659-9442-4a9a-b49c-24a17da2d380",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 4,
+          "P2": 6
+        },
+        "key_catches": [
+          "Added DupuisFawzi2019EAT citation in Theorem 3, distinguished honest-state Fock tail vs infinite-dimensional W in Caveat 3, and added explicit Gamma^dag(delta y) = tau_shunt Pi_N and interior-rho hypotheses in Prop. 2(1)-(2).",
+          "Documented unified pipeline-method labeling and updated Fig. 3(a) legend."
+        ]
+      },
+      {
+        "round": 8,
+        "conversation_id": "bc2dfeb1-e92f-41a8-b5cd-f762ff7d8c0e",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 4
+        },
+        "key_catches": [
+          "First Gemini PASS; applied P2 polishes (per-block alpha = 1 + mu distinction, self-contained Thm 1(2) setup cross-references, Protocol 2 Fenchel-vs-KS prose gap) prior to Savant."
+        ]
+      },
+      {
+        "round": 9,
+        "conversation_id": "fb346ac5-7852-484a-bfcb-f0050b89402e",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 4
+        },
+        "key_catches": [
+          "Added explicit pmBB84 Kraus and pinching operators G_0, G_1, K_Z, K_X, Pi_k in Theorem 1(2) and corrected K_X rho_0 K_X^dag unitary equivalence in Proof (2).",
+          "Specified trace-preserving orthogonal P_idle in Prop. 2(2) and d_K=2 dummy-bit sifting convention in Sec. 4.4."
+        ]
+      },
+      {
+        "round": 10,
+        "conversation_id": "b3eb6c5c-92c1-45bd-8bb3-0d4067d42e76",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 4
+        },
+        "key_catches": [
+          "Resolved Theorem 3 / Caveat 5 self-contradiction on alpha_f chain-rule prefactor (already included in Eq. (3.18) as L(1+1/mu)).",
+          "Corrected Caveat 3 received mean photon number eta_ch*alpha^2 + n_th*xi_CV <= 0.082 for <1e-14 Fock tail, disclosed convex-mixture excess-noise model, and aligned Fig. 1(b) y=0 dual-axis baseline in 04_figures.py."
+        ]
+      },
+      {
+        "round": 11,
+        "conversation_id": "6e6243db-6661-41f9-acf5-76bbefd0a973",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 4
+        },
+        "key_catches": [
+          "Defined S_diff := r_inf - Lambda_EV/N > 0 inside Theorem 3(2) with physical domain 1 <= L <= L*(N).",
+          "Updated Fig. 2(b) x-axis ticks to d_G = 144, 176, 208, adjusted Fig. 1(b) ylim, and refined Plain-Language Summary & Caveat 5 L*(10^6) wording."
+        ]
+      },
+      {
+        "round": 12,
+        "conversation_id": "a09b01c4-993f-4d93-992d-fdf7d7f9358d",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 5
+        },
+        "key_catches": [
+          "Final Gemini PASS (0 P0, 0 P1); 5 minor P2 polish notes documented cleanly in REFEREE_LOG.md."
+        ]
+      }
+    ]
+  },
+  "family_b_subq_savant": {
+    "model": "subq-savant-1.4",
+    "bundle_id": "81b3080b7bb862a1",
+    "bundle_file_count": 17,
+    "bundle_contents": {
+      "manuscript_files": [
+        "papers/track6_quantph_qkd_shunted_dual_meat_crossover/main.tex",
+        "papers/track6_quantph_qkd_shunted_dual_meat_crossover/generated_numbers.tex",
+        "papers/track6_quantph_qkd_shunted_dual_meat_crossover/refs.bib"
+      ],
+      "code_and_data_files": [
+        "streams/ws_05_qkd_exposing_cone_shunted_dual_and_meat/01_derive.py",
+        "streams/ws_05_qkd_exposing_cone_shunted_dual_and_meat/02_solve.py",
+        "streams/ws_05_qkd_exposing_cone_shunted_dual_and_meat/03_kill_tests.py",
+        "streams/ws_05_qkd_exposing_cone_shunted_dual_and_meat/results.json"
+      ],
+      "full_text_prior_art_tex_papers": [
+        "2104.03847 (Hu, Im, Lin, Lutkenhaus & Wolkowicz, Quantum 2022)",
+        "2203.04989 (Metger, Fawzi, Sutter & Renner, FOCS 2022)",
+        "2404.17016 (Kossmann & Schwonnek, npj Quantum Inf. 2026)",
+        "2406.10198 (Kamin, Arqand, George, Lutkenhaus & Tan, PRX Quantum 2025)",
+        "2408.17349 (Tupkary, Nahar, Sinha & Lutkenhaus, Quantum 2025)",
+        "2409.02630 (Primaatmaja, Kon & Lim 2024)",
+        "2603.21843 (Wooltorton, Upadhyaya & Razavi 2026)",
+        "2606.29943 (Sixto, Curras-Lorenzo, Pereira, Zapatero, Navarrete & Curty 2026)",
+        "2608.09674 (Navarrete, Pereira, Curras-Lorenzo, Mizutani, Curty & Tamaki 2026)",
+        "2611.10817 (Tupkary & Arqand 2026)"
+      ]
+    },
+    "prompt_tokens_q1": 600163,
+    "prompt_tokens_q2": 600275,
+    "batch_cache_hit_pct": 0.0,
+    "runs": [
+      {
+        "label": "Q1_equation_code_json_parity",
+        "bundle_id": "81b3080b7bb862a1",
+        "status": "completed_stop",
+        "prompt_tokens": 600163,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 99045,
+        "reasoning_tokens": 95459,
+        "visible_tokens": 3586,
+        "cost_usd": 0.109539,
+        "latency_s": 1331.075,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 10
+        },
+        "remediated_note": "Addressed all actionable manuscript items: framed Theorem 3 explicitly as the leading-order linearized-mu MEAT surrogate (c_2*mu vs (mu/(1-mu))*c_2, quantifying the ~1.4% shift at mu* ~ 0.014), switched N_min to exact 2-decimal real thresholds, changed optimization/flat overstatements to exact boundary-check and <= 8e-7 solver-tolerance wording, disclosed raw negative unpolished primal roundoff eigenvalues (-1.64e-17, -1.76e-9) and the 1e-35 primal entropy skip, and changed abstract 'gap' to 'solver discrepancy'. Locked Wave 2A files 01..03.py and results.json left untouched per Write Scope."
+      },
+      {
+        "label": "Q2_full_text_prior_art_attribution",
+        "bundle_id": "81b3080b7bb862a1",
+        "status": "completed_stop",
+        "prompt_tokens": 600275,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 63621,
+        "reasoning_tokens": 60082,
+        "visible_tokens": 3539,
+        "cost_usd": 0.091838,
+        "latency_s": 924.664,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 12
+        },
+        "remediated_note": "Refuted Q2 P1-1 (2*zeta_eps factor-of-2 claim) via direct inspection of 2603.21843.tex line 303, which explicitly subtracts -2*zeta_eps in Step 2; clarified zeta_eps vs 2*zeta_eps and Audenaert factor-of-2 in Prop. 2(3). Corrected 2611.10817 section pointers (Secs. 4 and 6), 2608.09674 appendix pointers (App. B and Eq. (C1) of App. C), 2406.10198 click-conditioned attribution, 2408.17349 leaky-receiver grouping, xi vs eta_AE correspondence, and analytic c_{1/2} vs SDP overshoot wording.",
+        "prior_art_overlap_verdict": "No unacknowledged overlap or theorem-level duplication across all 10 bundled full-text .tex papers: every theorem, section, appendix, and constant attribution matches upstream .tex sources after Q2 remediation and verification."
+      }
+    ],
+    "total_cost_usd_completed_q1_q2": 0.201377,
+    "total_cost_usd_all_runs": 0.201377
+  },
+  "dual_family_complementarity": {
+    "shared_genuine_catches": [
+      "Full equation-to-code parity across Theorem 1-3, Proposition 2, SymPy symbolic checks, CLARABEL/SCS/mp50 cross-checks (<= 8.44e-7 bits), Kossmann-Schwonnek non-commuting SDPs, and DM-CV-QKD Fock ladder.",
+      "Distinguishing full-rank N={0} un-clamped Fenchel Dual runs from N != {0} exposing-cone shunted duals, and separating exact functional invariance from finite-tolerance SDP solver drift (<= 8e-7 bits)."
+    ],
+    "unique_gemini_catches": [
+      "Constructive 2x2 Bell-basis positivity proof over xi in (0, 1), Bell-twirl global optimality on F(0), Hadamard-conjugation proof for K_X Delta_ZZ K_X^dag = sigma_x (x) sigma_z, and self-contained Kraus/pinching definitions in Theorem 1(2).",
+      "Separation of Winick 2*zeta_eps(d') from sharp Audenaert O(eps*log2(d')) continuity (GeorgeLinLutkenhaus2021), Caveat 3 received photon-number bound <= 0.082, Theorem 3/Caveat 5 alpha_f resolution, and visual PDF/figure fixes (Fig. 1(b), Fig. 2(b), Fig. 3(a), Fig. 4(b))."
+    ],
+    "unique_savant_catches": [
+      "Full-text verification across 10 prior-art .tex sources catching the leading-order mu*c_2 vs exact (mu/(1-mu))*c_2 + K(alpha) + marginal-penalty GEAT/MEAT distinction in 2406.10198 / 2409.02630 / 2611.10817.",
+      "Exact section/appendix pointer checks (2611.10817 Secs. 4 & 6, 2608.09674 App. B & App. C Eq. (C1)), N_min integer floor-rounding check, and transparent disclosure of raw unpolished negative primal eigenvalues and 1e-35 primal entropy mode skip."
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "study_slug": "pauli-unclonable-npa-shortened-certdel",
+  "domain": "quantum-cryptography-protocols",
+  "pdf_filename": "pauli-unclonable-npa-shortened-certdel.pdf",
+  "metadata": {
+    "title": "Exact Operator-Valued NPA Bounds and the 3-dB Unheralded Loss Cliff for Pauli Unclonable Encryption, with Typicality-Sliced Shortened-Hamming Thresholds for Noisy Certified Deletion",
+    "upload_type": "publication",
+    "publication_type": "technicalnote",
+    "version": "1.0.0",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "description": "<p><strong>Plain-Language Summary.</strong> Quantum unclonable encryption prevents an eavesdropper from splitting an encrypted transmission into two working copies, while certified deletion and secure key leasing let a recipient return a classical receipt proving a quantum state was destroyed. Combining symbolic noncommutative operator algebra, dual conic optimization solvers, and exhaustive finite-field projective geometry resolves two July 2026 open problems and establishes three hardware design laws. First, projecting a single qubit along an octahedral body-diagonal and broadcasting one classical bit achieves the exact infinite-dimensional operator ceiling (3 + sqrt(3))/6 = 78.87 percent for three-axis encryption (beating universal symmetric quantum cloning at 66.67 percent and explaining the exact sqrt(2) bias slack inside the July 2026 90.82 percent matrix-resolvent bound), generalizes under depolarizing noise gamma to 1/2 + (1 - 2*gamma)/(2*sqrt(K)) throughout (K - 2)*(1 - 2*gamma) &lt;= 2*sqrt(K), tightens full-Pauli resolvent bounds at n = 1, 2, 3 (72.36 percent at n = 2; 66.87 percent at n = 3), and uncovers an n = 2 entanglement dichotomy between 9-axis tensor-Pauli encodings (7/9 = 77.78 percent via 1-ebit Bell measurement) and the full 15-axis Pauli group (71.55 percent unentangled product broadcast). Second, unheralded single-photon links suffer an unconditional 100 percent loss-splitting collapse at or beyond 3.0103 dB loss (15.05 km of 0.20 dB/km telecom fiber), whereas pre-challenge authenticated arrival heralding with nanowire threshold detectors (p_dark = 10^-7, 1 percent optical error) restores 264 to 327 km sifted telecom reach across syndrome-free monogamy verification and error-corrected unclonable/1sDI transmission. Third, subspace-lattice Mobius inversion over PG(r - 1, F_2) solves the open shortened-Hamming syndrome problem of Xu and Takeuchi (arXiv:2607.02989 Section IV) in closed form across all [2^r - 1, 2^r - 1 - r, 3] Hamming codes: on [7,4,3] at 50 percent check rate, 28.125 percent of blocks are rank-deficient, lowering mean parity leakage to 339/128 = 2.6484375 bits/block, doubling asymptotic deletion noise tolerance 1.986-fold from 2.03 percent to 4.02 percent, and cutting non-asymptotic turn-on quantum key lengths 3.51-fold to 3.55-fold via zero-padded fixed-length syndromes.</p><p><strong>Technical Summary &amp; Reproducibility.</strong> Proves depolarized noncommutative operator Sum-of-Squares tightness for pairwise-anticommuting reflections, exact full-Pauli anticommutation kernel spectrum K_anti^2 = 4^{n-1}(I + (4^n - 1) Pi_P) and closed-form Level-1 operator-NPA optima, exact 4-mode epigraph LP unheralded loss collapse vs. squashed threshold-detector dark-count QBER inversion, and closed-form Gaussian q-binomial subspace-lattice Mobius rank distributions N_r(m,s) with sharp factor-1 hyperplane deficit bounds and 3-term Serfling + Leftover-Hash + 2D Markov-GF non-asymptotic security (0/69,361 exhaustive GF(2) rank mismatches; 76 un-clamped CLARABEL/SCS/65d-mpmath certificates matched &lt;= 5.41e-8; 68d mpmath 2D Cauchy vs. exact Fraction GF parity 1.89e-66). Attached files include the 29-page standalone PDF technical report and MIT-licensed executable verification capsule (.zip). <em>AI-Assisted Workflow Disclosure:</em> SubQ Savant 1.4 (subq-savant-1.4) and Google Gemini (via Google Antigravity) assisted with full-text literature synthesis, code scaffolding, drafting, and dual-family auditing; all theorems, numbers, and citations are independently verified via deterministic SymPy/CVXPY/mpmath/Fraction code and upstream arXiv/DOI records.</p>",
+    "creators": [
+      {
+        "name": "Conway, Clayton",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0002-1026-3106"
+      }
+    ],
+    "keywords": [
+      "unclonable encryption",
+      "certified deletion",
+      "secure key leasing",
+      "monogamy of entanglement",
+      "Navascues-Pironio-Acin hierarchy",
+      "Pauli eigenstates",
+      "shortened Hamming codes",
+      "finite projective geometry",
+      "photonic loss heralding",
+      "reproducible research"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/claytonconway/quantum-computing-exploration-reproducibility/tree/main/domains/quantum-cryptography-protocols/pauli-unclonable-npa-shortened-certdel",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      }
+    ]
+  }
+}

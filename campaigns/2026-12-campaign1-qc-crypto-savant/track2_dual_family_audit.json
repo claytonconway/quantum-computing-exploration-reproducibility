@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0.0",
+  "campaign": "2026-12-campaign1-qc-crypto-savant",
+  "track": "track2_quantph_two_tier_shor_vs_regev",
+  "stream_id": "ws_04_two_tier_shor_vs_qldpc_regev",
+  "timestamp_utc": "2026-12-09T02:09:00Z",
+  "final_verdict": "PASS",
+  "final_defect_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "note": "All 2 P0 + 4 P1 + 4 P2 catches from Gemini R1, all 1 P0 + 3 P1 + 3 P2 catches from Gemini R2, all 3 P1 + 3 P2 catches from Gemini R3, both manuscript/figure P2 polish items from Gemini R4 PASS, and all genuine equation-scope, metric-attribution, and prior-art locator P1/P2 catches from SubQ Savant 1.4 Q1 and Q2 were applied, synced (880 active macros, 0 drift), recompiled cleanly (0 errors, 0 warnings, 0.0 pt Overfull hboxes), and packaged into an 8-file arXiv tarball passing physics_audit_manuscript."
+  },
+  "manuscript_metrics": {
+    "pdf_pages": 31,
+    "numbered_body_pages": 30,
+    "pdf_bytes": 2444231,
+    "synced_macros": 880,
+    "bibtex_references": 69,
+    "arxiv_bundle_files": 8,
+    "arxiv_bundle_bytes": 2296469,
+    "expanded_abstract_chars": 1801,
+    "full_macro_expanded_abstract_chars": 1914,
+    "expanded_abstract_chars_limit": 1920,
+    "max_overfull_hbox_pt": 0.0
+  },
+  "family_a_gemini_referee_critic": {
+    "agent_type": "referee-critic",
+    "blinded_cold_review": true,
+    "rounds_completed": 4,
+    "rounds": [
+      {
+        "round": 1,
+        "conversation_id": "4cc9516f-8e81-461e-8997-5835aec3bd71",
+        "verdict": "FAIL",
+        "counts": {
+          "P0": 2,
+          "P1": 4,
+          "P2": 4
+        },
+        "key_catches": [
+          "P0-1: Fixed physical chip-area calculation and state-vs-factory patch accounting for the B = 24 three-qubit |CCZ> handoff buffer at d = 23 (72 buffer hot patches = 82,944 physical qubits, +3.80% over the 2,183,040-qubit BDP processor; 96 hot patches = 110,592 physical qubits or +5.07% including +2 spare 12-patch factories, 3.16% of the 3.5e6 chip ceiling).",
+          "P0-2: Reconciled Section 4.2 prose and Table 4's RV24 run-count lower bound by proving that Algorithm 6.1 Step 2's integer clean-subset selection |B'| = gamma d_amb in Z_{> d_amb} forces gamma d_amb >= d_amb + 1 = 46 and R_{RV,int}(d) >= floor((2 d_amb + 1)/(1 - p_run(d))) + 1 in {92, 92, 92, 93, 109}, coinciding across all d in {31..23} with 03_kill_tests.py's ceiling surrogate while disclosing the -1 continuum relaxation gamma -> 1+ ({91, 91, 91, 92, 108}).",
+          "P1-1: Corrected unbatched Gidney-2025 vs Unit-Karatsuba Streaming Regev surface-code qubit-hour ratio range across 1,024 <= n <= 32,768 from 42.0x--56.1x (which excluded RSA-1024) to 35.4x--56.1x (35.4x at RSA-1024, 48.4x at RSA-2048, 44.5x at RSA-3072, peaking at 56.1x at RSA-4096, and 42.0x at RSA-32768).",
+          "P1-2: Added explicit Q_log > 0 and survival-feasible odd-distance set D(N_fact) definitions, nonemptiness limit proof, discrete feasible-set inclusion D(N_fact') subseteq D(N_fact) -> d_min(N_fact') >= d_min(N_fact), and strict positivity quantifiers (S, S_1, S_2, tau, D, q_log, kappa_fact, N_{BDP,inst} > 0) to Theorems 2(3) and 3(3).",
+          "P1-3 & P1-4: Distinguished the 231 two-dimensional (d, N_fact) in {5..57} x {1..128} factoring instances from the 12 fixed-d (d in {39, 47}) per-instance MAXDEPTH factory checks (n_fact in {1..48}); replaced Table 5's four loose '>' lower bounds (c_mult in {0.5, 2, 5, 10}) with exact bisection crossovers (1.999e10, 7.098e11, 9.697e12, 5.771e13); and expanded synced macros to 880.",
+          "P2-1..4: Disclosed <= 0.6% continuous-envelope vs discrete-solver offset in Table 5 caption, nominal-d Cycle-Cap and embedded SHA-256 factory conventions in Table 7 caption, effective-distance parametric bb_qldpc LER envelope in Section 1.1 and PNT prime-count rounding in Table 6 caption, and regenerated all 4 paper figures with harmonized 'Unit-Karatsuba Regev', en-dash 'RSA-1024--32768', 'D_lat = R_maj + 45', and '6.40 x 10^4 x' math labels."
+        ]
+      },
+      {
+        "round": 2,
+        "conversation_id": "7495f1d4-0aac-41d4-8254-54dd79eadf5d",
+        "verdict": "FAIL",
+        "counts": {
+          "P0": 1,
+          "P1": 3,
+          "P2": 3
+        },
+        "key_catches": [
+          "P0-1: Fixed 1,000x unit-conversion error on RSA-2048 physical surface-code qubit-years in Section 4.4(3): 2.229e6 to 8.279e6 physical qubit-hours divided by 8,766 h/yr equals 254--944 physical qubit-years (10^{2.41}--10^{2.98} qubit-years), not 0.25--0.94 qubit-years.",
+          "P1-1: Verified and corrected compiled-PDF prior-art locators via upstream arXiv .src/.aux compilation across arXiv:2505.15917 (Section 2.1 Eq. (16), Section 3.1 Tables 4--5, Section 3.2, Figure 7), arXiv:2310.00899v5 (Section 4.2 Lemma 4.4, Section 6 Algorithm 6.1, Appendix B Algorithm B.1), arXiv:2610.06733 (Section 5 Theorem 5.3, Section 5.4 Corollary 5.9, Appendix B, Section 4.3.1 Table 3, Appendix C.3 Eq. (160)), and arXiv:2611.41529 (Section 6 Theorems 14--16, Corollary 17, Tables 1--3).",
+          "P1-2 & P1-3: Updated Gidney-2025 fixed 6-factory single-shot survival in Section 3.1 from target 93.33% to exact model value 93.54% (exp(-0.066786) over 1,537 patches and 4.3452e10 rounds), and fixed two-step cascaded rounding on RSA-1024 Rolling-ANF vs Unit-Karatsuba Regev surface-code ratio (86.7499x -> 86.7x, matching CLAIMS.md).",
+          "P2-1..3: Documented the rho_tier override rule alpha_hot(d) = max(floor, round(rho_tier * alpha_cold(d))) at fixed Q_fact(d) (noting native bb_qldpc rho_tier(23) = 82/37 = 2.22), cleaned the 9.3% ideal-binomial parenthetical in Section 4.2 (3.258e8 -> 2.954e8), and qualified data-dominated Theta(d^4 / n_fact^2) summaries."
+        ]
+      },
+      {
+        "round": 3,
+        "conversation_id": "d3dfd795-e0b3-4deb-b53d-00f163dbd2c9",
+        "verdict": "FAIL",
+        "counts": {
+          "P0": 0,
+          "P1": 3,
+          "P2": 3
+        },
+        "key_catches": [
+          "P1-1: Corrected whole-attack <= 10% failure re-closure distance shift for Cycle-Cap AES rows in Table 7 caption from Delta d in {+2, +4} to Delta d in {+4, +6} (+0.16 to +0.35 bits across the eight m* > 1 rows, since AES-256 at D = 2^40 gives 0.1335 > 0.10 at Delta d = +4 and closes at Delta d = +6).",
+          "P1-2: Disentangled Section 5.2 Caveat 2's single-shot comparison by separating quasi-linear FFT Regev O~(n^{3/2}) from Unit-Karatsuba Streaming Regev Theta(n^{2.0850}) per-run Toffolis (2.89x below unbatched Gidney-2025 at RSA-2048, 1.25x above Rolling-ANF k = 22 at RSA-2048, crossing fixed-k = 22 Rolling-ANF single-shot Toffolis near n ~ 3,010 bits and single-shot BDP duration near n ~ 5,100 bits, while never crossing scaled-k(n) Rolling-ANF without FFT multiplication).",
+          "P1-3: Added explicit Fibonacci level formula K(n) = min{k >= 2 : log_2 F_k > 3 sqrt(n) - 2.5} + 3 (197 at n = 2,048), total per-run multiplication count N_mult(n) = S_bar + (K - 1) = 6.9372(K - 1) + 3.0467 (1,362.74 at n = 2,048), and exact multi-modulus Stage-(i) + Stage-(iv) RNS scaling formulas in Sections 1.3, 3.2, and 3.3.",
+          "P2-1..3: Scoped k(n) propto n non-factory logical width (1.13n--1.40n across RSA-1024--32768, 2.9x--5.3x narrower than Streaming Regev; Theta(n log n) as n -> infinity with O~(n^3) << Theta(n^{3.5850}) space-time), explained the single-instance m* = 1 0.8x factor on AES-128 D = 2^96 and added Q_cold, Q_hot >= 0 in Theorem 1, refined Plain-Language Summary circuit-vs-workbench width phrasing, and formatted {Clifford+$T$} in refs.bib."
+        ]
+      },
+      {
+        "round": 4,
+        "conversation_id": "edba0176-32ee-4f87-ab95-a68b9db2f95c",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 3
+        },
+        "key_catches": [
+          "P2-2: Updated Table 3 Column 6 header to 'ANF Fact. / Share / Surv.' to cover both parametric factory-area fractions and fixed-block Bravyi-2024 five-shot survival entries cleanly within 0.0 pt Overfull hbox margin.",
+          "P2-3: Braced thousands-separator commas ($1{,}024 \\leq n \\leq 32{,}768$) in Figure 2(b) legend and regenerated 300-DPI paper figures."
+        ]
+      }
+    ]
+  },
+  "family_b_subq_savant": {
+    "model": "subq-savant-1.4",
+    "bundle_id": "250ac6fafa0b64b9",
+    "bundle_file_count": 17,
+    "bundle_contents": {
+      "manuscript_files": [
+        "papers/track2_quantph_two_tier_shor_vs_regev/main.tex",
+        "papers/track2_quantph_two_tier_shor_vs_regev/generated_numbers.tex",
+        "papers/track2_quantph_two_tier_shor_vs_regev/refs.bib"
+      ],
+      "code_and_data_files": [
+        "streams/ws_04_two_tier_shor_vs_qldpc_regev/01_derive.py",
+        "streams/ws_04_two_tier_shor_vs_qldpc_regev/02_solve.py",
+        "streams/ws_04_two_tier_shor_vs_qldpc_regev/03_kill_tests.py",
+        "streams/ws_04_two_tier_shor_vs_qldpc_regev/results.json"
+      ],
+      "full_text_prior_art_tex_papers": [
+        "2308.06572 (Regev, J. ACM 2025)",
+        "2310.00899 (Ragavan & Vaikuntanathan, CRYPTO 2024)",
+        "2505.15917 (Gidney 2025)",
+        "2609.24316 (Cai & Young 2026)",
+        "2610.06733 (Van Kirk & Gidney 2026)",
+        "2611.08907 (Sharma & Lau 2026)",
+        "2611.31158 (Li et al., Rolling-ANF 2026)",
+        "2611.41529 (Karagiannis, MAXDEPTH 2026)",
+        "2308.07915 (Bravyi et al., Nature 2024)",
+        "2409.17595 (Gidney, Shutty & Jones, Cultivation 2024)"
+      ]
+    },
+    "prompt_tokens_q1": 599537,
+    "prompt_tokens_q2": 599534,
+    "batch_cache_hit_pct": 0.0,
+    "runs": [
+      {
+        "label": "Q1_equation_code_json_parity",
+        "bundle_id": "250ac6fafa0b64b9",
+        "status": "completed_stop",
+        "prompt_tokens": 599537,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 52843,
+        "reasoning_tokens": 50705,
+        "visible_tokens": 2138,
+        "cost_usd": 0.086375,
+        "latency_s": 724.072,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 4
+        },
+        "verified_true_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 4
+        },
+        "verified_false_positives": []
+      },
+      {
+        "label": "Q2_full_text_prior_art_attribution",
+        "bundle_id": "250ac6fafa0b64b9",
+        "status": "completed_stop",
+        "prompt_tokens": 599534,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 59091,
+        "reasoning_tokens": 55109,
+        "visible_tokens": 3982,
+        "cost_usd": 0.089499,
+        "latency_s": 1160.018,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 9
+        },
+        "verified_true_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 9
+        },
+        "verified_unverifiable_from_raw_tex_note": [
+          "Savant Q2 Section 6 explicitly flagged items not directly observable from flattened .tex headers alone (Nature Comm. volume for Gidney2025Yoked, external 2607.13816 / 2606.02235 preprints, whether cell 0 = 186.06x is the 36-cell KT2 max, and d = 27, N_fact = 1 reconstruction of 1,192,224 distillation qubits); all four were independently verified against upstream DOI/arXiv records and 02_solve.py/03_kill_tests.json."
+        ],
+        "verified_false_positives": [],
+        "prior_art_overlap_verdict": "No substantive overlap across all 10 bundled full-text .tex papers: none of Theorem 1 (two-tier physical footprint inversion & rank-order mirage interval), Theorem 2 (distance-invariant Kleinrock BDP knee, Clarke subdifferential optimality, quadratic shadow-price divergence, and dwell-time decoherence coupling), or Theorem 3 (incomplete-beta identity, V0-uniform Delta d_profitable <= 2 hazard step ceiling, and physical cycle-capped Theta(d^4 / n_fact^2) MAXDEPTH scaling) restates a prior-art result; all genuine P1/P2 attribution and locator refinements were applied."
+      }
+    ],
+    "total_cost_usd_completed_q1_q2": 0.175874,
+    "total_cost_usd_all_runs": 0.175874,
+    "all_runs_note": "Single sequential CLI invocation (bundle 250ac6fafa0b64b9, effort=low, max_tokens=131072) completed both Q1 and Q2 on the first run with zero timeouts, zero truncations, and 100% true-positive precision (0 false positives across 15 findings)."
+  },
+  "dual_family_complementarity": {
+    "shared_genuine_catches": [
+      "1,000x unit-conversion slip in Section 4.4(3) RSA-2048 qubit-years ('0.25--0.94 qubit-years' -> '254--944 physical qubit-years' at 8,766 h/yr) caught independently by Gemini R2 (P0-1) and SubQ Savant 1.4 Q2 (P2-7).",
+      "Compiled-PDF section, theorem, corollary, lemma, and table locator mismatches across arXiv:2505.15917 (Section 3.2 vs Section 4), arXiv:2310.00899v5 (Section 4.2 Lemma 4.4 / Algorithm 6.1), arXiv:2610.06733 (Section 5.4 Corollary 5.9), and arXiv:2611.41529 (Section 6 Theorems 14--16 & Corollary 17) caught independently by Gemini R2 (P1-1) and SubQ Savant 1.4 Q2 (P2-1..P2-4).",
+      "KT1 32 parametric hardware regimes vs 64 dual-solver runs denominator distinction noted independently by Gemini R2 (P2-3a) and SubQ Savant 1.4 Q1 (P2-1)."
+    ],
+    "unique_gemini_catches": [
+      "B = 24 |CCZ> handoff buffer 3-patch-per-state vs 12-patch-factory confusion and exact +3.80% / +5.07% physical chip-area calculation at d = 23 (R1 P0-1).",
+      "Exact integer-subset cardinality reconciliation |B'| = gamma d_amb >= 46 -> floor((2 d_amb + 1)/(1 - p_run)) + 1 in {92, 92, 92, 93, 109} for RV24 Table 4 alongside -1 continuum relaxation disclosure (R1 P0-2).",
+      "RSA-1024 unbatched Gidney-2025 vs Unit-Karatsuba Regev ratio endpoint (35.4x--56.1x, R1 P1-1), Gidney fixed 6-factory single-shot model survival (93.54% vs 93.33% target, R2 P1-2), and cascaded two-step rounding fix (86.7499x -> 86.7x matching CLAIMS.md, R2 P1-3).",
+      "Table 7 Cycle-Cap whole-attack <= 10% error re-closure shift Delta d in {+4, +6} (catching AES-256 D = 2^40 at 0.1335 > 0.10 for Delta d = +4, R3 P1-1), Section 5.2 Caveat 2 separation of O~(n^{3/2}) FFT Regev vs Theta(n^{2.0850}) Unit-Karatsuba Regev and Toffoli (~3,010 bits) vs BDP duration (~5,100 bits) single-shot crossings (R3 P1-2), and explicit K(n), N_mult(n) = S_bar + (K - 1), and multi-modulus RNS equations (R3 P1-3).",
+      "Theorem 2(3) survival-feasible set D(N_fact) nonemptiness & discrete inclusion proof + Theorem 3(3) positivity quantifiers (R1 P1-2), Table 5 exact bisection crossover cells replacing '>' bounds (R1 P1-4), and 300-DPI figure typography harmonization (R1 P2-4, R4 P2-3)."
+    ],
+    "unique_savant_catches": [
+      "Headline Abstract metric-scope fix distinguishing logical T-depth MAXDEPTH = 2^64 on AES-128 from surface-code cycle-capped SHA-256, plus 73.6%--74.0% dirty-vs-clean ancilla Q_log T_f reduction range (Q1 P1-1 & P2-2).",
+      "Prior-art attribution boundary in Section 4.4(3): separating Karagiannis's (arXiv:2611.41529) Lean-checked AES-128 Grover frontier and Section 8 S-box T-counts from our round-scaled AES-192 and AES-256 Grover oracle extensions, plus disclosing the +0.01-bit log_2 G offset from t_T = 246,625 vs 244,992 (Q2 P1-1 & P2-6).",
+      "Generalization of Theorem 2's factory area hypothesis from Q_fact(d) = kappa_fact alpha_hot(d) to general Q_fact(d) > 0 with kappa_fact > 0 active logical factory patches so Theorem 2 covers parametric bb_qldpc (Q_fact^BB(23) = 3,456 != 12 * 82) and independent-factory rho_tier sweeps literally without restriction (Q1 P2-4).",
+      "V0-uniform scope qualification on Theorem 3(2)'s quadrant step ceiling under the linear fault-volume hypothesis V_run(d) = V_0 d (Q1 P2-3).",
+      "Exact full-text cross-checks against arXiv:2505.15917 (cultivation + 8T-to-CCZ distillation vs catalyzed/AutoCCZ factories, Q2 P2-8), arXiv:2611.08907 Table 1 (1.350e9 3-digit input vs 1.3479e9 +/- 0.0009e9 for 2,050-qubit Shared-Lookup wide, Q2 P2-5), and Regev sqrt(n)+4 vs Van Kirk-Gidney floor(sqrt(n))+4 vs conservative ceil(sqrt(n))+4 run-count attribution (Q2 P2-9)."
+    ]
+  }
+}

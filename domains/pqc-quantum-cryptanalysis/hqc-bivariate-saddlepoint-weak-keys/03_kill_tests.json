@@ -1,0 +1,108 @@
+{
+  "stream_id": "ws_03_hqc_bivariate_saddlepoint_and_weak_keys",
+  "elapsed_seconds": 0.011,
+  "kt4_weak_key_measures": {
+    "HQC-128": {
+      "n": 17669,
+      "w": 66,
+      "m_fail": 16,
+      "taps_per_locked_block": 4,
+      "locked_ap_log2_measure_ub": -526.1618956113156,
+      "locked_ap_all_cyclic_shifts_log2_measure_ub": -512.0529628407654,
+      "half_weight_ap_length": 33,
+      "half_weight_ap_log2_measure_ub": -252.97961114758655,
+      "extreme_g_thr": 64,
+      "extreme_fixed_window_log2_measure_ub": -73.86768367865304,
+      "extreme_any_subset_log2_measure_ub": -34.01687081320763,
+      "filter_g_thr_75pct": 49,
+      "filter_false_rejection_fixed_window_log2": -19.722575948987163,
+      "filter_false_rejection_all_cyclic_windows": 5.3170516523392824e-05,
+      "filter_false_rejection_all_cyclic_windows_log2": -14.19901399293015,
+      "filter_top_mfail_g_thr": 59,
+      "filter_top_mfail_frac": 0.9,
+      "filter_false_rejection_top_mfail_any_subset": 0.0005333907914063521,
+      "filter_false_rejection_top_mfail_any_subset_log2": -10.872519461498008,
+      "filter_combined_false_rejection_prob": 0.0005865613079297449,
+      "filter_combined_false_rejection_log2": -10.735430471596294,
+      "expected_keygen_retries_overhead": 0.0005869055640250107
+    },
+    "HQC-192": {
+      "n": 35851,
+      "w": 100,
+      "m_fail": 17,
+      "taps_per_locked_block": 5,
+      "locked_ap_log2_measure_ub": -715.2100948302214,
+      "locked_ap_all_cyclic_shifts_log2_measure_ub": -700.0803690897665,
+      "half_weight_ap_length": 50,
+      "half_weight_ap_log2_measure_ub": -416.6207021180617,
+      "extreme_g_thr": 98,
+      "extreme_fixed_window_log2_measure_ub": -142.65362782456708,
+      "extreme_any_subset_log2_measure_ub": -96.1758171489795,
+      "filter_g_thr_75pct": 75,
+      "filter_false_rejection_fixed_window_log2": -49.223999002995285,
+      "filter_false_rejection_all_cyclic_windows": 8.517023010249059e-14,
+      "filter_false_rejection_all_cyclic_windows_log2": -43.41664408093768,
+      "filter_top_mfail_g_thr": 85,
+      "filter_top_mfail_frac": 0.85,
+      "filter_false_rejection_top_mfail_any_subset": 3.337725957807165e-11,
+      "filter_false_rejection_top_mfail_any_subset_log2": -34.80234353589766,
+      "filter_combined_false_rejection_prob": 3.346242980817414e-11,
+      "filter_combined_false_rejection_log2": -34.798666836133414,
+      "expected_keygen_retries_overhead": 3.346242980929387e-11
+    },
+    "HQC-256": {
+      "n": 57637,
+      "w": 131,
+      "m_fail": 30,
+      "taps_per_locked_block": 4,
+      "locked_ap_log2_measure_ub": -1073.7633870485472,
+      "locked_ap_all_cyclic_shifts_log2_measure_ub": -1057.9486794236614,
+      "half_weight_ap_length": 65,
+      "half_weight_ap_log2_measure_ub": -568.1076878101621,
+      "extreme_g_thr": 129,
+      "extreme_fixed_window_log2_measure_ub": -177.2756482451435,
+      "extreme_any_subset_log2_measure_ub": -98.12041053158174,
+      "filter_g_thr_75pct": 98,
+      "filter_false_rejection_fixed_window_log2": -55.76657070492358,
+      "filter_false_rejection_all_cyclic_windows": 1.46835806160563e-15,
+      "filter_false_rejection_all_cyclic_windows_log2": -49.27471760859391,
+      "filter_top_mfail_g_thr": 111,
+      "filter_top_mfail_frac": 0.85,
+      "filter_false_rejection_top_mfail_any_subset": 2.176541406681825e-05,
+      "filter_false_rejection_top_mfail_any_subset_log2": -15.487603008114673,
+      "filter_combined_false_rejection_prob": 2.176541406828661e-05,
+      "filter_combined_false_rejection_log2": -15.487603008017345,
+      "expected_keygen_retries_overhead": 2.1765887811847397e-05
+    }
+  },
+  "kill_tests": [
+    {
+      "id": "KT1",
+      "hypothesis_attacked": "KT1 (Bivariate Microcanonical GF & 2D Saddlepoint Tightness vs. Exact GF(2) & Cauchy Contour): Cross-check exact rational bivariate GF against 55-digit mpmath 2D Cauchy root-of-unity contour integration and verify Schur-convex 2D Legendre-Fenchel saddlepoint upper bounds up to HQC-128/192/256 scale.",
+      "passed": true,
+      "metric": 5.862578232967424e-56,
+      "notes": "Exact Fraction bivariate GF vs. 55-digit mpmath 2D Cauchy contour matched to 5.86e-56 (mass residuals 1.02e-56, 2.04e-56); 2D saddlepoint bounded all exact rare tails with 1.94--4.08 bits prefactor slack on n=36; and across HQC-128/192/256, m_fail-block AP weak keys shifted the 2D saddlepoint tail by +141.00, +373.92, and +269.60 bits relative to dispersed keys (max q_res=4.35e-48)."
+    },
+    {
+      "id": "KT2",
+      "hypothesis_attacked": "KT2 (Two-Regime GF(2) Rare-Tail Sign Reversal vs. Average-Case Depletion & Bulk-Median Inversion): Exhaustively evaluate >= 14.7M exact GF(2) concatenated RM+RS vectors across 32 uniform random keys, coprime stride-7, block-stride AP6, and bulk regimes.",
+      "passed": true,
+      "metric": 22.86218302094818,
+      "notes": "Zero conservation deviation (max_dev=0) across all vectors. Confirmed CLM-WS03-RET-01: 27/32 (84.4%) random keys fell strictly below their i.i.d.-block binomial DFR (mean 0.005413 vs. 0.006980, ratio 0.7755); bulk AP6 (W=6, tau=4, p_blk=0.4564 > p_cross=0.3471) inverted to 0.7987x of i.i.d. binomial. Conversely, rare-tail block-stride AP6 (W=5, tau=5) flipped to DFR=0.123759: 22.86x above random mean, 4.31x above coprime stride-7, 4.36x above own i.i.d. binomial, and 65.29x 3-block joint excess (reaching 92.01x at W=6, tau=5)."
+    },
+    {
+      "id": "KT3",
+      "hypothesis_attacked": "KT3 (Non-Invertible Ideal Rank-Collapse KL Theorem vs. arXiv:2501.02626 thm:deptR): Verify closed-form chain-rule KL identity, Fourier-Hadamard coset law over K^perp, and two-sided d_gcd bounds across exact 2^n distributions.",
+      "passed": true,
+      "metric": 1.7584615289582148,
+      "notes": "Recovered arXiv:2501.02626 thm:deptR to 5.66e-55 bits when d_gcd=0, verified exact chain-rule KL identity D(tR||I) = D_inv + H(R|tR) to 1.44e-53 bits and exact K^perp Fourier coset law to 0.00e+00 at 0.0 single-bit marginal error. Non-invertible factors collapsed support to 2^(n - d_gcd) (16/128 on n=7, 1024/2048 on n=11, 2048/32768 on n=15), adding +1.7585 bits (n=7, w=1) converging to 3.000000 = d_gcd=3 bits at w=6."
+    },
+    {
+      "id": "KT4",
+      "hypothesis_attacked": "KT4 (Weak-Key Combinatorial Measure & QROM FO FFP Tightness Across HQC-128/192/256): Bound combinatorial density of AP/locked weak keys, separate average-key FFP-NK from conditioned FFP-NG/FFP-CPA loss, and verify sliding-window rejection filter cost.",
+      "passed": true,
+      "metric": 0.0005865613079297449,
+      "notes": "Average-key FHT-ML DFR meets NIST targets: HQC-128 (-133.79), HQC-192 (-197.32), HQC-256 (-260.82), preserving QROM FFP-NK sqrt(delta_ik) = 2^(-66.89), 2^(-98.66), 2^(-130.41) because locked weak-key measures sit at <= 2^(-526.2), 2^(-715.2), 2^(-1073.8). As an idealized full-period locked-block proxy (ignoring prime-ring padding n_pad > 0), sqrt(p_blk) drops to 2^(-5.43), 2^(-7.17), 2^(-5.67). A two-tier O(n*(w+n1)) KeyGen filter (contiguous G_max < 0.75*w AND per-shift top-m_fail arbitrary-subset G_top < 0.90*w/0.85*w, catching both contiguous and stride-2*n2 AP keys) incurs combined false-rejection rates 5.87e-04 (HQC-128), 3.35e-11 (HQC-192), and 2.18e-05 (HQC-256)."
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0.0",
+  "campaign": "2026-12-campaign1-qc-crypto-savant",
+  "track": "track1_quantph_bb_skipgate_leakage_kickback",
+  "stream_id": "ws_02_bb_skipgate_leakage_hook_architecture",
+  "timestamp_utc": "2026-12-08T21:21:00Z",
+  "final_verdict": "PASS",
+  "final_defect_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "note": "All 5 P1 + 5 P2 catches from Gemini R1, all 2 P1 + 4 P2 catches from Gemini R2, all 2 P1 + 5 P2 catches from Gemini R3, all 2 P1 + 7 P2 catches from Gemini R4, both P2 polish items from Gemini R5 PASS, and all genuine equation-derivation, metric-framing, and prior-art attribution P1/P2 catches from SubQ Savant 1.4 Q1 and Q2 were applied, synced (638 active macros, 0 drift), recompiled cleanly (0 errors, 0 warnings, 0.0 pt Overfull hboxes), and packaged into an 8-file arXiv tarball passing physics_audit_manuscript."
+  },
+  "manuscript_metrics": {
+    "pdf_pages": 32,
+    "numbered_body_pages": 31,
+    "pdf_bytes": 2004505,
+    "synced_macros": 638,
+    "bibtex_references": 65,
+    "arxiv_bundle_files": 8,
+    "arxiv_bundle_bytes": 1658317,
+    "expanded_abstract_chars": 1831,
+    "expanded_abstract_chars_limit": 1920,
+    "max_overfull_hbox_pt": 0.0
+  },
+  "family_a_gemini_referee_critic": {
+    "agent_type": "referee-critic",
+    "blinded_cold_review": true,
+    "rounds_completed": 5,
+    "rounds": [
+      {
+        "round": 1,
+        "conversation_id": "ea0665ef-6e63-4f0a-996a-2de08c699371",
+        "verdict": "FAIL",
+        "counts": {
+          "P0": 0,
+          "P1": 5,
+          "P2": 5
+        },
+        "key_catches": [
+          "P1-1: Fixed two compensating local algebraic slips in Proof of Proposition 1: reversed Kronecker-delta shift direction for (S_ell)_{a,(a+1) mod ell} = 1 so every intermediate equality in (J_N M J_N)_{(-a',-b'),(-a,-b)} = (M^T)_{(-a',-b'),(-a,-b)} holds, and corrected swapped Z-logical vs X-logical quotient statement for tilde{L}_X = L_Z Pi_{ZX} modulo rowspace_{F_2}(H_X).",
+          "P1-2: Disentangled the 250-shot phenomenological pre-round data-noise / noiseless-CNOT benchmark (LER 0.044 -> 0.004, 11.0x, decoded on slack-free R_{X,sc} H_X, disclosing Depth-7 Naive = 5/250 = 0.020) from the 35-cell full gate-and-idle noisy circuit-level in-flight LRU phase sweep (0.0846 -> 0.0192, 4.4x at peak net Delta LER).",
+          "P1-3: Scoped the s=3 pure-block d-2 hook ceiling accurately to d=10 BB codes ([[90,8,10]], [[108,8,10]]) while noting that [[144,12,12]] has zero weight-12 logical codewords containing an s=3 pure-block hook support (d_hook in {10, 11}, witness UB 11), and clarified joint L+R hook tiling at (1,1) on [[108,8,10]].",
+          "P1-4: Regenerated paper Figure 3(a) legend labels from 'Split-12 w/ Table 2 Order' (which collided with Manuscript Table 2) to 'Split-12 w/ Sim. Depth-7 Order'.",
+          "P1-5: Corrected GallierQuaintance2026 BibTeX publisher/year metadata from Springer Cham (2024) to the upstream University of Pennsylvania CIS open-access monograph title page (Philadelphia, PA, 2026).",
+          "P2-1..5: Scoped Section 5.2 p_skip vs alpha_idle crossover inequalities to match Table 3 across p_skip in {0.012, 0.020, 0.030}; standardized modulo-2 congruences on R_{sc} tilde{H} equiv R_{sc} H (mod 2) and K_full; added explicit k >= 1 hypothesis and 1-line H=0, L=I_k pooled-coset counterexample; split Code-Capacity BB row out of Table 4 for 5-oracle symmetry; and clarified Eq. (3.2) row-zeroing projector M_{bar{E}_skip}."
+        ]
+      },
+      {
+        "round": 2,
+        "conversation_id": "61ccb940-0e0b-4ddb-b863-e6687ea936af",
+        "verdict": "FAIL",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 4
+        },
+        "key_catches": [
+          "P1-1: Fixed group-order miscalculation in Section 4.2 prose for [[108,8,10]] over Z_9 x Z_6: ord(x^2 y^3) = lcm(9, 2) = 18 (not 6), explaining that its cube g_B^3 = x^{-3} y^3 shares the order-3 x^{-3} shift with g_A = x^{-3} y^2 at (1,1), whereas avoiding ord(g_A)=3 via i_{A_3} in {0,2} prevents any drop.",
+          "P1-2: Regenerated paper Figure 4(a) to deduplicate early-stopped Sector-0 ladder points by actual cut count M_a in [1, 10, 25, 50, 100, 200, 400, 757], removing the undocumented duplicate M=1100 plateau and aligning the 5 -> 6 integer step jump at M_a = 757 with Table 7 and Figure 4 caption.",
+          "P2-1..4: Made dual Z-stabilizer support syzygy explicit in Theorem 1(3); corrected arXiv:2308.07915 unitary equation citation from Eq. (7) to Table 5 and Eq. (9); clarified disjoint-ancilla readout commutativity in Proof of Theorem 2(2); and refined '>33x' to '>= 33.0x across every code and memory basis (>60x pooled X+Z)' in Section 3.3."
+        ]
+      },
+      {
+        "round": 3,
+        "conversation_id": "d25873b5-95da-458d-b327-04c8718caaa5",
+        "verdict": "FAIL",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 5
+        },
+        "key_catches": [
+          "P1-1: Explicitly stated the cycle-static (pre-round / pre-window) data-only skip-set hypothesis in Section 1.1, Eq. (2.9), Section 3.3, Section 3.4, and Section 5.2, distinguishing cycle-static puncturing from single-round mid-step transition partial puncturing (R_{sc} tilde{H}_{partial} not equiv R_{sc} H mod 2) and ancilla skip-gate leakage.",
+          "P1-2: Added upstream-verified prior-art citations and attribution boundaries for Lin & Pryadko PRA 109, 022407 (2024, 2BGA codes), Bhave et al. arXiv:2602.07578 (2026, BiBiEQ commuting stabilizer erasure-check compilation), Li et al. arXiv:2509.26494 (2025, intact BB depth-6 parity obstruction T_intact* = 7 vs our single-skip kickback bound T* = 9), and Zhang et al. arXiv:2603.21499 (2026, ASC SMT compilation), maintaining 65/65 verified BibTeX entries.",
+          "P2-1..5: Clarified 33.0x (Depth-7+SC) vs 20.8x (Split-12+SC) and 4.4x peak-Delta-LER vs 5.0x cell ratio in Section 1.2; documented Split-12 single-round half-round ordering and post-LRU noiseless code-capacity scoring in Section 3.4; wrote explicit block delimiters on the Z-mirror tap tuple; added 'Sector-0' to larger-code OSD-2 warmup prose; and raised Figure 2(b) cell pill opacity/zorder above the dashed contour stroke."
+        ]
+      },
+      {
+        "round": 4,
+        "conversation_id": "c0ade95a-322c-4656-9e8e-ea60a53fb583",
+        "verdict": "FAIL",
+        "counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 7
+        },
+        "key_catches": [
+          "P1-1: Replaced tied-maximum macro endpoint NoiselessSeventyTwoLSkipRawZProb (0.5625 to 0.5625) with true minimum NoiselessNinetyRSkipRawZProb (0.4141 to 0.5625) in Section 3.1 item 3.",
+          "P1-2: Replaced non-extremal macro pair (69/256 to 58/256) in Figure 1(b) caption with true min-to-max range NoiselessOneOhEightLSkipXFlips/256 to NoiselessSeventyTwoLSkipXFlips/256 (56/256 to 69/256).",
+          "P2-1..7: Switched Lemma 1's 12 difference monomials from set braces {...} to indexed tuple notation to prevent order-2 ratio deduplication; clarified modulo-2 vanishing in Theorem 1(2) and (m_{P,sc}-k/2)+k/2 super-check vs meta-check decomposition in Theorem 1(3); defined K(D_L, D_R) in Corollary 1; qualified 25,920 as two-solo-endpoint depth-7 templates; noted M_a = 757 early-stopping threshold in Section 4.4; glossed closing specialist terms in Plain-Language Summary; and rendered math subscripts and STIX blackboard-bold Q in Figures 3 and 4."
+        ]
+      },
+      {
+        "round": 5,
+        "conversation_id": "1f02d34e-126f-4675-b82f-b3282e8f6df7",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 2
+        },
+        "key_catches": [
+          "P2-1: Added basis subscript m_{P,sc} - k/2 (P in {X, Z}) in Theorem 1(3) and 1-clause kernel-dimension justification in its proof.",
+          "P2-2: Wrote explicit backward Heisenberg pull-back identities (U_9^dagger X_X U_9)_Z equiv 0 and (U_9^dagger Z_Z U_9)_X equiv K_full^T (mod 2) for the Depth-9 pipelined witness in Proof of Corollary 1(1)."
+        ]
+      }
+    ]
+  },
+  "family_b_subq_savant": {
+    "model": "subq-savant-1.4",
+    "bundle_id": "88381c5ad3d08047",
+    "bundle_file_count": 16,
+    "bundle_contents": {
+      "manuscript_files": [
+        "papers/track1_quantph_bb_skipgate_leakage_kickback/main.tex",
+        "papers/track1_quantph_bb_skipgate_leakage_kickback/generated_numbers.tex",
+        "papers/track1_quantph_bb_skipgate_leakage_kickback/refs.bib"
+      ],
+      "code_and_data_files": [
+        "streams/ws_02_bb_skipgate_leakage_hook_architecture/01_derive.py",
+        "streams/ws_02_bb_skipgate_leakage_hook_architecture/02_solve.py",
+        "streams/ws_02_bb_skipgate_leakage_hook_architecture/03_kill_tests.py",
+        "streams/ws_02_bb_skipgate_leakage_hook_architecture/results.json"
+      ],
+      "full_text_prior_art_tex_papers": [
+        "2308.07915 (Bravyi et al., Nature 2024)",
+        "2308.08648 (Xu et al., Nat. Phys. 2024)",
+        "2406.18655 (Hillmann et al., Nat. Commun. 2025)",
+        "2408.00842 (Chang et al., PRX Quantum 2025)",
+        "2502.17052 (Postema & Kokkelmans 2025)",
+        "2607.13666 (Abiad & Castriota 2026)",
+        "2607.29443 (Pavlovich, Rojkov, Wang & Puri 2026)",
+        "2609.10666 (Westerheim, Sahay & Puri 2026)",
+        "2610.30305 (Fregona, Lobl, Brown, Kastoryano & Paesani 2026)"
+      ]
+    },
+    "prompt_tokens_q1": 480912,
+    "prompt_tokens_q2": 481078,
+    "batch_cache_hit_pct": 0.0,
+    "runs": [
+      {
+        "label": "Q1_equation_code_json_parity",
+        "bundle_id": "88381c5ad3d08047",
+        "status": "completed_stop",
+        "prompt_tokens": 480912,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 80412,
+        "reasoning_tokens": 77052,
+        "visible_tokens": 3360,
+        "cost_usd": 0.088297,
+        "latency_s": 1414.526,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 7
+        },
+        "verified_true_counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 5
+        },
+        "verified_false_positives": [
+          "Q1 P1-1 misread scipy.optimize.LinearConstraint(a_mat, lhs, rhs) in 02_solve.py::milp_min_fault_distance (lines 314--334), treating lower bound lhs[idx_log] = 1.0 and upper bound rhs[idx_log] = float(k_log) as sum_j z_j >= k_log, whereas LinearConstraint(A, lb, ub) enforces 1 <= sum_j z_j <= k_log (matching all four other oracles).",
+          "Q1 P2-1 misread np.linalg.inv(lx_raw @ lz_raw.T) in 02_solve.py::compute_symplectic_logicals as float matrix inversion, whereas lx_raw and lz_raw are galois.GF(2) FieldArray objects (lines 178, 191) that dispatch np.linalg.inv via __array_function__ to exact GF(2) Gaussian elimination."
+        ]
+      },
+      {
+        "label": "Q2_full_text_prior_art_attribution",
+        "bundle_id": "88381c5ad3d08047",
+        "status": "completed_stop",
+        "prompt_tokens": 481078,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 29984,
+        "reasoning_tokens": 27034,
+        "visible_tokens": 2950,
+        "cost_usd": 0.0631,
+        "latency_s": 702.849,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 7
+        },
+        "verified_true_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 6
+        },
+        "verified_unverifiable_from_raw_tex_note": [
+          "Savant Q2 P2-7 confirmed exact author/title/arXiv match across all 9 bundled prior-art .tex files while noting published journal/DOI strings (Nature 627, 778; Nat. Commun. 16, 8214; PRX Quantum 6, 040355) are not inside the arXiv .tex headers; all three were independently verified against upstream publisher DOI records."
+        ],
+        "verified_false_positives": [],
+        "prior_art_overlap_verdict": "Zero prior-art overlap on Proposition 1(2) hook conjugation, Lemma 1 cross-block product implication, Theorem 1 Z-lift universal cardinality-2 and 100% single-skip odd-overlap anticommutation, Theorem 2 closed-form depth-7 Clifford ancilla-kickback blocks, Corollary 1 T* = 9 bound and computer-free u+v=4 936-schedule no-go, or Theorem 3 single-coset rational Farkas duals and cycle-avoiding block hook distances across all 9 full-text reference papers; all genuine P1/P2 scope and attribution refinements applied."
+      }
+    ],
+    "total_cost_usd_completed_q1_q2": 0.151397,
+    "total_cost_usd_all_runs": 0.151397,
+    "all_runs_note": "Single sequential CLI invocation (bundle 88381c5ad3d08047, effort=low, max_tokens=131072) completed both Q1 and Q2 on the first run with zero timeouts and zero truncations."
+  },
+  "dual_family_complementarity": {
+    "shared_genuine_catches": [],
+    "unique_gemini_catches": [
+      "Compensating Kronecker-delta shift transpose and swapped X-vs-Z logical quotient wording in Proof of Proposition 1 (R1 P1-1).",
+      "Separation of 250-shot phenomenological slack-free benchmark (11.0x) from 35-cell gate-and-idle noisy circuit-level in-flight LRU sweep (4.4x at peak Delta LER) (R1 P1-2).",
+      "Exact subgroup-order correction ord(x^2 y^3) = lcm(9, 2) = 18 (not 6) with g_B^3 = x^{-3} y^3 alignment on [[108,8,10]] (R2 P1-1) and [[144,12,12]] weight-12 codeword s=3 support non-containment qualification (R1 P1-3).",
+      "Visual figure consistency fixes: Figure 3(a) legend collision ('Table 2 Order' -> 'Sim. Depth-7 Order', R1 P1-4), Figure 4(a) deduplication of early-stopped M_a = 757 ladder points removing the M=1100 plateau (R2 P1-2), and Figure 1(b) / Section 3.1 min-to-max macro-endpoint fixes (R4 P1-1, P1-2).",
+      "Cycle-static data-only skip-set scope boundary vs mid-round step-transition partial puncturing and ancilla leakage, plus upstream bibliographic verification of Gallier & Quaintance UPenn monograph (2026) and addition of Lin & Pryadko (2024), Li et al. (2025), Bhave et al. (2026), and Zhang et al. (2026) (R1 P1-5, R3 P1-1, R3 P1-2)."
+    ],
+    "unique_savant_catches": [
+      "Metric-scope distinction between our single-slice non-interleaved hook distance d_hook on H[E_hook(pi) | I_{2N}] (supplemented by 2-round space-time certification on [[72,12,6]]) and Bravyi et al.'s full multi-round spacetime circuit fault distance d_circ <= 6, 8, 8, 10 (Q2 P1-1 and Q1 P2-4).",
+      "Double-subtraction slip in Section 3.2's single-s=3-hook completion parenthetical ('1 + (7-3) >= 5'): because min wt(h_i xor delta) = 7 already measures residual data weight wt(e'), total fault weight is 1 + wt(e') >= 1 + 7 = 8 > 6 = d_{X,hook}, proving |supp(h_i) cap supp(delta)| <= 1 on every weight-6 logical word (Q1 Remark 2.1 / Section 3.2 catch).",
+      "Exact closed-form RREF pivot explanation of the ~25% L-skip (246/1024) vs ~50% R-skip (496/1024) noiseless Depth-7 super-check flip asymmetry via A_2 = y vs A_3 = y^2 row-index ordering at q_0 = 0 in L (non-pivot, 1/2 * 1/2 = 25%) vs A_2^T = y^{-1} at q_1 = N in R (shared pivot, 1 * 1/2 = 50%) (Q1 P2-3).",
+      "Full-text prior-art precision against bundled .tex sources: noting Pavlovich et al.'s mid-circuit EC schedules 1/2/4 alongside three-state readout EC 8 (2607.29443.tex, Q2 P2-4), Fregona et al.'s exact 'Tanner-graph reflection symmetry' terminology (2610.30305.tex, Q2 P2-6), Generalized-Bicycle Sidon girth and connectedness pointers (2502.17052.tex & 2308.07915.tex, Q2 P2-2 & P2-3), Supplemental section locator for Bravyi et al. Table 5 / Eq. (9) (Q2 P2-1), and matched 4096 denominators in the abstract (Q2 P2-5)."
+    ]
+  }
+}

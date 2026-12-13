@@ -1,0 +1,39 @@
+{
+  "study_slug": "bposd-false-snap-nullspace-gate",
+  "domain": "qec-fault-tolerance",
+  "pdf_filename": "bposd-false-snap-nullspace-gate.pdf",
+  "metadata": {
+    "title": "Girth-4 vs. Girth-6 BP False-Convergence Thresholds, Self-Stress Nullspace Gating, and Per-Cluster Space-Time DEM Condensation in Bivariate-Bicycle qLDPC Decoders",
+    "upload_type": "publication",
+    "publication_type": "technicalnote",
+    "version": "1.1.0",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "description": "<p><strong>Plain-Language Summary.</strong> Fast iterative message-passing decoders for quantum low-density parity-check (qLDPC) memories normally invoke linear-algebra post-processing only when parity checks fail to vanish. Testing when smooth zero-residual convergence silently flips logical bits overturns two assumptions. First, tiny 4-cycles on the 7-qubit Steane code cause parallel product-sum message passing to snap onto a weight-4 wrong-coset decoy below a golden-ratio error tipping point of 10.69 percent, whereas proving an exact 2D Fourier trace law (24n + 4 C_4) shows high-rate Bivariate-Bicycle codes have zero 4-cycles and exhibit zero false alarms across 23,049 exhaustive weight-1 and weight-2 errors plus 7,000 sub-half-distance errors, confining false snaps strictly to multi-qubit clusters at or above half distance or unverified parallel speculative lanes. Second, while a monolithic 40-column repair cap fails solvability on up to 94.0 percent of multi-round Stim circuit shots, check-disjoint island decomposition gated strictly on positive local nullspace dimension reduces unsolvable shots identically to 0.0 percent across all circuit regimes, cuts cubic elimination work more than 100,000-fold below always-on global OSD-0, matches exact Z3 and HiGHS minimum-weight optimization on 329 of 330 certified instances (zero solver disagreements), and stays below giant-cluster percolation up to 7.61 to 8.49 percent physical error.</p><p><strong>Technical Summary &amp; Reproducibility.</strong> Proves the golden-ratio Steane single-fault product_sum threshold p_crit = (1 - phi^(-1/2))/2 = 0.10692431 (3.46e-13 match to ldpc) and minimum_sum(alpha) stability windows, the exact 2D Fourier / difference-multiset trace identity tr((H_X H_X^T)^2) = 24n + 4 C_4 (50-digit mpmath 1.09e-47), the 2^nu(C) self-stress nullspace coset bijection, and row-closed check-disjoint block factorization vs. monolithic cap obstructions (Z3 QF_FD == HiGHS MILP 0 discrepancies across 8 CSS distances and 330 syndromes; 1,500 multi-round Stim DEM shots; KT1..KT4 4/4 passed). Attached files include the 21-page standalone PDF technical report and MIT-licensed executable verification capsule (.zip). <em>AI-Assisted Workflow Disclosure:</em> SubQ Savant 1.4 (subq-savant-1.4) and Google Gemini / Claude models (via Google Antigravity) assisted with full-text literature synthesis, code scaffolding, drafting, and dual-family auditing; all theorems, numbers, and citations are independently verified via deterministic SymPy/Z3/HiGHS/Stim/ldpc code and upstream arXiv/DOI records.</p>",
+    "creators": [
+      {
+        "name": "Conway, Clayton",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0002-1026-3106"
+      }
+    ],
+    "keywords": [
+      "quantum error correction",
+      "quantum LDPC codes",
+      "bivariate-bicycle codes",
+      "belief propagation",
+      "BP-OSD",
+      "localized statistics decoding",
+      "trapping sets",
+      "detector error model",
+      "reproducible research"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/claytonconway/quantum-computing-exploration-reproducibility/tree/main/domains/qec-fault-tolerance/bposd-false-snap-nullspace-gate",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      }
+    ]
+  }
+}

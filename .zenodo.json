@@ -1,0 +1,43 @@
+{
+  "title": "Quantum Computing & Cryptography Exploration: Falsification-First Open Reproducibility Archive, Verification Suite, Claim Ledger, and Technical Reports Across QEC/qLDPC, PQC/Quantum Cryptanalysis, and Quantum Cryptographic Protocols",
+  "version": "1.1.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "description": "Domain-organized, self-verifying open computational research archive containing executable symbolic and numerical verification scripts (Python, SymPy, Z3, SciPy HiGHS, 50--68-digit mpmath, fractions.Fraction, Stim, PyMatching, ldpc BP-OSD/LSD, galois GF(2), CVXPY CLARABEL/SCS), a permanent Claim Ledger (18 claims across 6 tracks including 6 permanently preserved RETRACTED negative results), and six dual-family audited standalone technical reports with Plain-Language Summaries spanning three scientific realms: (1) Quantum Error Correction & Fault Tolerance: (1a) exact 100% single-skip odd-overlap anticommutation, 936/936 depth-7 ancilla-kickback no-go vs. Split-12 + GF(2) super-check exact cancellation, single-coset rational Farkas dual certification, and cycle-avoiding block hook-distance restoration on bivariate-bicycle qLDPC codes; (1b) girth-4 golden-ratio Steane false snaps vs. 24n + 4 C_4 bivariate-bicycle girth-6 immunity below half distance, check-disjoint self-stress nullspace gating across multi-round Stim circuit DEMs (329/330 Z3 == HiGHS optimality), and Tanner percolation walls; (2) Post-Quantum Cryptography & Quantum Cryptanalysis: (2a) Two-Tier Physical Footprint Inversion, Kleinrock BDP magic-state factory carve-out, RSA-1024..32768 phase diagram between single-shot Shor and Streaming Regev (243/243 Z3 == HiGHS parity), incomplete-beta corrupted-shot step ceilings, and MAXDEPTH parallel Grover walls; (2b) HQC bivariate microcanonical generating function & Schur-convex 2D saddlepoint dominance, 14.7M-vector GF(2) random-key suppression vs. block-stride weak-key QROM erosion, and ideal-codimension KL divergence; (3) Quantum Cryptographic Protocols: (3a) depolarized operator-NPA SOS tightness, n = 2 entanglement dichotomy, unconditional 3.01 dB unheralded photonic loss cliff vs. heralded SNSPD reach, and closed-form PG(r-1, F_2) Mobius shortened-Hamming certified deletion; and (3b) O(sqrt(xi)) sub-cutoff Trojan overshoot and zero-extended dual PSD failure repaired via dimension-invariant Exposing-Cone Boundary Shunting across pmBB84, leaky mismatched BB84, and QPSK DM-CV-QKD, paired with closed-form L = l_c + 1 correlated-source MEAT crossovers. Produced through a human-directed, AI-assisted falsification-first verification workflow.",
+  "creators": [
+    {
+      "name": "Conway, Clayton",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0002-1026-3106"
+    }
+  ],
+  "keywords": [
+    "open science",
+    "reproducible research",
+    "falsification",
+    "negative results",
+    "quantum error correction",
+    "quantum LDPC codes",
+    "bivariate-bicycle codes",
+    "qubit leakage",
+    "belief propagation",
+    "post-quantum cryptography",
+    "HQC",
+    "Shor algorithm",
+    "Regev factoring algorithm",
+    "magic-state cultivation",
+    "unclonable encryption",
+    "certified deletion",
+    "quantum key distribution",
+    "Navascues-Pironio-Acin hierarchy",
+    "semidefinite programming"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/claytonconway/quantum-computing-exploration-reproducibility",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

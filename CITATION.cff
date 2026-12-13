@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this verification suite, Claim Ledger, domain capsules, or technical reports in your work, please cite it as below."
+title: "Quantum Computing & Cryptography Exploration: Falsification-First Open Reproducibility Archive, Verification Suite, Claim Ledger, and Technical Reports"
+type: software
+version: 1.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/claytonconway/quantum-computing-exploration-reproducibility"
+authors:
+  - family-names: "Conway"
+    given-names: "Clayton"
+    email: "clayton@verorv.com"
+    orcid: "https://orcid.org/0009-0002-1026-3106"
+    affiliation: "Independent Researcher"
+keywords:
+  - "open science"
+  - "reproducible research"
+  - "quantum error correction"
+  - "quantum LDPC codes"
+  - "bivariate-bicycle codes"
+  - "qubit leakage"
+  - "BP-OSD"
+  - "post-quantum cryptography"
+  - "HQC"
+  - "quantum cryptanalysis"
+  - "Shor algorithm"
+  - "Regev factoring algorithm"
+  - "unclonable encryption"
+  - "certified deletion"
+  - "quantum key distribution"
+  - "semidefinite programming"

@@ -1,0 +1,147 @@
+{
+  "stream_id": "ws_03_hqc_bivariate_saddlepoint_and_weak_keys",
+  "elapsed_seconds": 1.4,
+  "theorem_1": {
+    "sympy_cyclic_conservation_residual": 0,
+    "sympy_gf_factorization_residual": 0,
+    "sympy_subset_enum_vs_bivariate_gf_residual": 0,
+    "multiplicity_weighted_sum_residual": 0,
+    "sympy_schur_convexity_second_deriv_residual": 0,
+    "schur_second_deriv_formula": "-q*theta**2*(q - 1)*exp(r*theta)/(q*exp(r*theta) - q + 1)**2",
+    "sample_g_second_deriv_positive": 0.03989738117622421
+  },
+  "theorem_2": {
+    "max_parity_loss_identity_residual": 0,
+    "sympy_b_tail_6_3_factor_residual": 0,
+    "sympy_b_tail_6_3_factored": "-p*(p - 1)*(10*p**4 - 26*p**3 + 19*p**2 - p - 1)",
+    "binomial_median_crossovers": {
+      "scaled_n6_m3": {
+        "n1": 6,
+        "m_fail": 3,
+        "p_cross_55d": "0.347128934124172793182409748618",
+        "p_cross": 0.3471289341241728,
+        "residual": 0.0
+      },
+      "HQC-128": {
+        "n1": 46,
+        "m_fail": 16,
+        "p_cross_55d": "0.303047685606962021559475340085",
+        "p_cross": 0.30304768560696205,
+        "residual": 3.568525880936693e-56
+      },
+      "HQC-192": {
+        "n1": 56,
+        "m_fail": 17,
+        "p_cross_55d": "0.257428310753329370073694053877",
+        "p_cross": 0.2574283107533294,
+        "residual": 2.039157646249539e-56
+      },
+      "HQC-256": {
+        "n1": 90,
+        "m_fail": 30,
+        "p_cross_55d": "0.303362441925306114474935867864",
+        "p_cross": 0.3033624419253061,
+        "residual": 4.588104704061463e-56
+      }
+    },
+    "ap_shift_invariance_residual": 0,
+    "full_period_block_lock_mismatches_of_220": 0
+  },
+  "theorem_3": {
+    "cases": [
+      {
+        "name": "n7_inv_wt3_w1",
+        "n": 7,
+        "wt_t": 3,
+        "omega": 1,
+        "d_gcd": 0,
+        "image_support_size": 128,
+        "expected_support_size": 128,
+        "kl_direct_bits": 1.2419489868055524,
+        "kl_inv_formula_bits": 1.2419489868055524,
+        "kernel_fiber_entropy_H_R_given_tR_bits": 3.2626522339992623e-55,
+        "lower_bound_bits": -0.0791041419805175,
+        "upper_bound_bits": 1.2419489868055524,
+        "chain_rule_abs_residual": 5.505725644873755e-55
+      },
+      {
+        "name": "n7_noninv_wt3_w1",
+        "n": 7,
+        "wt_t": 3,
+        "omega": 1,
+        "d_gcd": 3,
+        "image_support_size": 16,
+        "expected_support_size": 16,
+        "kl_direct_bits": 3.0004105157637673,
+        "kl_inv_formula_bits": 1.2419489868055524,
+        "kernel_fiber_entropy_H_R_given_tR_bits": 1.7584615289582148,
+        "lower_bound_bits": 2.9208958580194824,
+        "upper_bound_bits": 4.241948986805553,
+        "chain_rule_abs_residual": 4.078315292499078e-56
+      },
+      {
+        "name": "n7_noninv_wt3_w3",
+        "n": 7,
+        "wt_t": 3,
+        "omega": 3,
+        "d_gcd": 3,
+        "image_support_size": 16,
+        "expected_support_size": 16,
+        "kl_direct_bits": 3.000000273165843,
+        "kl_inv_formula_bits": 0.07908487991137438,
+        "kernel_fiber_entropy_H_R_given_tR_bits": 2.9209153932544685,
+        "lower_bound_bits": 2.9999807379308567,
+        "upper_bound_bits": 3.0790848799113744,
+        "chain_rule_abs_residual": 1.2234945877497233e-55
+      },
+      {
+        "name": "n7_noninv_wt3_w6",
+        "n": 7,
+        "wt_t": 3,
+        "omega": 6,
+        "d_gcd": 3,
+        "image_support_size": 16,
+        "expected_support_size": 16,
+        "kl_direct_bits": 3.0000000000000178,
+        "kl_inv_formula_bits": 0.0012328217344114334,
+        "kernel_fiber_entropy_H_R_given_tR_bits": 2.9987671782656067,
+        "lower_bound_bits": 2.999999999926521,
+        "upper_bound_bits": 3.0012328217344115,
+        "chain_rule_abs_residual": 2.4469891754994467e-55
+      },
+      {
+        "name": "n11_noninv_wt4_w2",
+        "n": 11,
+        "wt_t": 4,
+        "omega": 2,
+        "d_gcd": 1,
+        "image_support_size": 1024,
+        "expected_support_size": 1024,
+        "kl_direct_bits": 1.1182103722608923,
+        "kl_inv_formula_bits": 0.5011048917312645,
+        "kernel_fiber_entropy_H_R_given_tR_bits": 0.6171054805296278,
+        "lower_bound_bits": 0.9998789239058791,
+        "upper_bound_bits": 1.5011048917312644,
+        "chain_rule_abs_residual": 1.0807535525122556e-54
+      },
+      {
+        "name": "n11_noninv_wt4_w5",
+        "n": 11,
+        "wt_t": 4,
+        "omega": 5,
+        "d_gcd": 1,
+        "image_support_size": 1024,
+        "expected_support_size": 1024,
+        "kl_direct_bits": 1.0000376169330407,
+        "kl_inv_formula_bits": 0.0077501120090808845,
+        "kernel_fiber_entropy_H_R_given_tR_bits": 0.9922875049239599,
+        "lower_bound_bits": 0.9999999999927833,
+        "upper_bound_bits": 1.0077501120090808,
+        "chain_rule_abs_residual": 4.343405786511518e-54
+      }
+    ],
+    "max_marginal_residual_exact_zero": 0.0,
+    "max_chain_rule_residual_55d": 4.343405786511518e-54,
+    "max_fourier_coset_residual_55d": 0.0
+  }
+}

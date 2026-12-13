@@ -1,0 +1,137 @@
+{
+  "stream_id": "ws_05_qkd_exposing_cone_shunted_dual_and_meat",
+  "elapsed_seconds": 0.7741,
+  "theorem_1": {
+    "theorem": "Theorem 1: Sub-Cutoff O(sqrt(xi)) Collapse, Euler 1-Homogeneity & Zero-Extended Dual PSD Failure",
+    "rho_A_char_poly_residual_sympy": 0,
+    "rho_A_min_eig_pz_half_formula": "xi/4",
+    "rho_A_min_eig_small_xi_slope": "p_z*(1 - p_z)",
+    "euler_1homogeneity_sympy_2x2_residual": 0,
+    "euler_1homogeneity_pmBB84_mp50_residual": 1.0195788231247695e-56,
+    "pmBB84_analytic_f0_mp50_err": 0.0,
+    "coherent_VN_perturbation_choice": "(-1)*Delta_ZZ + (-1)*Delta_XX",
+    "coherent_VN_alpha_safe": 0.0010825317547305483,
+    "coherent_VN_exact_sqrt_xi_coeff_bits": 0.01839406570038504,
+    "puiseux_O_sqrt_xi_checks": [
+      {
+        "xi": 1e-08,
+        "min_eig_rho_atk_mp50": 1.25e-10,
+        "f_drop_bits": 1.8489343762828984e-06,
+        "c_half_sqrt_xi_bits": 1.8394065700385038e-06,
+        "rel_deviation_O_sqrt_xi": 0.005179826145883064
+      },
+      {
+        "xi": 1e-06,
+        "min_eig_rho_atk_mp50": 1.25e-08,
+        "f_drop_bits": 1.9346792968013102e-05,
+        "c_half_sqrt_xi_bits": 1.8394065700385037e-05,
+        "rel_deviation_O_sqrt_xi": 0.051795360696581645
+      },
+      {
+        "xi": 0.0001,
+        "min_eig_rho_atk_mp50": 1.25e-06,
+        "f_drop_bits": 0.00027914656896515795,
+        "c_half_sqrt_xi_bits": 0.0001839406570038504,
+        "rel_deviation_O_sqrt_xi": 0.5175903658934667
+      }
+    ],
+    "zero_ext_rank_def_G_null_eig_formula": "log2(eta) + 1",
+    "zero_ext_rank_def_G_null_eig_at_eta_1e12": -38.86313713864835
+  },
+  "theorem_2": {
+    "theorem": "Proposition 2: Schur-Complement Exposing-Cone Shunting, Embedding Invariance & Winick Scaling",
+    "winick_two_zeta_asymptotic_ratio_to_4_eps_d_log2_inv_eps": 1,
+    "schur_complement_psd_margin_residual_sympy": 0,
+    "shunted_embedding_relent_residual_sympy": 0,
+    "shunted_extra_mode_gradient_residual_sympy": 0,
+    "winick_two_zeta_mp50_scaling": [
+      {
+        "d_ambient": 8,
+        "shunted_extra_block_gradient_mp50": 0.0,
+        "two_zeta_eps1e6_bits": 0.000563477982123464,
+        "two_zeta_eps1e8_bits": 7.495059554371563e-06
+      },
+      {
+        "d_ambient": 16,
+        "shunted_extra_block_gradient_mp50": 0.0,
+        "two_zeta_eps1e6_bits": 0.0012014806784229394,
+        "two_zeta_eps1e8_bits": 1.6001120498094228e-05
+      },
+      {
+        "d_ambient": 32,
+        "shunted_extra_block_gradient_mp50": 0.0,
+        "two_zeta_eps1e6_bits": 0.002477194160108225,
+        "two_zeta_eps1e8_bits": 3.301032327640291e-05
+      },
+      {
+        "d_ambient": 64,
+        "shunted_extra_block_gradient_mp50": 0.0,
+        "two_zeta_eps1e6_bits": 0.005028480738747713,
+        "two_zeta_eps1e8_bits": 6.702732498570944e-05
+      },
+      {
+        "d_ambient": 128,
+        "shunted_extra_block_gradient_mp50": 0.0,
+        "two_zeta_eps1e6_bits": 0.01013098501233642,
+        "two_zeta_eps1e8_bits": 0.0001350606395674198
+      }
+    ]
+  },
+  "theorem_3": {
+    "theorem": "Theorem 3: Closed-Form L-Stream Correlated-Source MEAT Crossover",
+    "stationarity_residual_sympy": 0,
+    "P_star_formula_residual_sympy": 0,
+    "L_star_root_residual_sympy": 0,
+    "N_min_root_residual_sympy": 0,
+    "v_eat_floor_bits_mp50": 4.584138563815407,
+    "c2_renyi_qubit_mp50": 7.283010538149118,
+    "c2_bare_log9_bits_mp50": 3.4825185607408,
+    "r_inf_xi1e4_bench_bits_mp50": 0.20427084955849234,
+    "A_PA_eps1e12_bits_mp50": 39.86313713864835,
+    "Lambda_EV_eps1e12_bits_mp50": 40.86313713864835,
+    "L_star_real_at_N1e6_mp50": 35.421783941943715,
+    "l_c_star_int_at_N1e6": 35,
+    "N_min_by_lc_mp50": [
+      {
+        "l_c": 0,
+        "L_blocks": 1,
+        "N_min_exact_mp50": 28615.978371462254
+      },
+      {
+        "l_c": 2,
+        "L_blocks": 3,
+        "N_min_exact_mp50": 85056.87868245378
+      },
+      {
+        "l_c": 5,
+        "L_blocks": 6,
+        "N_min_exact_mp50": 169717.10326481797
+      },
+      {
+        "l_c": 10,
+        "L_blocks": 11,
+        "N_min_exact_mp50": 310817.20118093386
+      },
+      {
+        "l_c": 20,
+        "L_blocks": 21,
+        "N_min_exact_mp50": 593017.2483584108
+      },
+      {
+        "l_c": 35,
+        "L_blocks": 36,
+        "N_min_exact_mp50": 1016317.2570650365
+      },
+      {
+        "l_c": 50,
+        "L_blocks": 51,
+        "N_min_exact_mp50": 1439617.24969318
+      },
+      {
+        "l_c": 100,
+        "L_blocks": 101,
+        "N_min_exact_mp50": 2850617.200963342
+      }
+    ]
+  }
+}

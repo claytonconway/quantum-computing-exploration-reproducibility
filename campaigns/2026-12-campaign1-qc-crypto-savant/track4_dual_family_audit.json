@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0.0",
+  "campaign": "2026-12-campaign1-qc-crypto-savant",
+  "track": "track4_quantph_bposd_false_snap_nullspace_gate",
+  "stream_id": "ws_01_bposd_false_snap_and_cluster_nullspace_gate",
+  "timestamp_utc": "2026-12-12T23:18:00Z",
+  "final_verdict": "PASS",
+  "final_defect_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "note": "All 2 P0 + 4 P1 + 10 P2 catches from Gemini R1, 1 P0 + 2 P1 + 5 P2 from Gemini R2, 4 actionable P2 polish items from Gemini R3 PASS, all genuine P1 + P2 manuscript/prior-art catches from SubQ Savant 1.4 Q1 and Q2, all 1 P0 + 2 P1 + 4 P2 catches from Gemini R4, 1 P1 + 4 manuscript P2 catches from Gemini R5, 1 P0 + 1 P1 + 2 manuscript P2 catches from Gemini R6, 1 P1 + 5 P2 catches from Gemini R7, were applied, compiled cleanly (0 errors, 0 warnings, 0.0 pt Overfull hboxes), and confirmed by Gemini R8 PASS (0 P0, 0 P1, 0 open manuscript P2; 1 optional frozen-JSON metadata string P2 noted in 01_derive.py:736) plus physics_audit_manuscript PASS on both paper_dir and the 8-file arXiv tarball."
+  },
+  "manuscript_metrics": {
+    "pdf_pages": 21,
+    "numbered_body_pages": 20,
+    "pdf_bytes": 2169894,
+    "synced_macros": 563,
+    "bibtex_references": 64,
+    "arxiv_bundle_files": 8,
+    "arxiv_bundle_bytes": 1998765,
+    "expanded_abstract_chars": 1842,
+    "full_macro_expanded_abstract_chars": 1842,
+    "expanded_abstract_chars_limit": 1920,
+    "max_overfull_hbox_pt": 0.0
+  },
+  "family_a_gemini_referee_critic": {
+    "agent_type": "referee-critic",
+    "blinded_cold_review": true,
+    "rounds_completed": 8,
+    "rounds": [
+      {
+        "round": 1,
+        "conversation_id": "bf082848-1165-475d-99c1-86161276228a",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 2,
+          "P1": 4,
+          "P2": 10
+        },
+        "key_catches": [
+          "P0-1: Tightened Theorem 1(1) weight-4 decoy proof ({2,4,5} exact 2-qubit check overlaps + rowspace weight-4 exhaustion showing {2,4,5} outside im_F2(H^T)).",
+          "P0-2: Fixed Theorem 1(3c) unbridged check-to-variable message to -alpha(1+2 alpha)Lambda_0 < -alpha Lambda_0.",
+          "P1-1..4: Attributed k_max=40 failures to unconverged BP discrepancy + scattered faults, scoped Theorem 1(3) to w in {1,2} vs empirical 0/7,000 w<d/2, documented per-suite (tau_deadband, kappa_int, eps_rel) and Steane max_iter=20, and removed internal Wave 1 jargon.",
+          "P2-1..10: Added sequential fig1..fig4 layout, clarified p_i,q_i exponents, min(nu,28) cap, linear shift identity, and pure-ASCII BibTeX updates."
+        ]
+      },
+      {
+        "round": 2,
+        "conversation_id": "d9580624-7041-4881-a19f-2c2e1a31ae4e",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 1,
+          "P1": 2,
+          "P2": 5
+        },
+        "key_catches": [
+          "P0-1: Qualified G4_BB72_d4_ctrl KT1 rescue strictly to the 12/18 single-lane PS snaps passed to PC-NGC (disclosing the 91 untested perturbed-lane snaps).",
+          "P1-2: Reworded Abstract and Plain-Language Summary so 12/40 half-distance ties are credited to the post-hoc dual-solver audit rather than an online PC-NGC flag.",
+          "P1-3: Accurately described always_on_global_osd0_decode as running OSD-CS4 on non-converged shots and selecting min(BP, OSD-0) on converged disagreements.",
+          "P2-4..7: Synced \\StTwoDPcNgcIncons at {:.3f}, specified PS and MS(0.625) on Steane, formatted Table 3 tie rate uniformly (0.2750), and added d_v^max >= 1 guard."
+        ]
+      },
+      {
+        "round": 3,
+        "conversation_id": "e94a5945-55bd-4115-a6c1-8c16c1cc5ff2",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 5
+        },
+        "key_catches": [
+          "P2-1..4: Added C_4=0 (2,2)-split clause in Theorem 1(3a), synced 7,308 / 16,164 / 7.04e-6 macros in Abstract, clarified pairwise cap wording in Sec. 3, and quantified wt(A)=wt(B)=3 and d_v^max := max |M({j})| >= 1."
+        ]
+      },
+      {
+        "round": 4,
+        "conversation_id": "9ed8767c-0da6-4b94-927a-45f940c57f9a",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 1,
+          "P1": 2,
+          "P2": 4
+        },
+        "key_catches": [
+          "P0-1: Corrected hardcoded N=1,400/1,600 shot counts to synced N=1,000 macros and recomputed exact two-sample binomial z-scores (7.67 sigma on G4_BB72_d4_ctrl, 0.73 sigma on BB72, 1.72 sigma on BB144) in Sec. 4.2.",
+          "P1-2: Removed internal (KT1)-(KT4) codes from all four figure titles in 04_figures.py and regenerated fig1..fig4.png.",
+          "P1-3: Explicitly disclosed independent Bernoulli(p_DEM) column sampling vs Stim gate-level compile_detector_sampler() in Sec. 5.2 and Table 5.",
+          "P2-4..7: Wrote explicit m_g sum and order-2 check-pair partition in Thm 1(2), q_3 check-cover parenthetical in Thm 1(3a), lower-prior-cost terminology, and WangLiMueller2025 HPCA note phrasing."
+        ]
+      },
+      {
+        "round": 5,
+        "conversation_id": "86cba1ed-052a-46ed-a12b-9f5091b86ff2",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 5
+        },
+        "key_catches": [
+          "P1-1: Replaced false strict-monotonicity assertion for 3 atanh(tau^5) - atanh(tau) on (0,1) in Proof of Thm 1(3b) with Descartes' rule of signs + factorization on P(u).",
+          "P2-1..4: Added p_2^* Descartes uniqueness proof in Thm 1(3c), stated p=0.025 and p=0.03 priors in Sec. 5.1, labeled unpooled two-sample binomial z-scores, and clarified e_base=0 in Sec. 3 non-converged branch."
+        ]
+      },
+      {
+        "round": 6,
+        "conversation_id": "0bc178f2-066d-4721-8acb-07b8b09b8ffd",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 1,
+          "P1": 1,
+          "P2": 3
+        },
+        "key_catches": [
+          "P0-1: Fixed reversed shot-averaged Holder inequality in Sec. 5.3 (keeping shot-averaged <rho_cubic> <= 0.358 subject to the shot-by-shot bound rho_cubic <= (max |C_i|/N_cols)^2).",
+          "P1-2: Qualified 'every shared-check w=2 fault' (distinguishing check-disjoint t=1 recovery) in Thm 1(3c).",
+          "P2-3, P2-4: Added 1 <= |f| <= 5 DEM fault conditioning on the 70 Stage 2B instances and size-1 cluster skip note in Sec. 3."
+        ]
+      },
+      {
+        "round": 7,
+        "conversation_id": "f95e640f-954e-4b5e-a728-c2cc91f79eba",
+        "verdict": "REVISE",
+        "counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 5
+        },
+        "key_catches": [
+          "P1-1: Relabeled Table 6 columns and Sec. 5.3 from 'at p = 0.220' to sweep maxima ('(Sweep)', across p <= 0.220) matching 03_kill_tests.py and Fig. 4(b).",
+          "P2-1..5: Fixed 'unique root in (0,1)' in Thm 1(3b), added PS non-fault positivity at t=1 in Thm 1(3c), explained 0.581 converged decoy trigger growth in Sec. 5.3, noted x_part tie rule in Sec. 3, and added (mod 2) in Eq. (2.6)."
+        ]
+      },
+      {
+        "round": 8,
+        "conversation_id": "a9bd8d49-9e3c-4f43-ae05-57f20c20cfdc",
+        "verdict": "PASS",
+        "counts": {
+          "P0": 0,
+          "P1": 0,
+          "P2": 1
+        },
+        "key_catches": [
+          "Verified PASS across all mathematical proofs, 563 macros, error bars, z-scores, prior art, and arXiv PDF typography; sole optional P2 notes unused JSON string '[1/2, 1)' in 01_derive.py:736 while main.tex:210 states (1/2, 1)."
+        ]
+      }
+    ]
+  },
+  "family_b_subq_savant": {
+    "model": "subq-savant-1.4",
+    "bundle_id": "5648a676dea0a480",
+    "bundle_file_count": 17,
+    "bundle_contents": {
+      "manuscript_files": [
+        "papers/track4_quantph_bposd_false_snap_nullspace_gate/main.tex",
+        "papers/track4_quantph_bposd_false_snap_nullspace_gate/generated_numbers.tex",
+        "papers/track4_quantph_bposd_false_snap_nullspace_gate/refs.bib"
+      ],
+      "code_and_data_files": [
+        "streams/ws_01_bposd_false_snap_and_cluster_nullspace_gate/01_derive.py",
+        "streams/ws_01_bposd_false_snap_and_cluster_nullspace_gate/02_solve.py",
+        "streams/ws_01_bposd_false_snap_and_cluster_nullspace_gate/03_kill_tests.py",
+        "streams/ws_01_bposd_false_snap_and_cluster_nullspace_gate/results.json"
+      ],
+      "full_text_prior_art_tex_papers": [
+        "2202.11845 (Gidney, Newman & McEwen, Plan 2022)",
+        "2203.04948 (Higgott et al., PRX 2023)",
+        "2308.07915 (Bravyi et al., Nature 2024)",
+        "2403.18901 (Gong, Cammerer & Renes 2024)",
+        "2406.18655 (Hillmann et al., BP+LSD, Nat. Commun. 2025)",
+        "2409.02193 (Tan & Stambler 2024)",
+        "2506.01779 (Muller et al., Relay-BP 2025)",
+        "2507.00254 (Wang, Li & Mueller, BP-SF / HPCA 2026)",
+        "2609.39965 (Zhao et al., Single-Shot Thresholds 2026)",
+        "2610.30305 (Fregona et al., BP-OSD Failures 2026)"
+      ]
+    },
+    "prompt_tokens_q1": 424965,
+    "prompt_tokens_q2": 425001,
+    "batch_cache_hit_pct": 0.0,
+    "runs": [
+      {
+        "label": "Q1_equation_code_json_parity",
+        "bundle_id": "5648a676dea0a480",
+        "status": "completed_stop",
+        "prompt_tokens": 424965,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 76467,
+        "reasoning_tokens": 73123,
+        "visible_tokens": 3344,
+        "cost_usd": 0.08073,
+        "latency_s": 1121.141,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 16
+        },
+        "verified_true_counts": {
+          "P0": 0,
+          "P1": 2,
+          "P2": 12
+        },
+        "verified_false_positives": []
+      },
+      {
+        "label": "Q2_full_text_prior_art_attribution",
+        "bundle_id": "5648a676dea0a480",
+        "status": "completed_stop",
+        "prompt_tokens": 425001,
+        "cached_tokens": 0,
+        "cache_hit_pct": 0.0,
+        "completion_tokens": 20952,
+        "reasoning_tokens": 18916,
+        "visible_tokens": 2036,
+        "cost_usd": 0.052976,
+        "latency_s": 364.766,
+        "reported_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 3
+        },
+        "verified_true_counts": {
+          "P0": 0,
+          "P1": 1,
+          "P2": 3
+        },
+        "verified_unverifiable_from_raw_tex_note": [
+          "Savant Q2 explicitly listed external citations outside the 10-paper .tex corpus (WolanskiBarber2024, WangCoveney2026, PostemaKokkelmans2025, SaboCanMarquis2026, AbiadCastriota2026, RaveendranVasic2021, ChytasRaveendranVasic2026, Pakhunov2026ModW, Sahay2026BBMatching, Freire2026MaxwellErasure, WangZhaoLiMueller2026, HiggottGidney2025SparseBlossom) without fabricating claims from them."
+        ],
+        "verified_false_positives": [],
+        "prior_art_overlap_verdict": "No theorem duplication or contradiction across the 10 bundled full-text .tex papers; Theorem 3(1) was explicitly anchored as generalizing Hillmann et al. (2406.18655) unweighted LSD factorization Eq. (eq:lsd_factorization), 'on-the-fly elimination' wording was corrected, ZhaoYuanHanLiu2026 was re-attributed to phenomenological percolation, and WangLiMueller2025 HPCA 2026 venue metadata was added."
+      }
+    ],
+    "total_cost_usd_completed_q1_q2": 0.133706,
+    "total_cost_usd_all_runs": 0.133706,
+    "all_runs_note": "Both sequential Q1 (1,121.1s, $0.080730) and Q2 (364.8s, $0.052976) completed cleanly in a single invocation with --out-dir archive/raw_inputs/campaign1_corpora/pillar1/track4_savant_audit, zero truncations, and zero cross-file identity-bleed."
+  },
+  "dual_family_complementarity": {
+    "shared_genuine_catches": [
+      "Finite-shot denominator/scope discipline and prior-art boundary clarity (both Gemini R2 P1-2/P1-3 and Savant Q1 P1-1/P1-2 audited baseline fidelity and statistical sample sizes)."
+    ],
+    "unique_gemini_catches": [
+      "Mathematical proof & algebra defects across Theorems 1--3: non-monotonicity of 3 atanh(tau^5) - atanh(tau) replaced by Descartes' rule of signs (R5 P1-1), reversed shot-averaged Holder inequality in Sec. 5.3 (R6 P0-1), unbridged c_{i,a} LLR sign (R1 P0-2), {2,4,5} rowspace weight-4 proof (R1 P0-1), unique root in (0,1) vs positive root (R7 P2-1), and shared-check w=2 quantifier (R6 P1-2).",
+      "Arithmetic & figure checks: exact 1,000-shot z-score audit (7.67 sigma, 0.73 sigma, 1.72 sigma) correcting N=1,400/1,600 prose slips (R4 P0-1), Table 6 (Sweep) vs p=0.220 labeling (R7 P1-1), independent Bernoulli(p_DEM) disclosure (R4 P1-3), and stripping internal (KT1)-(KT4) figure panel tags (R4 P1-2)."
+    ],
+    "unique_savant_catches": [
+      "Full-text prior-art alignment against 2406.18655.tex Eq. (eq:lsd_factorization) crediting Hillmann et al. for the unweighted LSD block-diagonal factorization at Theorem 3(1) (Q2 P1-1) and correcting 'on-the-fly elimination' terminology (Q2 P2-1).",
+      "Cross-paper experimental noise-model catch: verifying 2609.39965.tex uses phenomenological noise rather than Stim circuit DEMs (Q2 P2-2) and adding HPCA 2026 venue to 2507.00254 (Q2 P2-3).",
+      "Statistical & algorithmic rigor across 7 target files: flagging finite-shot binomial variance across N=100--350 Stim DEM and N=700--1,600 code-capacity comparisons (Q1 P1-1), distinguishing 5-lane perturbed BP surrogate from published BP-SF (Q1 P1-2), separating code-capacity p_perc* from Stim p_phys (Q1 P2-4), defining d_cl(H_Z) vs d_Z (Q1 P2-6), noting 5-lane vs 1-lane compute asymmetry (Q1 P2-14), and clarifying shot-by-shot Holder vs Table 6 averages (Q1 P2-9)."
+    ]
+  }
+}
